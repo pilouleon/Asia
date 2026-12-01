@@ -1,0 +1,312 @@
+---
+import "../styles/global.css";
+import Country from "../components/Country.astro";
+import Photos from "../components/Photos.astro";
+import { T, IMG, pick, days, dayMonth, eur, sized, srcset, HOW } from "../lib/trip";
+
+const C = T.countries;
+const total = days(T.start, T.end);
+const hero = IMG("la-hero")[0] ?? IMG("lk-hero")[0];
+
+// Frise : chaque pays au prorata de sa durée, avec les débuts de mois
+const t0 = new Date(T.start + "T12:00:00").getTime();
+const t1 = new Date(T.end + "T12:00:00").getTime();
+const months: { left: number; label: string }[] = [];
+for (let m = new Date(2027, 0, 1); m.getTime() < t1; m.setMonth(m.getMonth() + 1)) {
+  months.push({ left: ((m.getTime() - t0) / (t1 - t0)) * 100, label: m.toLocaleDateString("fr-FR", { month: "short" }).replace(".", "") });
+}
+
+// Budget
+const perCountry = C.map((c) => ({ c, v: c.budget.days * c.budget.perDay }));
+const local = perCountry.reduce((a, x) => a + x.v, 0);
+const extras = T.extras.reduce((a, e) => a + e.amount, 0);
+const sum = local + extras;
+const shades = ["#16201c", "#2c3a34", "#45554d", "#5f7067", "#7b8b82", "#98a69e"];
+
+const season = (id: string) => T.seasons.find((s) => s.id === id)!;
+const base = import.meta.env.BASE_URL;
+---
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Six mois en Asie du Sud-Est, à deux</title>
+  <meta name="description" content="Notre itinéraire de décembre 2026 à juin 2027 : Sri Lanka, Thaïlande, Laos, Cambodge, Vietnam et Indonésie. Étapes, budget et visas." />
+  <meta name="theme-color" content="#101614" />
+  <meta property="og:title" content="Six mois en Asie du Sud-Est, à deux" />
+  <meta property="og:description" content="Sri Lanka, Thaïlande, Laos, Cambodge, Vietnam, Indonésie. De décembre 2026 à juin 2027." />
+  {hero && <meta property="og:image" content={sized(hero.src, 1280)} />}
+  <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`.replace("//", "/")} />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://upload.wikimedia.org" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap" rel="stylesheet" />
+  {hero && <link rel="preload" as="image" href={sized(hero.src, 960)} imagesrcset={srcset(hero.src)} imagesizes="100vw" fetchpriority="high" />}
+</head>
+<body>
+  <main>
+    <!-- Ouverture -->
+    <header id="top" data-dock="top" class="relative isolate flex min-h-[100svh] items-end overflow-hidden bg-night text-paper">
+      {hero && (
+        <img src={sized(hero.src, 960)} srcset={srcset(hero.src)} sizes="100vw" alt="" fetchpriority="high"
+          class="absolute inset-0 -z-10 h-full w-full object-cover" />
+      )}
+      <div class="absolute inset-x-0 bottom-0 -z-10 h-4/5 bg-gradient-to-t from-night/95 via-night/50 to-transparent" aria-hidden="true"></div>
+      <div class="opening mx-auto w-full max-w-5xl px-5 pb-[calc(5.5rem+env(safe-area-inset-bottom))] md:pb-24">
+        <p id="countdown" class="label text-sm text-route">Départ le 8 décembre 2026</p>
+        <h1 class="mt-3 text-[3.1rem] leading-[0.98] font-medium tracking-tight md:text-[6.5rem]">
+          Six mois en Asie du&nbsp;Sud-Est, <span class="italic">à deux</span>.
+        </h1>
+        <p class="mt-5 max-w-xl text-lg text-paper/85 md:text-xl">
+          Du 8 décembre 2026 au 6 juin 2027. Sri Lanka, Thaïlande, Laos, Cambodge, Vietnam et Indonésie, dans cet ordre, en suivant la saison sèche.
+        </p>
+        <p class="label mt-6 text-sm text-paper/60">{total} jours, {C.length} pays, un sac chacun</p>
+      </div>
+    </header>
+
+    <!-- Le trajet -->
+    <section id="trajet" data-dock="trajet" class="mx-auto max-w-5xl px-5 py-16 md:py-24" aria-labelledby="trajet-title">
+      <div class="md:grid md:grid-cols-[1fr_1fr] md:gap-16">
+        <div>
+          <h2 id="trajet-title" class="text-4xl leading-tight font-medium md:text-5xl">Le trajet</h2>
+          <p class="mt-4">
+            On descend la Thaïlande du sud au nord, on entre au Laos par Chiang Khong, on suit le Mékong jusqu'au Cambodge,
+            on remonte le Vietnam de Saïgon à Hanoï, puis on s'envole pour Bali. Jamais de retour en arrière, et chaque pays
+            à sa meilleure saison.
+          </p>
+          <p class="mt-4 text-base text-muted">{T.changes}</p>
+
+          <!-- Frise proportionnelle -->
+          <div class="mt-10" role="img" aria-label="Durée de chaque pays sur les six mois">
+            <div class="flex h-11 overflow-hidden rounded-sm">
+              {C.map((c, i) => (
+                <a href={`#${c.id}`} class="label flex items-center justify-center text-sm text-paper no-underline"
+                  style={`flex:${days(c.start, c.end)};background:${shades[i]}`} title={`${c.name}, ${days(c.start, c.end)} jours`}>
+                  {c.code}
+                </a>
+              ))}
+            </div>
+            <div class="relative mt-1 h-5 text-xs text-muted">
+              {months.map((m) => (
+                <span class="label absolute -translate-x-1/2 before:mx-auto before:mb-0.5 before:block before:h-1.5 before:w-px before:bg-base-300" style={`left:${m.left}%`}>{m.label}</span>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <!-- Ligne de route : un arrêt par pays -->
+        <ol class="route mt-12 md:mt-1">
+          {C.map((c, i) => {
+            const hop = T.route[i];
+            return (
+              <>
+                <li class="stop pb-7">
+                  <span class="stop-dot" aria-hidden="true">{i + 1}</span>
+                  <a href={`#${c.id}`} class="group block no-underline">
+                    <span class="label text-sm text-muted">{dayMonth(c.start, true)} au {dayMonth(c.end, true)}, {c.duration}</span>
+                    <span class="block text-2xl font-medium group-hover:underline">{c.name}</span>
+                    <span class="block text-base text-muted">{season(c.id).text}</span>
+                  </a>
+                </li>
+                {hop && (
+                  <li class="stop stop-transfer pb-7">
+                    <span class="stop-dot" aria-hidden="true"></span>
+                    <p class="text-base italic text-muted">{hop.from} – {hop.to}, {HOW[hop.how] ?? ""}</p>
+                  </li>
+                )}
+              </>
+            );
+          })}
+        </ol>
+      </div>
+
+      <p class="mt-6 max-w-2xl border-t border-base-300 pt-6 text-base">
+        <strong class="label text-sm">Le Têt tombe bien.</strong> Le Nouvel An vietnamien, début février 2027, arrive pendant qu'on est au Laos : pas de transports ni d'hôtels pris d'assaut au Vietnam.
+      </p>
+    </section>
+
+    {C.map((c, i) => <Country c={c} index={i} />)}
+
+    <!-- Budget -->
+    <section id="budget" data-dock="budget" class="bg-night py-16 text-paper md:py-24" aria-labelledby="budget-title">
+      <div class="mx-auto max-w-5xl px-5">
+        <h2 id="budget-title" class="text-4xl leading-tight font-medium md:text-5xl">Le budget</h2>
+        <p class="mt-6 text-[3.5rem] leading-none font-medium md:text-8xl">{eur(sum)}</p>
+        <p class="mt-4 max-w-xl text-paper/85">
+          À deux, pour six mois. On s'est fixé {eur(T.budgetCap)} : ça passe, mais sans marge, à condition de tenir autour de 60 € par jour à deux sur place.
+        </p>
+
+        <div class="relative mt-10" role="img" aria-label={`Répartition : ${eur(local)} sur place, ${eur(extras)} pour les vols, l'assurance, les visas et les grosses activités`}>
+          <div class="flex h-4 overflow-hidden rounded-sm">
+            {perCountry.map(({ v }, i) => <span style={`flex:${v};background:${["#f6f5f1", "#dcdcd4", "#c2c4bb", "#a8aca3", "#8f958b", "#767e75"][i]}`}></span>)}
+            <span style={`flex:${extras};background:repeating-linear-gradient(135deg,#f6f5f1 0 2px,transparent 2px 6px)`}></span>
+          </div>
+          <span class="absolute -top-2 -bottom-2 w-[3px] bg-route" style={`left:${(T.budgetCap / sum) * 100}%`} aria-hidden="true"></span>
+          <p class="label mt-3 text-sm text-paper/60">Le trait jaune marque les {eur(T.budgetCap)}.</p>
+        </div>
+
+        <div class="mt-12 grid gap-12 md:grid-cols-2">
+          <div>
+            <h3 class="label text-base text-paper/60">Sur place, {eur(local)}</h3>
+            <ul class="mt-3 divide-y divide-paper/15">
+              {perCountry.map(({ c, v }) => (
+                <li class="flex items-baseline justify-between gap-4 py-3">
+                  <a href={`#${c.id}`} class="no-underline hover:underline">{c.name}<span class="block text-sm text-paper/60">{c.budget.days} jours à {c.budget.perDay} € par jour</span></a>
+                  <span class="label text-lg tabular-nums">{eur(v)}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h3 class="label text-base text-paper/60">À côté, {eur(extras)}</h3>
+            <ul class="mt-3 divide-y divide-paper/15">
+              {T.extras.map((e) => (
+                <li class="flex items-baseline justify-between gap-4 py-3">
+                  <span>{e.label}<span class="block text-sm text-paper/60">{e.hint}</span></span>
+                  <span class="label text-lg tabular-nums">{eur(e.amount)}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <p class="mt-10 max-w-2xl text-base text-paper/70">
+          Les montants par jour couvrent une chambre double simple, la street food, les bus et les entrées. On les ajustera après les premières semaines.
+          Pour économiser : raccourcir les îles thaïlandaises et Bali, les deux étapes les plus chères, et rallonger le Laos, le Cambodge et le Vietnam.
+        </p>
+      </div>
+    </section>
+
+    <!-- Philippines -->
+    <section id="philippines" data-dock="budget" class="mx-auto max-w-5xl px-5 py-16 md:py-24" aria-labelledby="ph-title">
+      <h2 id="ph-title" class="text-4xl leading-tight font-medium md:text-5xl">Et peut-être les Philippines</h2>
+      <p class="mt-4 max-w-2xl">{T.philippines.window} {T.philippines.rule}</p>
+      <p class="mt-3 max-w-2xl text-base text-muted">Compter {T.philippines.cost.replace("~", "environ ")}. Pour les caser : {T.philippines.how.map((h) => h.charAt(0).toLowerCase() + h.slice(1)).join(", ou ")}.</p>
+      <div class="mt-8 grid gap-10 md:grid-cols-2">
+        {T.philippines.regions.map((r) => (
+          <div>
+            <h3 class="text-2xl font-medium">{r.name}</h3>
+            <p class="text-muted">{r.places}</p>
+            <Photos imgs={pick(r.imgs, 4)} label={r.name} />
+          </div>
+        ))}
+      </div>
+      <p class="mt-6 text-base text-muted">En trois semaines, c'est l'une des deux régions, pas les deux.</p>
+    </section>
+
+    <!-- Visas -->
+    <section id="visas" data-dock="budget" class="mx-auto max-w-5xl px-5 pb-16 md:pb-24" aria-labelledby="visas-title">
+      <div class="border-t border-base-300 pt-16 md:grid md:grid-cols-[1fr_1.4fr] md:gap-16">
+        <div>
+          <h2 id="visas-title" class="text-4xl leading-tight font-medium md:text-5xl">Les visas</h2>
+          <p class="mt-4">Tout tient, à deux détails près : la Thaïlande n'accorde plus que 30 jours, et au Vietnam, 44 jours nous mettent tout juste sous la limite des 45.</p>
+          <p class="mt-4 text-base text-muted">
+            Passeport valide six mois après chaque entrée et en bon état : l'Indonésie refuse les passeports abîmés.
+            Les règles changent souvent, on revérifie sur <a href="https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/" target="_blank" rel="noopener">France Diplomatie</a> avant chaque frontière.
+          </p>
+        </div>
+        <div class="mt-8 md:mt-0">
+          {T.visas.map((v) => (
+            <details class="collapse collapse-plus rounded-none border-b border-base-300">
+              <summary class="collapse-title min-h-14 px-0 pe-10 text-xl font-medium">
+                {v.name}
+                <span class="label block text-sm font-semibold text-muted">{v.length.split(",")[0]}, {v.price.split(" (")[0].toLowerCase()}{v.alert && <span class="text-laterite">. {v.alert}</span>}</span>
+              </summary>
+              <div class="collapse-content px-0 text-base">
+                <p>{v.form}. {v.length}. {v.price}.</p>
+                <p class="mt-2 font-semibold">{v.todo}.</p>
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-t border-base-300">
+      <div class="mx-auto max-w-5xl px-5 py-10 text-base text-muted">
+        <p class="text-2xl text-ink">Bon voyage à nous deux.</p>
+        <p class="mt-3">Itinéraire mis à jour le {T.updated}, par {T.author}. Photos : <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>, sous licences libres ; l'auteur et la licence s'affichent en agrandissant chaque photo.</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Dock (daisyUI) : en bas, sous le pouce -->
+  <nav class="dock dock-scroll dock-md z-40 border-t border-base-300 bg-paper/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-0 md:mx-auto md:max-w-xl md:rounded-t-md md:border-x" aria-label="Aller à">
+    <a href="#trajet" data-to="trajet" class="no-underline"><span class="label text-sm">Trajet</span></a>
+    {C.map((c) => (
+      <a href={`#${c.id}`} data-to={c.id} aria-label={c.name} class="no-underline"><span class="label text-base">{c.code}</span></a>
+    ))}
+    <a href="#budget" data-to="budget" class="no-underline"><span class="label text-sm">Budget</span></a>
+  </nav>
+
+  <!-- Visionneuse -->
+  <dialog id="viewer" class="viewer m-auto max-h-none max-w-none bg-transparent p-0 text-paper">
+    <form method="dialog" class="fixed top-3 right-3">
+      <button class="label min-h-11 min-w-11 rounded-sm bg-night/80 px-3 text-base">Fermer</button>
+    </form>
+    <figure class="flex h-[100svh] w-screen flex-col items-center justify-center gap-3 px-3">
+      <img id="viewer-img" alt="" class="max-h-[80svh] max-w-full object-contain" />
+      <figcaption class="max-w-xl text-center text-sm">
+        <span id="viewer-title"></span>
+        <a id="viewer-credit" class="mt-1 block text-paper/70" target="_blank" rel="noopener"></a>
+      </figcaption>
+    </figure>
+  </dialog>
+
+  <script is:inline define:vars={{ start: T.start, end: T.end, countries: C.map((c) => ({ name: c.name, start: c.start, end: c.end })) }}>
+    // Compte à rebours, ou le pays du moment pendant le voyage
+    const D = 864e5, now = new Date(), s = new Date(start + "T00:00:00"), e = new Date(end + "T00:00:00");
+    const el = document.getElementById("countdown");
+    if (now < s) {
+      const n = Math.ceil((s - now) / D);
+      el.textContent = n === 1 ? "Départ demain" : `Départ dans ${n} jours`;
+    } else if (now < e) {
+      const cur = countries.find((c) => now >= new Date(c.start + "T00:00:00") && now < new Date(c.end + "T00:00:00"));
+      el.textContent = `Jour ${Math.floor((now - s) / D) + 1}${cur ? `, en ce moment : ${cur.name}` : ""}`;
+    } else {
+      el.textContent = "Voyage terminé";
+    }
+  </script>
+
+  <script>
+    // Visionneuse photo
+    const viewer = document.getElementById("viewer") as HTMLDialogElement;
+    const vImg = document.getElementById("viewer-img") as HTMLImageElement;
+    const vCredit = document.getElementById("viewer-credit") as HTMLAnchorElement;
+    document.addEventListener("click", (ev) => {
+      const b = (ev.target as Element).closest<HTMLElement>("[data-view]");
+      if (!b) return;
+      vImg.src = b.dataset.view!;
+      vImg.alt = b.dataset.title || "";
+      document.getElementById("viewer-title")!.textContent = b.dataset.title || "";
+      vCredit.textContent = `${b.dataset.credit ? b.dataset.credit + ", " : ""}Wikimedia Commons`;
+      vCredit.href = b.dataset.page || "https://commons.wikimedia.org";
+      viewer.showModal();
+    });
+    viewer.addEventListener("click", (ev) => { if (ev.target === viewer || (ev.target as Element).tagName === "FIGURE") viewer.close(); });
+
+    // Dock : suit la section visible
+    const dock = document.querySelector<HTMLElement>(".dock")!;
+    const links = [...dock.querySelectorAll<HTMLAnchorElement>("[data-to]")];
+    const sections = [...document.querySelectorAll<HTMLElement>("[data-dock]")];
+    let current = "";
+    const update = () => {
+      const y = innerHeight * 0.35;
+      let id = "top";
+      for (const s of sections) if (s.getBoundingClientRect().top <= y) id = s.dataset.dock!;
+      if (id === current) return;
+      current = id;
+      for (const a of links) {
+        const on = a.dataset.to === id;
+        a.classList.toggle("dock-active", on);
+        if (on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+        if (on) dock.scrollTo({ left: a.offsetLeft - dock.clientWidth / 2 + a.clientWidth / 2, behavior: "smooth" });
+      }
+    };
+    let raf = 0;
+    addEventListener("scroll", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(update); }, { passive: true });
+    update();
+  </script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 """Récupère des photos libres de droits sur Wikimedia Commons pour chaque lieu
-et génère docs/assets/js/images.js (window.IMAGES = {...}).
+et génère src/data/images.json.
 
 Usage : python3 scripts/fetch_images.py
 """
@@ -211,7 +211,7 @@ def fetch(key):
 
 def main():
     root = Path(__file__).resolve().parent.parent
-    out = root / "docs" / "assets" / "js" / "images.js"
+    out = root / "src" / "data" / "images.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     # Reprend les résultats existants : ne recherche que les lieux vides
     # (passer --all pour tout refaire).
@@ -227,11 +227,7 @@ def main():
             result[key] = imgs
         print(f"{key:20s} {len(imgs)}", flush=True)
     result = {k: result.get(k, []) for k in PLACES}
-    out.write_text(
-        "// Généré par scripts/fetch_images.py — photos Wikimedia Commons (licences libres)\n"
-        "window.IMAGES = " + json.dumps(result, ensure_ascii=False, indent=1) + ";\n",
-        encoding="utf-8",
-    )
+    out.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     missing = [k for k, v in result.items() if not v]
     print("\nmanquants :", missing or "aucun")
 

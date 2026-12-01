@@ -6,3 +6,8 @@ __pycache__/
 carnet/.obsidian/workspace*.json
 carnet/.obsidian/cache
 carnet/.trash/
+
+# Astro
+docs/.astro/
+.astro/
+node_modules/

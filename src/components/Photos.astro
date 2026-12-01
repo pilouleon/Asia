@@ -1,0 +1,36 @@
+---
+import { type Img, srcset, sized, cleanTitle } from "../lib/trip";
+interface Props { imgs: Img[]; label: string }
+const { imgs, label } = Astro.props;
+---
+{imgs.length > 0 && (
+  <ul class="strip -mx-5 md:mx-0 mt-5" aria-label={`Photos : ${label}`}>
+    {imgs.map((img) => {
+      const t = cleanTitle(img.title);
+      const credit = [img.author, img.license].filter(Boolean).join(", ");
+      return (
+        <li>
+          <button
+            type="button"
+            class="block w-full text-left cursor-zoom-in"
+            data-view={sized(img.src, 1280)}
+            data-title={t}
+            data-credit={credit}
+            data-page={img.page}
+            aria-label={`Agrandir : ${t}`}
+          >
+            <img
+              src={sized(img.src, 960)}
+              srcset={srcset(img.src)}
+              sizes="(min-width: 768px) 340px, 82vw"
+              alt={t}
+              loading="lazy"
+              decoding="async"
+              class="aspect-[4/3] w-full object-cover rounded-sm bg-base-300"
+            />
+          </button>
+        </li>
+      );
+    })}
+  </ul>
+)}

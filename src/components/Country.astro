@@ -1,0 +1,101 @@
+---
+import Photos from "./Photos.astro";
+import { T, IMG, pick, range, days, eur, sized, srcset } from "../lib/trip";
+interface Props { c: (typeof T.countries)[number]; index: number }
+const { c, index } = Astro.props;
+const hero = IMG(c.hero)[0];
+const n = days(c.start, c.end);
+const budget = c.budget.days * c.budget.perDay;
+const HOW: Record<string, string> = { bike: "à moto", ship: "en bateau" };
+let stopNo = 0;
+---
+<section id={c.id} data-dock={c.id} aria-labelledby={`${c.id}-title`}>
+  <header class="relative isolate flex min-h-[86svh] items-end overflow-hidden bg-night text-paper">
+    {hero && (
+      <img
+        src={sized(hero.src, 1280)}
+        srcset={srcset(hero.src)}
+        sizes="100vw"
+        alt=""
+        loading="lazy"
+        decoding="async"
+        class="absolute inset-0 -z-10 h-full w-full object-cover"
+      />
+    )}
+    <div class="absolute inset-x-0 bottom-0 -z-10 h-3/4 bg-gradient-to-t from-night/90 via-night/40 to-transparent" aria-hidden="true"></div>
+    <div class="mx-auto w-full max-w-5xl px-5 pb-10 md:pb-16">
+      <p class="label text-sm text-paper/80">Pays {index + 1} sur {T.countries.length}</p>
+      <h2 id={`${c.id}-title`} class="mt-1 font-serif text-[3.4rem] leading-[0.95] font-medium tracking-tight md:text-8xl">{c.name}</h2>
+      <p class="mt-3 max-w-md text-lg text-paper/90">{range(c.start, c.end)}, {n} jours. {c.pitch}.</p>
+    </div>
+  </header>
+
+  <div class="mx-auto max-w-5xl px-5 pt-10 md:grid md:grid-cols-[1fr_17rem] md:gap-14 md:pt-16">
+    <div class="md:order-2">
+      <p class="text-xl leading-snug md:text-lg">{c.season}</p>
+
+      <div class="ticket mt-6 md:sticky md:top-6">
+        <dl class="grid grid-cols-2 gap-x-4 gap-y-3 p-4 text-base">
+          <div><dt class="label text-xs text-muted">Durée</dt><dd>{c.duration}</dd></div>
+          <div><dt class="label text-xs text-muted">Budget à deux</dt><dd>{eur(budget)}</dd></div>
+        </dl>
+        <div class="ticket-cut"></div>
+        <dl class="p-4 text-base">
+          <dt class="label text-xs text-muted">Visa</dt>
+          <dd>{c.visa.replaceAll(" · ", ", ")}</dd>
+          <dt class="label mt-3 text-xs text-muted">Sur place</dt>
+          <dd>{c.budget.perDay} € par jour à deux, sur {c.budget.days} jours</dd>
+        </dl>
+      </div>
+    </div>
+
+    <ol class="route mt-12 md:order-1 md:mt-0">
+      {c.steps.map((s) => {
+        if (s.move) {
+          return (
+            <li class="stop stop-transfer pb-10">
+              <span class="stop-dot" aria-hidden="true"></span>
+              <p class="italic text-muted">{s.title}</p>
+            </li>
+          );
+        }
+        stopNo++;
+        return (
+          <li class:list={["stop pb-14", s.optional && "opacity-80"]}>
+            <span class="stop-dot" aria-hidden="true">{s.optional ? "?" : stopNo}</span>
+            <p class="label text-sm text-muted">
+              {[s.optional ? "En option" : s.days, s.icon && HOW[s.icon]].filter(Boolean).join(", ")}
+              {s.tag && <span class="ml-2 text-laterite">{s.tag}</span>}
+            </p>
+            <h3 class="mt-1 text-2xl leading-tight font-medium md:text-[1.75rem]">{s.title}</h3>
+            <p class="mt-2 max-w-[38rem]">{s.text}</p>
+            {s.note && <p class="mt-3 max-w-[38rem] border-l-2 border-base-300 pl-3 text-base text-muted">{s.note}</p>}
+            {s.warn && (
+              <p class="mt-3 max-w-[38rem] rounded-sm bg-route/25 p-3 text-base">
+                <strong class="label text-sm">Attention.</strong> {s.warn}
+              </p>
+            )}
+            <Photos imgs={pick(s.imgs)} label={s.title} />
+            {s.hagiang && (
+              <div class="mt-6 max-w-[38rem]">
+                <p class="text-base text-muted">Deux façons de faire la boucle :</p>
+                <div class="tabs tabs-border mt-2">
+                  {[T.hagiang.rider, T.hagiang.self].map((o, i) => (
+                    <>
+                      <input type="radio" name="hagiang" class="tab label text-base" aria-label={o.label} checked={i === 0} />
+                      <div class="tab-content border-t border-base-300 pt-4">
+                        <p><span class="text-3xl font-medium">{o.price}</span> <span class="text-muted">{o.per}</span></p>
+                        <ul class="mt-2 list-disc pl-5">{o.points.map((p) => <li>{p}</li>)}</ul>
+                      </div>
+                    </>
+                  ))}
+                </div>
+                <p class="mt-4 text-base text-muted">Sans permis moto, on prend un easy rider : l'assurance ne nous couvrirait pas, et les contrôles de police sont fréquents.</p>
+              </div>
+            )}
+          </li>
+        );
+      })}
+    </ol>
+  </div>
+</section>

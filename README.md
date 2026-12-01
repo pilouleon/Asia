@@ -1,31 +1,32 @@
-# 🧭 Roadtrip Asie du Sud-Est
+# Roadtrip Asie du Sud-Est
 
-8 déc. 2026 → 6 juin 2027 · Sri Lanka → Thaïlande → Laos → Cambodge → Vietnam → Indonésie
+8 déc. 2026 – 6 juin 2027 : Sri Lanka, Thaïlande, Laos, Cambodge, Vietnam, Indonésie.
 
-🌐 **Landing page : https://pilouleon.github.io/Asia/**
+**Landing page : https://pilouleon.github.io/Asia/**
 
 ## Organisation
 
 ```
-carnet/                     ← vault Obsidian (à ouvrir dans Obsidian)
-  Roadtrip Asie.md          ← timeline par pays
-  Pays/
-    01 Sri Lanka/
-      Sri Lanka.md          ← timeline des villes du pays, visa, saison, budget
-      01 Sigiriya.md        ← lieux à visiter, activités, infos, logement, notes
-      02 Kandy.md
-      …
-    02 Thaïlande/ …
-  Modèles/Ville.md          ← modèle pour ajouter une nouvelle ville
-docs/                       ← landing page publiée sur GitHub Pages
-  index.html
-  assets/js/data.js         ← contenu de la page (pays, étapes, budget…)
-scripts/fetch_images.py     ← récupère les photos Wikimedia → docs/assets/js/images.js
+src/data/trip.json      contenu de la page : pays, étapes, budget, visas, saisons
+src/data/images.json    photos Wikimedia Commons (générées par scripts/fetch_images.py)
+src/pages/index.astro   la page
+src/components/         Country (un pays), Photos (bandeau qui glisse)
+src/styles/global.css   thème daisyUI « carnet » + styles du tracé, du billet, des bandeaux
+carnet/                 vault Obsidian (dans le repo, pas sur la landing page)
 ```
 
-## Utilisation
+Stack : [Astro](https://astro.build), [Tailwind CSS v4](https://tailwindcss.com) et [daisyUI 5](https://daisyui.com) (dock, collapse, tabs).
+Polices : Newsreader et Archivo (Google Fonts).
 
-- **Carnet** : dans Obsidian, « Open folder as vault » → choisir `carnet/`.
-  Pour ajouter une ville : nouvelle note dans le dossier du pays, puis *Insérer un modèle* → `Ville`, et l'ajouter à la timeline du pays.
-- **Landing page** : modifier `docs/assets/js/data.js`, puis commit + push : GitHub Pages se met à jour en 1 à 2 minutes.
-- **Aperçu local** : `python3 -m http.server 4321 --directory docs` puis http://localhost:4321
+## Modifier la page
+
+1. Éditer `src/data/trip.json`.
+2. `npm run build` (recompile la page dans `docs/`).
+3. `git commit` puis `git push` : GitHub Pages publie `docs/` en 1 à 2 minutes.
+
+## En local
+
+```bash
+npm install
+npm run dev     # http://localhost:4321/Asia
+```
