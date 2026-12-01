@@ -11,3 +11,4 @@ carnet/.trash/
 docs/.astro/
 .astro/
 node_modules/
+dist/
