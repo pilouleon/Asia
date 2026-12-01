@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Roadtrip Asie du Sud-Est · Carnet de route</title>
+  <meta name="description" content="Six pays, six mois : Sri Lanka, Thaïlande, Laos, Cambodge, Vietnam, Indonésie. Itinéraire, budget et visas." />
+  <meta name="theme-color" content="#F4EFE6" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://upload.wikimedia.org" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <!-- Barre du haut : pays courant + progression -->
+  <header class="topbar" id="topbar">
+    <a href="#top" class="brand" aria-label="Retour en haut">
+      <span class="brand-mark">SEA</span>
+      <span class="brand-sub">26 → 27</span>
+    </a>
+    <div class="now" aria-live="polite">
+      <span class="now-flag" id="nowFlag">🧭</span>
+      <span class="now-label" id="nowLabel">Carnet de route</span>
+    </div>
+    <button class="icon-btn" id="menuOpen" aria-label="Ouvrir le menu" aria-controls="sheet" aria-expanded="false">
+      <i data-lucide="menu"></i>
+    </button>
+    <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+  </header>
+
+  <!-- Menu plein écran -->
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+    <div class="sheet-backdrop" data-close></div>
+    <nav class="sheet-panel">
+      <div class="sheet-head">
+        <span class="eyebrow">Sommaire</span>
+        <button class="icon-btn" data-close aria-label="Fermer le menu"><i data-lucide="x"></i></button>
+      </div>
+      <ul class="sheet-list" id="sheetList"></ul>
+    </nav>
+  </div>
+
+  <!-- Barre latérale (desktop) -->
+  <aside class="rail" id="rail" aria-label="Navigation pays"></aside>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="embla hero-embla" data-autoplay="5000" data-fade>
+        <div class="embla__viewport"><div class="embla__container" id="heroSlides"></div></div>
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light"><span class="pulse"></span><span id="countdown">Carnet de route</span></p>
+        <h1 class="hero-title">Six pays,<br /><em>six mois</em>, un seul sac.</h1>
+        <p class="hero-route" id="heroRoute"></p>
+        <div class="hero-stats" id="heroStats"></div>
+        <a href="#apercu" class="hero-cta">Voir l'itinéraire <i data-lucide="arrow-down"></i></a>
+      </div>
+      <div class="hero-dots" id="heroDots"></div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+    <!-- APERÇU -->
+    <section class="section" id="apercu" data-spy="apercu" data-label="En bref">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="eyebrow">01 · En bref</span>
+          <h2>Du 8 décembre à début juin, <em>en boucle</em>.</h2>
+          <p class="lead">Sri Lanka → Thaïlande → Laos → Cambodge → Vietnam → Indonésie. Les Philippines restent en option, seulement si le budget suit.</p>
+        </header>
+
+        <div class="frise" id="frise" role="img" aria-label="Frise du voyage, durée de chaque pays"></div>
+        <div class="frise-months" id="friseMonths" aria-hidden="true"></div>
+
+        <ol class="bento" id="bento"></ol>
+
+        <aside class="callout">
+          <i data-lucide="git-compare-arrows"></i>
+          <div><strong>Par rapport au plan de base</strong><p id="changes"></p></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- POURQUOI CET ORDRE -->
+    <section class="section alt" id="saisons" data-spy="saisons" data-label="Pourquoi cet ordre">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="eyebrow">02 · Pourquoi cet ordre</span>
+          <h2>On suit la <em>saison sèche</em>, sans jamais revenir en arrière.</h2>
+          <p class="lead">Thaïlande du sud au nord, entrée au Laos par Chiang Khong, descente du Mékong jusqu'au Cambodge, entrée au Vietnam par le sud, sortie par Hanoï, puis vol vers Bali. C'est aussi le circuit que conseillent les habitués du forum du Routard.</p>
+        </header>
+        <div class="route-chain" id="routeChain"></div>
+        <div class="snap-row" id="seasons"></div>
+        <aside class="callout gold">
+          <i data-lucide="party-popper"></i>
+          <div><strong>Bonus : le Têt</strong><p>Le Nouvel An vietnamien (début février 2027) tombe pendant que vous êtes au Laos : pas de transports ni d'hôtels pris d'assaut au Vietnam.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PAYS -->
+    <div id="countries"></div>
+
+    <!-- BUDGET -->
+    <section class="section" id="budget" data-spy="budget" data-label="Budget">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="eyebrow">09 · Budget</span>
+          <h2>Environ <em class="ticker" data-to="15700">15 700</em> € à deux.</h2>
+          <p class="lead">Jouable avec 15 000 €, mais sans marge, à condition de tenir environ <strong>60 € par jour à deux</strong> sur place. Sur 5,5 mois, vous êtes à l'aise.</p>
+        </header>
+
+        <div class="budget-grid">
+          <div class="card budget-gauge">
+            <div class="gauge-head">
+              <span>Budget total estimé</span>
+              <span class="mono" id="gaugeDelta"></span>
+            </div>
+            <div class="gauge" id="gauge"></div>
+            <div class="gauge-legend" id="gaugeLegend"></div>
+          </div>
+
+          <div class="card">
+            <h3 class="card-title"><i data-lucide="map"></i> Sur place, pays par pays</h3>
+            <ul class="bars" id="bars"></ul>
+          </div>
+
+          <div class="card">
+            <h3 class="card-title"><i data-lucide="receipt"></i> À côté</h3>
+            <ul class="extras" id="extras"></ul>
+            <div class="total-row"><span>Total</span><strong class="mono">~15 700 €</strong></div>
+          </div>
+        </div>
+
+        <p class="fineprint">Les montants par jour couvrent une chambre double simple, la street food, les bus et les entrées. Ce sont des estimations, à ajuster d'après vos premières semaines. Pour comparer : les guides comptent 25 à 40 $ par jour et par personne au Vietnam et en Indonésie, 30 à 45 $ en Thaïlande et aux Philippines, et un couple qui partage sa chambre dépense moins par tête.</p>
+
+        <aside class="callout green">
+          <i data-lucide="piggy-bank"></i>
+          <div><strong>Pour économiser</strong><p>Raccourcir les îles thaïlandaises et Bali, les deux étapes les plus chères, et rallonger le Laos, le Cambodge et le Vietnam, où l'argent dure le plus longtemps.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PHILIPPINES -->
+    <section class="section alt" id="philippines" data-spy="philippines" data-label="Option Philippines" style="--accent:#D49A1A">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="eyebrow">10 · En option</span>
+          <h2>Les Philippines, <em>si le budget suit</em>.</h2>
+          <p class="lead" id="phWindow"></p>
+        </header>
+        <div class="ph-grid">
+          <div class="card ph-rule">
+            <span class="badge"><i data-lucide="calendar-check"></i> 9 mars · arrivée au Vietnam</span>
+            <p class="ph-rule-text" id="phRule"></p>
+            <div class="ph-facts">
+              <div><span class="k">Coût</span><span class="v" id="phCost"></span></div>
+              <div><span class="k">Comment l'insérer</span><ul id="phHow"></ul></div>
+            </div>
+          </div>
+          <div class="card ph-regions">
+            <div class="tabs" role="tablist" id="phTabs"></div>
+            <div id="phPanels"></div>
+            <p class="fineprint">En 3 semaines, choisissez l'une des deux régions, pas les deux.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISAS -->
+    <section class="section" id="visas" data-spy="visas" data-label="Visas">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="eyebrow">11 · Visas</span>
+          <h2>Tout tient dans les visas, <em>à deux détails près</em>.</h2>
+          <p class="lead">La Thaïlande n'accorde plus que 30 jours, et au Vietnam, 44 jours vous mettent tout juste sous la limite de 45 jours.</p>
+        </header>
+        <div class="accordion" id="visaList"></div>
+        <aside class="callout red">
+          <i data-lucide="book-key"></i>
+          <div><strong>Passeport</strong><p>Valide 6 mois après chaque entrée et en très bon état : l'Indonésie refuse régulièrement des passeports abîmés. Les règles changent souvent : revérifier sur <a href="https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/" target="_blank" rel="noopener">France Diplomatie</a> avant chaque frontière.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="wrap">
+        <p class="footer-title">Bon voyage <em>à deux</em>.</p>
+        <p class="fineprint">Itinéraire du 26 nov. 2026 · @pilou. Photos : <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>, sous licences libres (auteur et licence au clic sur chaque photo).</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Dock pays (mobile) -->
+  <nav class="dock" id="dock" aria-label="Accès rapide aux pays"></nav>
+
+  <!-- Visionneuse photo -->
+  <dialog class="lightbox" id="lightbox" aria-label="Photo">
+    <button class="icon-btn lb-close" data-lb-close aria-label="Fermer"><i data-lucide="x"></i></button>
+    <figure>
+      <img id="lbImg" alt="" />
+      <figcaption>
+        <span id="lbTitle"></span>
+        <a id="lbCredit" target="_blank" rel="noopener"></a>
+      </figcaption>
+    </figure>
+  </dialog>
+
+  <script src="https://unpkg.com/embla-carousel@8.5.2/embla-carousel.umd.js"></script>
+  <script src="https://unpkg.com/embla-carousel-autoplay@8.5.2/embla-carousel-autoplay.umd.js"></script>
+  <script src="https://unpkg.com/embla-carousel-fade@8.5.2/embla-carousel-fade.umd.js"></script>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

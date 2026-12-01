@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+.claude/settings.local.json
+
+# Obsidian : état local de l'interface, propre à chaque machine
+carnet/.obsidian/workspace*.json
+carnet/.obsidian/cache
+carnet/.trash/
