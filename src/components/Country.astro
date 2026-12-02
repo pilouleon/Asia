@@ -1,5 +1,6 @@
 ---
 import Photos from "./Photos.astro";
+import Bases from "./Bases.astro";
 import { T, IMG, pick, range, days, eur, sized, srcset } from "../lib/trip";
 interface Props { c: (typeof T.countries)[number]; index: number }
 const { c, index } = Astro.props;
@@ -49,8 +50,11 @@ let stopNo = 0;
       </div>
     </div>
 
+    {"bases" in c && c.bases ? (
+      <div class="mt-12 md:order-1 md:mt-0"><Bases bases={c.bases as any} airports={(c as any).airports} /></div>
+    ) : (
     <ol class="route mt-12 md:order-1 md:mt-0">
-      {c.steps.map((s) => {
+      {(c as any).steps.map((s) => {
         if (s.move) {
           return (
             <li class="stop stop-transfer pb-10">
@@ -97,5 +101,6 @@ let stopNo = 0;
         );
       })}
     </ol>
+    )}
   </div>
 </section>

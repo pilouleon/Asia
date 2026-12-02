@@ -10,7 +10,9 @@
 src/data/trip.json      contenu de la page : pays, étapes, budget, visas, saisons
 src/data/images.json    photos Wikimedia Commons (générées par scripts/fetch_images.py)
 src/pages/index.astro   la page
-src/components/         Country (un pays), Photos (bandeau qui glisse)
+src/components/         Country (un pays), Photos (bandeau qui glisse),
+                        Bases + LkMap (Sri Lanka ville par ville, avec la carte de chaque trajet)
+src/data/lk-map.json    contour du Sri Lanka (Natural Earth, domaine public), généré par scripts/lk_outline.py
 src/styles/global.css   thème daisyUI « carnet » + styles du tracé, du billet, des bandeaux
 carnet/                 vault Obsidian (dans le repo, pas sur la landing page)
 ```

@@ -212,3 +212,61 @@
 }
 
 dialog.viewer::backdrop { background: rgb(16 22 20 / 0.92); }
+
+/* Cartes d'étape du Sri Lanka : contour Natural Earth, trajet jaune en pointillés */
+.lk-map { width: 100%; height: auto; overflow: visible; }
+.lk-land { fill: var(--color-base-200); stroke: var(--color-base-300); stroke-width: 1; }
+.lk-ahead { fill: none; stroke: var(--color-muted); stroke-opacity: 0.45; stroke-width: 1; }
+.lk-past { fill: none; stroke: var(--color-ink); stroke-opacity: 0.4; stroke-width: 2.5; }
+.lk-airport { fill: var(--color-ink); }
+.lk-done circle { fill: var(--color-ink); }
+.lk-done text, .lk-num {
+  fill: var(--color-paper);
+  font-family: var(--font-label);
+  font-stretch: 75%;
+  font-weight: 700;
+  font-size: 12px;
+  text-anchor: middle;
+  dominant-baseline: middle;
+}
+.lk-num { fill: var(--color-ink); font-size: 14px; }
+.lk-dot { fill: var(--color-route); stroke: var(--color-ink); stroke-width: 1.5; }
+.lk-pulse { fill: var(--color-route); opacity: 0; transform-box: fill-box; transform-origin: center; }
+.lk-name {
+  font-family: var(--font-label);
+  font-stretch: 75%;
+  font-weight: 700;
+  font-size: 24px;
+  fill: var(--color-ink);
+  paint-order: stroke;
+  stroke: var(--color-paper);
+  stroke-width: 6px;
+  stroke-linejoin: round;
+}
+.lk-leg {
+  fill: none;
+  stroke: var(--color-route);
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-dasharray: 0.1 10;
+}
+.lk-reveal { fill: none; stroke: #fff; stroke-width: 20; stroke-dasharray: 1; stroke-dashoffset: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* le trajet se dessine quand la carte arrive à l'écran, puis les pointillés avancent */
+  .lk-map:not(.is-on) .lk-reveal { stroke-dashoffset: 1; }
+  .lk-map .lk-reveal { transition: stroke-dashoffset 1.4s cubic-bezier(0.5, 0, 0.3, 1) 0.2s; }
+  .lk-map:not(.is-on) .lk-here { transform: scale(0); }
+  .lk-here { transform-box: fill-box; transform-origin: center; transition: transform 0.45s cubic-bezier(0.3, 1.6, 0.5, 1) 1.5s; }
+  .lk-map.is-on .lk-leg { animation: march 0.9s linear infinite; }
+  .lk-map.is-on .lk-pulse { animation: pulse 2.2s ease-out 1.9s infinite; }
+}
+@keyframes march { to { stroke-dashoffset: -10.1; } }
+@keyframes pulse {
+  from { opacity: 0.6; transform: scale(1); }
+  to { opacity: 0; transform: scale(2.6); }
+}
+
+/* cartes d'activités : un peu plus étroites que les bandeaux photo */
+.acts > li { flex-basis: 78%; }
+@media (min-width: 768px) { .acts > li { flex-basis: 40%; } }

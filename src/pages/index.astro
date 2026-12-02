@@ -286,6 +286,12 @@ const base = import.meta.env.BASE_URL;
     });
     viewer.addEventListener("click", (ev) => { if (ev.target === viewer || (ev.target as Element).tagName === "FIGURE") viewer.close(); });
 
+    // Cartes d'étape : le trajet se dessine quand la carte entre à l'écran
+    const io = new IntersectionObserver((es) => {
+      for (const e of es) if (e.isIntersecting) { e.target.classList.add("is-on"); io.unobserve(e.target); }
+    }, { threshold: 0.6 });
+    document.querySelectorAll(".lk-map").forEach((m) => io.observe(m));
+
     // Dock : suit la section visible
     const dock = document.querySelector<HTMLElement>(".dock")!;
     const links = [...dock.querySelectorAll<HTMLAnchorElement>("[data-to]")];
