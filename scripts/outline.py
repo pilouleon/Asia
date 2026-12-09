@@ -1,7 +1,7 @@
-"""Génère src/data/lk-map.json : le contour du Sri Lanka pour les cartes d'étapes.
+"""Génère src/data/maps/<pays>.json : le contour d'un pays pour les cartes d'étapes.
 
 Source : Natural Earth 1:10m Admin 0 Countries (domaine public).
-Usage : python3 scripts/lk_outline.py chemin/vers/ne_10m_admin_0_countries.geojson
+Usage : python3 scripts/outline.py chemin/vers/ne_10m_admin_0_countries.geojson lk|th
 (télécharger le fichier sur github.com/nvkelso/natural-earth-vector, dossier geojson)
 """
 import json
@@ -9,9 +9,13 @@ import math
 import sys
 from pathlib import Path
 
-C = math.cos(math.radians(7.8))  # latitude moyenne du pays
-K = 100  # unités SVG par degré
-EPS = 0.35  # tolérance de simplification, en unités SVG
+# code -> (code ISO3, latitude moyenne, unités SVG par degré, tolérance de simplification)
+# K est choisi pour que chaque carte fasse ~400 unités de haut : les points et
+# les étiquettes (en unités SVG) gardent la même taille d'un pays à l'autre.
+COUNTRIES = {
+    "lk": ("LKA", 7.8, 100, 0.35),
+    "th": ("THA", 13.0, 27, 0.35),
+}
 
 
 def rdp(pts, eps):
@@ -30,10 +34,13 @@ def rdp(pts, eps):
     return [a, b]
 
 
-def main(src):
+def main(src, code):
+    iso, lat, K, EPS = COUNTRIES[code]
+    C = math.cos(math.radians(lat))
     d = json.load(open(src, encoding="utf-8"))
-    f = next(x for x in d["features"] if x["properties"].get("ADM0_A3") == "LKA")
-    polys = f["geometry"]["coordinates"]
+    f = next(x for x in d["features"] if x["properties"].get("ADM0_A3") == iso)
+    geom = f["geometry"]
+    polys = geom["coordinates"] if geom["type"] == "MultiPolygon" else [geom["coordinates"]]
     lons = [p[0] for poly in polys for p in poly[0]]
     lats = [p[1] for poly in polys for p in poly[0]]
     lon0, lat0 = min(lons) - 0.08, max(lats) + 0.08
@@ -53,9 +60,9 @@ def main(src):
         "d": "".join(parts),
         "proj": {"lon0": round(lon0, 4), "lat0": round(lat0, 4), "c": round(C, 6), "k": K},
     }
-    dest = Path(__file__).resolve().parent.parent / "src" / "data" / "lk-map.json"
+    dest = Path(__file__).resolve().parent.parent / "src" / "data" / "maps" / f"{code}.json"
     dest.write_text(json.dumps(out) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], sys.argv[2])

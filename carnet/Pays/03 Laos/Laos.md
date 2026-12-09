@@ -1,5 +1,5 @@
 ---
-debut: 2027-01-28
+debut: 2027-01-26
 fin: 2027-02-21
 duree: "3,5 sem"
 budget_par_jour_par_personne: 50
@@ -7,7 +7,7 @@ tags: [pays]
 ---
 # 🇱🇦 Laos
 
-[[Roadtrip Asie|← Roadtrip]] · 28 janv. 2027 → 21 févr. 2027 (3,5 sem)
+[[Roadtrip Asie|← Roadtrip]] · 26 janv. 2027 → 21 févr. 2027 (3,5 sem)
 
 > Slow boat sur le Mékong, Luang Prabang, boucle de Thakhek à moto
 
@@ -27,4 +27,4 @@ Visa à l'arrivée ou e-visa · 30 j · ~40 $ · carte d'arrivée LDIF · prévo
 Sec et doux, avant les fumées. Le Têt (début février 2027) tombe pendant le Laos : pas de transports pris d'assaut au Vietnam.
 
 ## Budget
-24 j × 50 €/j/pers. × 2 = **2 400 €**
+26 j × 50 € par jour à deux = **1 300 €**

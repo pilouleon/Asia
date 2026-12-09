@@ -67,19 +67,48 @@ PLACES = {
     # Thaïlande
     "th-hero": ("Railay beach Krabi longtail", ["railay", "krabi"]),
     "railay": ("Railay beach", ["railay"]),
+    "railay-phranang": ("Phra Nang beach Railay", ["phra nang", "phranang"]),
+    "railay-climbing": ("rock climbing Railay Krabi", ["climb"]),
+    "railay-west": ("Railay West beach sunset", ["railay"]),
+    "phi-phi": ("Ko Phi Phi viewpoint", ["phi phi", "phiphi", "phi-phi"]),
+    "phi-phi-night": ("Ko Phi Phi Loh Dalum beach", ["dalum", "phi phi", "phiphi"]),
+    "maya-bay": ("Maya Bay Ko Phi Phi Leh", ["maya"]),
+    "bamboo-island": ("Bamboo Island Ko Mai Phai Phi Phi", ["bamboo", "mai phai"]),
     "koh-lanta": ("Ko Lanta beach", ["lanta"]),
-    "phi-phi": ("Ko Phi Phi", ["phi phi", "phiphi", "phi-phi"]),
-    "koh-lipe": ("Ko Lipe", ["lipe"]),
+    "emerald-cave": ("Emerald Cave Ko Muk", ["emerald", "morakot", "muk", "mook"]),
+    "lanta-old-town": ("Ko Lanta old town", ["lanta"]),
+    "lanta-dive": ("manta ray Thailand Andaman diving", ["manta"]),
+    "cheow-lan": ("Cheow Lan Lake Khao Sok", ["cheow", "chiao lan", "ratchaprapha", "khao sok"]),
+    "khao-sok": ("Khao Sok National Park rainforest", ["khao sok"]),
+    "sok-river": ("Sok river Khao Sok", ["sok"]),
     "grand-palace": ("Grand Palace Bangkok Wat Phra Kaew", ["grand palace", "phra kaew"]),
-    "wat-pho": ("Wat Pho Bangkok", ["wat pho"]),
-    "chinatown-bkk": ("Yaowarat Road Bangkok Chinatown", ["yaowarat", "chinatown"]),
+    "wat-pho": ("Wat Pho Bangkok reclining Buddha", ["wat pho", "reclining"]),
+    "wat-arun": ("Wat Arun Bangkok", ["wat arun"]),
+    "chinatown-bkk": ("Yaowarat Road Bangkok Chinatown night", ["yaowarat", "chinatown"]),
+    "muay-thai": ("Muay Thai fight Bangkok stadium", ["muay", "boxing", "rajadamnern", "lumpinee"]),
+    "chatuchak": ("Chatuchak weekend market", ["chatuchak", "jatujak"]),
+    "ayutthaya-head": ("Buddha head tree roots Wat Mahathat Ayutthaya", ["mahathat", "ayutthaya"]),
+    "chaiwatthanaram": ("Wat Chaiwatthanaram Ayutthaya", ["chaiwatthanaram"]),
+    "th-sleeper": ("sleeper train Thailand berth", ["sleep", "train", "berth"]),
     "chiang-mai": ("Wat Chedi Luang Chiang Mai", ["chiang mai", "chedi luang"]),
     "doi-suthep": ("Wat Phra That Doi Suthep", ["doi suthep"]),
     "elephant-sanctuary": ("elephant nature park Chiang Mai", ["elephant"]),
-    "pai": ("Pai Thailand canyon", ["pai"]),
-    "mae-hong-son": ("Mae Hong Son", ["mae hong son"]),
+    "th-cooking": ("Thai green curry", ["curry", "thai"]),
+    "sticky-waterfall": ("Bua Tong sticky waterfall Chiang Mai", ["bua tong", "bua thong", "sticky", "nam phu chet si"]),
+    "cm-walking-street": ("Chiang Mai Sunday walking street market", ["walking street", "chiang mai", "night market"]),
+    "bo-sang": ("Bo Sang umbrella", ["bo sang", "bosang", "borsang", "umbrella"]),
+    "pai": ("Pai Canyon Thailand", ["pai"]),
+    "tham-lod": ("Tham Lod cave Pang Mapha", ["tham lod", "tham lot", "lod cave", "lot cave"]),
+    "yun-lai": ("Pai valley mist morning Mae Hong Son", ["pai", "mist", "fog"]),
+    "pai-hot-spring": ("hot spring Pai Mae Hong Son", ["hot spring", "pai"]),
+    "pai-bamboo": ("Boon Ko Ku So bamboo bridge Pai", ["bamboo", "boon ko", "kho ku so"]),
     "white-temple": ("Wat Rong Khun white temple", ["rong khun", "white temple"]),
     "blue-temple": ("Wat Rong Suea Ten blue temple", ["rong suea", "rong seua", "blue temple"]),
+    "baan-dam": ("Baan Dam Museum Chiang Rai black house", ["baan dam", "ban dam", "black house"]),
+    "phu-chi-fa": ("Phu Chi Fa sea of mist", ["phu chi fa", "phu chee fa", "phu chi fah"]),
+    "cr-clock-tower": ("Chiang Rai clock tower", ["clock tower", "chiang rai"]),
+    "golden-triangle": ("Golden Triangle Mekong Sop Ruak", ["golden triangle", "sop ruak"]),
+    "chiang-khong": ("Chiang Khong Mekong", ["chiang khong"]),
     # Laos
     "la-hero": ("Luang Prabang Mekong", ["luang prabang"]),
     "slow-boat": ("Mekong slow boat Pakbeng Laos", ["boat", "pakbeng", "pak beng"]),
@@ -247,14 +276,21 @@ def main():
         t = out.read_text(encoding="utf-8")
         result = json.loads(t[t.index("{"):t.rindex("}") + 1])
         result = {k: [i for i in v if not EXCLUDE.search(i["title"])] for k, v in result.items()}
-    todo = [k for k in PLACES if len(result.get(k, [])) < 2]
+    # D'abord les lieux jamais cherchés, puis ceux qui ont moins de 2 photos
+    todo = [k for k in PLACES if k not in result] + [k for k in PLACES if k in result and len(result[k]) < 2]
+
+    def save():
+        ordered = {k: result.get(k, []) for k in PLACES}
+        out.write_text(json.dumps(ordered, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
     for key in todo:
         key, imgs = fetch(key)
         if len(imgs) >= len(result.get(key, [])):
             result[key] = imgs
         print(f"{key:20s} {len(imgs)}", flush=True)
+        save()  # au fil de l'eau : on peut interrompre et reprendre
+    save()
     result = {k: result.get(k, []) for k in PLACES}
-    out.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     missing = [k for k, v in result.items() if not v]
     print("\nmanquants :", missing or "aucun")
 

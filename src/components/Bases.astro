@@ -1,22 +1,35 @@
 ---
 /** Un pays détaillé ville par ville : où l'on dort, comment on y va, ce qu'on fait autour. */
-import LkMap from "./LkMap.astro";
-import { IMG, days, sized, srcset, cleanTitle } from "../lib/trip";
+import StepMap from "./StepMap.astro";
+import { IMG, days, dayMonth, sized, srcset, cleanTitle } from "../lib/trip";
 
 type Act = { title: string; text: string; img: string; safari?: boolean; optional?: boolean };
 type Base = {
   id: string; name: string; from: string; to: string; lat: number; lon: number;
   get: { how: string; time: string; text: string };
-  intro: string; tag?: string; warn?: string; train?: string; trainImg?: string; acts: Act[];
+  intro: string; tag?: string; warn?: string; train?: string; trainImg?: string; trainCaption?: string; acts: Act[];
 };
-interface Props { bases: Base[]; airports: { in: string; out: string } }
-const { bases, airports } = Astro.props;
+type Point = { name: string; lat: number; lon: number };
+/** in / out : les phrases d'arrivée et de départ ; entry / exit : les points sur la carte. */
+type Airports = {
+  in: string; out: string;
+  entry: Point & { from: string };
+  exit: Point & { label: string; date: string };
+};
+interface Props { code: string; bases: Base[]; airports: Airports }
+const { code, bases, airports } = Astro.props;
+const { entry, exit } = airports;
 
 const HOW: Record<string, string> = {
   taxi: "en taxi", chauffeur: "en voiture avec chauffeur", train: "en train",
-  bus: "en bus", "tuk-tuk": "en tuk-tuk",
+  bus: "en bus", "tuk-tuk": "en tuk-tuk", plane: "en avion", ferry: "en ferry",
+  longtail: "en long-tail", minibus: "en minibus", "night-train": "en train de nuit",
 };
-const short = (iso: string) => new Date(iso + "T12:00:00").getDate();
+/** « 12 → 14 déc. », ou « 31 déc. → 2 janv. » à cheval sur deux mois */
+const span = (a: string, b: string) => {
+  const A = dayMonth(a, true), B = dayMonth(b, true);
+  return A.split(" ")[1] === B.split(" ")[1] ? `${A.split(" ")[0]} → ${B}` : `${A} → ${B}`;
+};
 const nights = (n: number) => (n > 1 ? `${n} nuits` : "1 nuit");
 ---
 <div class="md:order-1">
@@ -26,7 +39,7 @@ const nights = (n: number) => (n > 1 ? `${n} nuits` : "1 nuit");
   <ol class="route mt-10">
     {bases.map((b, i) => {
       const n = days(b.from, b.to);
-      const prev = i === 0 ? "l'aéroport" : bases[i - 1].name;
+      const prev = i === 0 ? entry.from : bases[i - 1].name;
       return (
         <>
           <li class="stop stop-transfer pb-8">
@@ -38,25 +51,25 @@ const nights = (n: number) => (n > 1 ? `${n} nuits` : "1 nuit");
               <div class="mt-4 max-w-[38rem]">
                 <p>{b.train}</p>
                 {b.trainImg && IMG(b.trainImg)[0] && (
-                  <button type="button" class="mt-3 block w-full cursor-zoom-in" data-view={sized(IMG(b.trainImg)[0].src, 1280)} data-title="Le train de la montagne" data-credit={[IMG(b.trainImg)[0].author, IMG(b.trainImg)[0].license].filter(Boolean).join(", ")} data-page={IMG(b.trainImg)[0].page} aria-label="Agrandir : le train de la montagne">
-                    <img src={sized(IMG(b.trainImg)[0].src, 960)} srcset={srcset(IMG(b.trainImg)[0].src)} sizes="(min-width: 768px) 600px, 90vw" alt="Le train bleu dans les plantations de thé" loading="lazy" decoding="async" class="aspect-[16/9] w-full rounded-sm object-cover bg-base-300" />
+                  <button type="button" class="mt-3 block w-full cursor-zoom-in" data-view={sized(IMG(b.trainImg)[0].src, 1280)} data-title={b.trainCaption ?? "Le train de la montagne"} data-credit={[IMG(b.trainImg)[0].author, IMG(b.trainImg)[0].license].filter(Boolean).join(", ")} data-page={IMG(b.trainImg)[0].page} aria-label={`Agrandir : ${(b.trainCaption ?? "Le train de la montagne").toLowerCase()}`}>
+                    <img src={sized(IMG(b.trainImg)[0].src, 960)} srcset={srcset(IMG(b.trainImg)[0].src)} sizes="(min-width: 768px) 600px, 90vw" alt={b.trainCaption ?? "Le train bleu dans les plantations de thé"} loading="lazy" decoding="async" class="aspect-[16/9] w-full rounded-sm object-cover bg-base-300" />
                   </button>
                 )}
               </div>
             )}
           </li>
-          <li class="stop pb-14" id={`lk-${b.id}`}>
+          <li class="stop pb-14" id={`${code.toLowerCase()}-${b.id}`}>
             <span class="stop-dot" aria-hidden="true">{i + 1}</span>
             <div class="grid grid-cols-[1fr_9.5rem] gap-x-3 md:grid-cols-[1fr_12rem] md:gap-x-8">
               <div>
                 <p class="label text-sm text-muted">
-                  {short(b.from)} → {short(b.to)} déc., {nights(n)}
+                  {span(b.from, b.to)}, {nights(n)}
                   {b.tag && <span class="ml-2 text-laterite">{b.tag}</span>}
                 </p>
                 <h3 class="mt-1 text-2xl leading-tight font-medium md:text-[1.75rem]">{b.name}</h3>
                 <p class="mt-2">{b.intro}</p>
               </div>
-              <LkMap bases={bases} at={i} uid={b.id} />
+              <StepMap code={code} bases={bases} entry={entry} exit={exit} at={i} uid={`${code}-${b.id}`} />
             </div>
             {b.warn && (
               <p class="mt-4 max-w-[38rem] rounded-sm bg-route/25 p-3 text-base">
@@ -111,10 +124,10 @@ const nights = (n: number) => (n > 1 ? `${n} nuits` : "1 nuit");
       <span class="stop-dot" aria-hidden="true"></span>
       <div class="grid grid-cols-[1fr_9.5rem] gap-x-3 md:grid-cols-[1fr_12rem] md:gap-x-8">
         <div>
-          <p class="label text-sm text-muted">Départ, 29 déc.</p>
+          <p class="label text-sm text-muted">{exit.label}, {dayMonth(exit.date, true)}</p>
           <p class="mt-1">{airports.out}</p>
         </div>
-        <LkMap bases={bases} at={bases.length} uid="depart" />
+        <StepMap code={code} bases={bases} entry={entry} exit={exit} at={bases.length} uid={`${code}-depart`} />
       </div>
     </li>
   </ol>

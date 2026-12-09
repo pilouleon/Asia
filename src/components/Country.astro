@@ -51,7 +51,7 @@ let stopNo = 0;
     </div>
 
     {"bases" in c && c.bases ? (
-      <div class="mt-12 md:order-1 md:mt-0"><Bases bases={c.bases as any} airports={(c as any).airports} /></div>
+      <div class="mt-12 md:order-1 md:mt-0"><Bases code={c.code} bases={c.bases as any} airports={(c as any).airports} /></div>
     ) : (
     <ol class="route mt-12 md:order-1 md:mt-0">
       {(c as any).steps.map((s) => {

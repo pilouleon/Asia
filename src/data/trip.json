@@ -1,7 +1,7 @@
 {
  "title": "Roadtrip Asie du Sud-Est",
  "author": "@pilou",
- "updated": "26 nov. 2026",
+ "updated": "9 déc. 2026",
  "start": "2026-12-08",
  "end": "2027-06-06",
  "travelers": 2,
@@ -27,7 +27,20 @@
    "season": "Côte sud et montagnes en bonne saison, mais El Niño rend décembre plus pluvieux que d'habitude : on garde une demi-journée de marge au début. La côte est, sous la mousson, est pour un autre voyage.",
    "airports": {
     "in": "Arrivée à Colombo (CMB), l'aéroport de Katunayake, à 20 min de Negombo.",
-    "out": "Départ de Colombo (CMB) le 29 décembre pour Bangkok, à 2 h de Galle par l'autoroute."
+    "out": "Départ de Colombo (CMB) le 29 décembre pour Bangkok, à 2 h de Galle par l'autoroute.",
+    "entry": {
+     "name": "Aéroport",
+     "lat": 7.18,
+     "lon": 79.884,
+     "from": "l'aéroport"
+    },
+    "exit": {
+     "name": "Colombo (CMB)",
+     "lat": 7.18,
+     "lon": 79.884,
+     "label": "Départ",
+     "date": "2026-12-29"
+    }
    },
    "bases": [
     {
@@ -368,71 +381,415 @@
    "flag": "🇹🇭",
    "accent": "#1C8C8C",
    "start": "2026-12-29",
-   "end": "2027-01-28",
+   "end": "2027-01-26",
    "duration": "4 sem",
-   "pitch": "Îles côté Andaman, Bangkok, Chiang Mai, Pai",
+   "pitch": "Réveillon sur une île, plages de la mer d'Andaman, jungle de Khao Sok, Bangkok, puis le nord par le train de nuit",
    "hero": "th-hero",
    "budget": {
-    "days": 30,
+    "days": 28,
     "perDay": 65
    },
-   "visa": "Exemption · 30 j · TDAC en ligne",
-   "season": "Meilleure période côté Andaman, nord frais et sec. Passer au nord avant février évite la saison des brûlis.",
-   "steps": [
-    {
-     "move": true,
-     "title": "Vol Colombo → Bangkok, puis low-cost vers Krabi",
-     "icon": "plane"
+   "visa": "Exemption · 30 j (60 avec la prolongation) · TDAC en ligne",
+   "season": "Janvier, c'est la meilleure période : mer calme et sèche côté Andaman, nord frais et ensoleillé (10 °C la nuit à Pai). On quitte le nord fin janvier, avant la saison des brûlis.",
+   "airports": {
+    "in": "Vol Colombo → Bangkok le 29 décembre, puis un vol low-cost vers Krabi (1 h 20). On passe l'immigration à Bangkok : remplir la TDAC, la carte d'arrivée en ligne, dans les 3 jours avant.",
+    "out": "Le 26 au matin, on traverse le pont de l'Amitié pour Huay Xai, au Laos, et on monte dans le slow boat. C'est notre 29ᵉ jour en Thaïlande : un jour de marge sur les 30 de l'exemption.",
+    "entry": {
+     "name": "Krabi (KBV)",
+     "lat": 8.099,
+     "lon": 98.986,
+     "from": "l'aéroport de Krabi"
     },
+    "exit": {
+     "name": "Huay Xai (Laos)",
+     "lat": 20.276,
+     "lon": 100.413,
+     "label": "Frontière",
+     "date": "2027-01-26"
+    }
+   },
+   "bases": [
     {
-     "title": "Îles Andaman",
-     "days": "10-12 j",
-     "text": "Railay, Koh Lanta, Koh Phi Phi ou Koh Lipe.",
-     "tag": "Nouvel An sur une île",
-     "imgs": [
-      "railay",
-      "koh-lanta",
-      "phi-phi",
-      "koh-lipe"
+     "id": "railay",
+     "name": "Railay",
+     "from": "2026-12-29",
+     "to": "2026-12-31",
+     "lat": 8.011,
+     "lon": 98.838,
+     "get": {
+      "how": "longtail",
+      "time": "1 h",
+      "text": "taxi jusqu'à Ao Nang, puis 15 min de bateau"
+     },
+     "intro": "Une presqu'île coupée de la route par les falaises : on n'y arrive qu'en long-tail. Pas de voitures, du calcaire partout, l'eau turquoise.",
+     "acts": [
+      {
+       "title": "Phra Nang Beach",
+       "text": "La plus belle plage de la presqu'île, sous les falaises. Au bout, la grotte de la princesse et ses offrandes de pêcheurs (des phallus en bois, si si).",
+       "img": "railay-phranang"
+      },
+      {
+       "title": "Initiation à l'escalade",
+       "text": "Railay est l'un des grands spots d'escalade du monde. Une demi-journée avec moniteur, sans expérience, environ 1 000 à 1 500 bahts par personne.",
+       "img": "railay-climbing"
+      },
+      {
+       "title": "Le belvédère et le lagon",
+       "text": "Un sentier très raide, avec des cordes et de la boue rouge : 20 minutes jusqu'à la vue sur les deux plages. La descente au lagon est plus sportive. Des chaussures qui ne craignent rien.",
+       "img": "railay"
+      },
+      {
+       "title": "Kayak autour des falaises",
+       "text": "Location sur Railay West en fin d'après-midi, on longe les parois jusqu'à Phra Nang et on rentre au coucher du soleil.",
+       "img": "railay-west"
+      }
      ]
     },
     {
-     "title": "Bangkok",
-     "days": "3 j",
-     "text": "Grand Palais, Wat Pho, marchés, Chinatown.",
-     "imgs": [
-      "grand-palace",
-      "wat-pho",
-      "chinatown-bkk"
+     "id": "phi-phi",
+     "name": "Koh Phi Phi",
+     "from": "2026-12-31",
+     "to": "2027-01-02",
+     "lat": 7.738,
+     "lon": 98.77,
+     "tag": "Réveillon",
+     "get": {
+      "how": "ferry",
+      "time": "1 h 30",
+      "text": "depuis la plage de Railay"
+     },
+     "intro": "L'île des cartes postales et des nuits blanches. Deux nuits, pour fêter le Nouvel An sur la plage.",
+     "warn": "C'est la nuit la plus chère et la plus demandée de l'année sur l'île : réserver le logement et le ferry maintenant.",
+     "acts": [
+      {
+       "title": "Le réveillon à Loh Dalum",
+       "text": "Feu d'artifice, jongleurs de feu, seaux de cocktails, on danse sur le sable jusqu'au matin. Pour dormir quand même, on loge côté Long Beach, à 15 min en bateau-taxi.",
+       "img": "phi-phi-night"
+      },
+      {
+       "title": "Maya Bay au lever du jour",
+       "text": "La baie du film La Plage. Un long-tail privé vers 7 h, avant les bateaux de Phuket, avec Pileh Lagoon et la grotte des Vikings sur le chemin. Parc national 400 bahts. On regarde la baie depuis la plage, la baignade y est interdite.",
+       "img": "maya-bay"
+      },
+      {
+       "title": "Le point de vue",
+       "text": "30 minutes de marches au-dessus du village, pour voir les deux baies en forme de papillon. Au coucher du soleil.",
+       "img": "phi-phi"
+      },
+      {
+       "title": "Snorkeling à Bamboo Island",
+       "text": "Sable blanc, eau claire, et à Shark Point les petits requins à pointe noire, inoffensifs, le matin.",
+       "img": "bamboo-island"
+      }
      ]
     },
     {
-     "title": "Chiang Mai",
-     "days": "4-5 j",
-     "text": "Vieille ville, Doi Suthep, cours de cuisine, sanctuaire d'éléphants éthique (sans balade à dos d'éléphant).",
-     "imgs": [
-      "chiang-mai",
-      "doi-suthep",
-      "elephant-sanctuary"
+     "id": "lanta",
+     "name": "Koh Lanta",
+     "from": "2027-01-02",
+     "to": "2027-01-07",
+     "lat": 7.58,
+     "lon": 99.04,
+     "tag": "On se pose",
+     "get": {
+      "how": "ferry",
+      "time": "1 h 30",
+      "text": ""
+     },
+     "intro": "La grande île tranquille, avec de longues plages et des couchers de soleil sur la mer. Cinq nuits pour se poser : bouquin, baignade, massage, et une ou deux sorties en bateau.",
+     "acts": [
+      {
+       "title": "Les plages de la côte ouest",
+       "text": "Long Beach pour les couchers de soleil et les bars les pieds dans le sable ; plus au sud, Kantiang Bay et Bamboo Bay, presque vides.",
+       "img": "koh-lanta"
+      },
+      {
+       "title": "L'excursion des 4 îles",
+       "text": "La sortie préférée de Lanta : à Koh Mook, on nage dans le noir à travers la grotte d'Émeraude jusqu'à une plage cachée, puis Koh Kradan et Koh Ngai pour le snorkeling. Environ 1 200 à 1 800 bahts.",
+       "img": "emerald-cave"
+      },
+      {
+       "title": "Le tour de l'île à scooter",
+       "text": "La vieille ville sur pilotis côté est, les villages de pêcheurs, et le parc national au bout sud, avec son phare et ses singes.",
+       "img": "lanta-old-town"
+      },
+      {
+       "title": "Plonger à Hin Daeng",
+       "text": "Parmi les plus beaux sites de plongée du pays, et janvier est la saison des raies manta. Baptême possible ; sinon snorkeling aux îles Koh Haa.",
+       "img": "lanta-dive",
+       "optional": true
+      }
      ]
     },
     {
-     "title": "Pai",
-     "days": "3-4 j",
-     "text": "À scooter. Si la route nous plaît, la boucle de Mae Hong Son est un bon échauffement avant Ha Giang.",
-     "icon": "bike",
-     "imgs": [
-      "pai",
-      "mae-hong-son"
+     "id": "khao-sok",
+     "name": "Khao Sok",
+     "from": "2027-01-07",
+     "to": "2027-01-09",
+     "lat": 8.917,
+     "lon": 98.528,
+     "get": {
+      "how": "minibus",
+      "time": "5 h",
+      "text": ""
+     },
+     "intro": "Une forêt tropicale plus vieille que l'Amazonie, et un lac turquoise entre des pitons de calcaire. Le grand changement de décor entre les plages et Bangkok.",
+     "acts": [
+      {
+       "title": "Une nuit sur le lac Cheow Lan",
+       "text": "Deux jours en long-tail entre les falaises, une grotte, du kayak, et la nuit dans un bungalow flottant. Réveil dans la brume, avec les gibbons. Environ 2 500 à 3 500 bahts par personne, repas compris, réservé par notre logement.",
+       "img": "cheow-lan"
+      },
+      {
+       "title": "La jungle de nuit",
+       "text": "Une sortie à la lampe avec un guide : grenouilles, scorpions, serpents, et avec de la chance des calaos au retour du jour.",
+       "img": "khao-sok"
+      },
+      {
+       "title": "Descendre la rivière Sok",
+       "text": "En bouée ou en canoë, au pied des falaises, en regardant les singes dans les arbres.",
+       "img": "sok-river"
+      }
      ]
     },
     {
-     "title": "Chiang Rai",
-     "days": "2 j",
-     "text": "Temple blanc, Temple bleu, puis la frontière à Chiang Khong.",
-     "imgs": [
-      "white-temple",
-      "blue-temple"
+     "id": "bangkok",
+     "name": "Bangkok",
+     "from": "2027-01-09",
+     "to": "2027-01-12",
+     "lat": 13.752,
+     "lon": 100.494,
+     "get": {
+      "how": "plane",
+      "time": "1 h 15",
+      "text": "de Surat Thani à Don Mueang, à 1 h 45 de route du lac"
+     },
+     "intro": "Trois nuits dans la démesure. On dort près du fleuve, vers Chinatown ou Banglamphu, pour tout faire en bateau et à pied.",
+     "acts": [
+      {
+       "title": "Le Grand Palais",
+       "text": "Le Bouddha d'émeraude et les toits dorés. À l'ouverture, 8 h 30, avant la chaleur et les groupes. Épaules et genoux couverts. 500 bahts.",
+       "img": "grand-palace"
+      },
+      {
+       "title": "Wat Pho et un massage",
+       "text": "Le Bouddha couché de 46 mètres, puis un massage thaï à l'école du temple, la plus ancienne du pays.",
+       "img": "wat-pho"
+      },
+      {
+       "title": "Wat Arun au coucher du soleil",
+       "text": "On traverse le fleuve en bac pour quelques bahts, ou on le regarde s'allumer depuis un rooftop en face.",
+       "img": "wat-arun"
+      },
+      {
+       "title": "Chinatown la nuit",
+       "text": "Yaowarat après 18 h : les néons, les stands de rue, les nouilles et les fruits de mer. Le meilleur dîner de Bangkok.",
+       "img": "chinatown-bkk"
+      },
+      {
+       "title": "Un vrai combat de Muay Thai",
+       "text": "Au stade Rajadamnern ou au Lumpinee, avec l'orchestre, les parieurs et les cris. On regarde le programme de la semaine. Environ 1 500 à 2 000 bahts.",
+       "img": "muay-thai"
+      },
+      {
+       "title": "Le marché de Chatuchak",
+       "text": "Le dimanche 10 : 15 000 stands, on s'y perd une matinée.",
+       "img": "chatuchak"
+      }
+     ]
+    },
+    {
+     "id": "ayutthaya",
+     "name": "Ayutthaya",
+     "from": "2027-01-12",
+     "to": "2027-01-13",
+     "lat": 14.355,
+     "lon": 100.568,
+     "tag": "Nuit dans le train",
+     "get": {
+      "how": "train",
+      "time": "1 h 30",
+      "text": "depuis la gare Krung Thep Aphiwat"
+     },
+     "intro": "L'ancienne capitale du Siam, en ruines. On la visite à vélo, les sacs à la consigne de la gare, et on monte dans le train de nuit pour Chiang Mai le soir même.",
+     "acts": [
+      {
+       "title": "Les temples à vélo",
+       "text": "Wat Mahathat et sa tête de Bouddha prise dans les racines d'un figuier, puis les trois chedis de Wat Phra Si Sanphet. Vélos loués en face de la gare.",
+       "img": "ayutthaya-head"
+      },
+      {
+       "title": "Wat Chaiwatthanaram au coucher du soleil",
+       "text": "Le plus beau temple de la ville, au bord du fleuve, juste avant d'aller prendre le train.",
+       "img": "chaiwatthanaram"
+      }
+     ]
+    },
+    {
+     "id": "chiang-mai",
+     "name": "Chiang Mai",
+     "from": "2027-01-13",
+     "to": "2027-01-18",
+     "lat": 18.788,
+     "lon": 98.986,
+     "get": {
+      "how": "night-train",
+      "time": "12 h",
+      "text": "en couchettes"
+     },
+     "train": "On embarque à Ayutthaya en début de soirée. Les banquettes deviennent des lits superposés avec rideaux, et on se réveille vers 7 h au milieu des montagnes. Environ 1 000 bahts la couchette du bas en 2ᵉ classe climatisée. Réserver maintenant sur D-Ticket, le site de la SRT : les couchettes du bas partent en premier.",
+     "trainImg": "th-sleeper",
+     "trainCaption": "Le train de nuit pour Chiang Mai",
+     "intro": "La ville aux 300 temples, dans les montagnes du nord. Le matin il fait 15 °C : un pull. On loge dans la vieille ville, entre les douves.",
+     "acts": [
+      {
+       "title": "Les temples de la vieille ville",
+       "text": "Wat Chedi Luang, Wat Phra Singh, et le « monk chat » de Wat Chedi Luang : on s'assoit et on discute avec des moines.",
+       "img": "chiang-mai"
+      },
+      {
+       "title": "Doi Suthep par le sentier des moines",
+       "text": "On monte à pied dans la forêt jusqu'au petit temple de Wat Pha Lat, puis en songthaew jusqu'à la pagode dorée de Doi Suthep, au-dessus de la ville.",
+       "img": "doi-suthep"
+      },
+      {
+       "title": "Un sanctuaire d'éléphants éthique",
+       "text": "On les nourrit, on marche avec eux, on les regarde se baigner, sans jamais monter dessus. Elephant Nature Park est la référence : réserver dès maintenant.",
+       "img": "elephant-sanctuary"
+      },
+      {
+       "title": "Cours de cuisine dans une ferme",
+       "text": "Le marché le matin, le potager, puis curry vert, pad thaï et khao soi. Une journée, environ 1 000 à 1 500 bahts.",
+       "img": "th-cooking"
+      },
+      {
+       "title": "La cascade collante",
+       "text": "À Bua Thong, le calcaire n'est pas glissant : on remonte la cascade à pied, à mains nues. 1 h de route.",
+       "img": "sticky-waterfall"
+      },
+      {
+       "title": "Les marchés du week-end",
+       "text": "Samedi 16, Wualai Road ; dimanche 17, le grand Sunday Walking Street. On y mange un khao soi, la soupe de nouilles au curry de Chiang Mai.",
+       "img": "cm-walking-street"
+      },
+      {
+       "title": "La fête des ombrelles de Bo Sang",
+       "text": "Prévue du 15 au 17 janvier (dates confirmées deux mois avant) : défilés d'ombrelles peintes à la main, à 30 minutes de la ville.",
+       "img": "bo-sang",
+       "optional": true
+      }
+     ]
+    },
+    {
+     "id": "pai",
+     "name": "Pai",
+     "from": "2027-01-18",
+     "to": "2027-01-22",
+     "lat": 19.359,
+     "lon": 98.441,
+     "tag": "On se pose",
+     "get": {
+      "how": "minibus",
+      "time": "3 h",
+      "text": "par la route aux 762 virages (un cachet contre le mal des transports)"
+     },
+     "intro": "Le village bohème des montagnes : rizières, cascades, sources chaudes, et un marché de nuit tous les soirs. Quatre nuits dans un bungalow au milieu des champs, pour ralentir. Les nuits sont froides : une polaire.",
+     "warn": "Scooter : sans permis moto et permis international, l'assurance ne nous couvre pas, et la police contrôle à la sortie de Pai. Sinon, songthaews et sorties à la journée avec chauffeur.",
+     "acts": [
+      {
+       "title": "Pai Canyon au coucher du soleil",
+       "text": "Des crêtes de terre rouge étroites, sans barrière, au-dessus de la forêt. On y va une heure avant.",
+       "img": "pai"
+      },
+      {
+       "title": "La grotte de Tham Lod",
+       "text": "À une heure de route. On traverse la grotte en radeau de bambou à la lanterne ; au crépuscule, des milliers de martinets y rentrent.",
+       "img": "tham-lod"
+      },
+      {
+       "title": "La mer de nuages de Yun Lai",
+       "text": "Au lever du soleil, la vallée sous la brume. Il fait 10 °C : on garde la polaire.",
+       "img": "yun-lai"
+      },
+      {
+       "title": "Sources chaudes et cascades",
+       "text": "Les bassins de Sai Ngam dans la forêt, puis la cascade de Mo Paeng, où on glisse sur la roche.",
+       "img": "pai-hot-spring"
+      },
+      {
+       "title": "Le pont de bambou",
+       "text": "Boon Ko Ku So : 800 mètres de bambou tressé au-dessus des rizières, jusqu'à un temple au milieu des champs.",
+       "img": "pai-bamboo"
+      }
+     ]
+    },
+    {
+     "id": "chiang-rai",
+     "name": "Chiang Rai",
+     "from": "2027-01-22",
+     "to": "2027-01-25",
+     "lat": 19.91,
+     "lon": 99.84,
+     "get": {
+      "how": "minibus",
+      "time": "6 h",
+      "text": "en général avec un changement à Chiang Mai"
+     },
+     "intro": "Plus calme que Chiang Mai, avec les temples les plus fous du pays.",
+     "acts": [
+      {
+       "title": "Le Temple blanc",
+       "text": "Wat Rong Khun, l'œuvre d'un artiste vivant : tout blanc et miroirs, avec Spider-Man et Neo cachés dans les fresques. À l'ouverture, 8 h.",
+       "img": "white-temple"
+      },
+      {
+       "title": "Le Temple bleu",
+       "text": "Wat Rong Suea Ten, bleu électrique et or, gratuit.",
+       "img": "blue-temple"
+      },
+      {
+       "title": "La Maison noire",
+       "text": "Baan Dam, le contrepoint du Temple blanc : des maisons noires remplies de cornes, de peaux et d'os. Étrange et fascinant.",
+       "img": "baan-dam"
+      },
+      {
+       "title": "Phu Chi Fa au lever du soleil",
+       "text": "La mer de nuages sur le Laos, depuis une crête à 1 600 m. Départ à 3 h du matin, en sortie organisée. Janvier est la meilleure saison.",
+       "img": "phu-chi-fa",
+       "optional": true
+      },
+      {
+       "title": "La tour de l'horloge",
+       "text": "Son et lumière à 19 h, 20 h et 21 h, puis le marché de nuit à côté.",
+       "img": "cr-clock-tower"
+      }
+     ]
+    },
+    {
+     "id": "chiang-khong",
+     "name": "Chiang Khong",
+     "from": "2027-01-25",
+     "to": "2027-01-26",
+     "lat": 20.262,
+     "lon": 100.405,
+     "get": {
+      "how": "bus",
+      "time": "2 h 30",
+      "text": "le bus vert depuis la gare routière"
+     },
+     "intro": "Une petite ville au bord du Mékong, face au Laos. Une nuit, pour passer la frontière tôt et ne pas rater le slow boat.",
+     "acts": [
+      {
+       "title": "Le Triangle d'or en chemin",
+       "text": "Sop Ruak, là où la Thaïlande, le Laos et la Birmanie se rejoignent sur le Mékong, et la Maison de l'opium. Si on prend une voiture avec chauffeur plutôt que le bus.",
+       "img": "golden-triangle",
+       "optional": true
+      },
+      {
+       "title": "Le Mékong au coucher du soleil",
+       "text": "Une Chang fraîche sur une terrasse au bord du fleuve, en regardant le Laos.",
+       "img": "chiang-khong"
+      }
      ]
     }
    ]
@@ -443,13 +800,13 @@
    "name": "Laos",
    "flag": "🇱🇦",
    "accent": "#4D7C3A",
-   "start": "2027-01-28",
+   "start": "2027-01-26",
    "end": "2027-02-21",
    "duration": "3,5 sem",
    "pitch": "Slow boat sur le Mékong, Luang Prabang, boucle de Thakhek à moto",
    "hero": "la-hero",
    "budget": {
-    "days": 24,
+    "days": 26,
     "perDay": 50
    },
    "visa": "Visa à l'arrivée ou e-visa · 30 j · ~40 $",
@@ -824,7 +1181,7 @@
    "id": "thailande",
    "month": "Janv.",
    "icon": "waves",
-   "text": "Meilleure période côté Andaman (Krabi, Koh Lanta), nord frais et sec. Partir du nord avant février évite les fumées de mars-avril."
+   "text": "Mer calme côté Andaman, nord frais et sec. On quitte le nord fin janvier, avant les fumées des brûlis."
   },
   {
    "id": "laos",
@@ -898,10 +1255,10 @@
    "name": "Thaïlande",
    "flag": "🇹🇭",
    "form": "Exemption de visa + carte d'arrivée TDAC",
-   "length": "30 j, prolongeable de 30 j sur demande",
-   "price": "Gratuit",
-   "todo": "Remplir la TDAC en ligne avant d'arriver",
-   "alert": "Plus que 30 jours d'exemption"
+   "length": "30 j depuis le 15 septembre 2026 (60 j auparavant), prolongeable une fois de 30 j dans un bureau de l'immigration",
+   "price": "Gratuit (prolongation : 1 900 bahts par personne)",
+   "todo": "Remplir la TDAC en ligne dans les 3 jours avant d'arriver. Sortie prévue le 26 janvier, notre 29ᵉ jour",
+   "alert": "30 jours, sortie au 29ᵉ"
   },
   {
    "id": "laos",

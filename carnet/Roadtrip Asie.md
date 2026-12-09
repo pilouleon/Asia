@@ -14,8 +14,8 @@ tags: [roadtrip]
 | # | Pays | Début | Fin | Durée | En bref |
 |---|------|-------|-----|-------|---------|
 | 1 | 🇱🇰 [[Sri Lanka]] | 8 déc. 2026 | 29 déc. 2026 | 3 sem | Côte sud, plantations de thé, safari, train vers Ella |
-| 2 | 🇹🇭 [[Thaïlande]] | 29 déc. 2026 | 28 janv. 2027 | 4 sem | Îles côté Andaman, Bangkok, Chiang Mai, Pai |
-| 3 | 🇱🇦 [[Laos]] | 28 janv. 2027 | 21 févr. 2027 | 3,5 sem | Slow boat sur le Mékong, Luang Prabang, boucle de Thakhek à moto |
+| 2 | 🇹🇭 [[Thaïlande]] | 29 déc. 2026 | 26 janv. 2027 | 4 sem | Réveillon à Phi Phi, Koh Lanta, Khao Sok, Bangkok, train de nuit, Chiang Mai, Pai, Chiang Rai |
+| 3 | 🇱🇦 [[Laos]] | 26 janv. 2027 | 21 févr. 2027 | 3,5 sem | Slow boat sur le Mékong, Luang Prabang, boucle de Thakhek à moto |
 | 4 | 🇰🇭 [[Cambodge]] | 21 févr. 2027 | 9 mars 2027 | 2,5 sem | Temples d'Angkor, îles, Kampot |
 | 5 | 🇻🇳 [[Vietnam]] | 9 mars 2027 | 22 avr. 2027 | 6 sem | Du sud au nord, jusqu'à la Ha Giang Loop |
 | 6 | 🇮🇩 [[Indonésie]] | 22 avr. 2027 | 6 juin 2027 | 6,5 sem | Bali, Gili et Lombok, Komodo, volcans de Java |
