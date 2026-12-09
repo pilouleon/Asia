@@ -1706,8 +1706,66 @@
    "license": "CC BY-SA 4.0"
   }
  ],
- "ayutthaya-head": [],
- "chaiwatthanaram": [],
+ "ayutthaya-head": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Ayutthaya_Wat_Mahathat_01.jpg/1280px-Ayutthaya_Wat_Mahathat_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayutthaya_Wat_Mahathat_01.jpg",
+   "title": "Ayutthaya Wat Mahathat 01",
+   "author": "ErwinMeier",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/02d_Wat_Mahathat_%28NgnL%29-08465.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08465.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08465.jpg",
+   "title": "02d Wat Mahathat (NgnL)-08465",
+   "author": "No(0)GoodNamesLeft",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/02d_Wat_Mahathat_%28NgnL%29-08467.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08467.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08467.jpg",
+   "title": "02d Wat Mahathat (NgnL)-08467",
+   "author": "No(0)GoodNamesLeft",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/02d_Wat_Mahathat_%28NgnL%29-08468.jpg/1280px-02d_Wat_Mahathat_%28NgnL%29-08468.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:02d_Wat_Mahathat_(NgnL)-08468.jpg",
+   "title": "02d Wat Mahathat (NgnL)-08468",
+   "author": "No(0)GoodNamesLeft",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "chaiwatthanaram": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Wat_Chaiwatthanaram_4%2C_Ayutthaya%2C_Thailand.jpg/1280px-Wat_Chaiwatthanaram_4%2C_Ayutthaya%2C_Thailand.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wat_Chaiwatthanaram_4,_Ayutthaya,_Thailand.jpg",
+   "title": "Wat Chaiwatthanaram 4, Ayutthaya, Thailand",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Wat_Chaiwatthanaram_3%2C_Ayutthaya%2C_Thailand.jpg/1280px-Wat_Chaiwatthanaram_3%2C_Ayutthaya%2C_Thailand.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wat_Chaiwatthanaram_3,_Ayutthaya,_Thailand.jpg",
+   "title": "Wat Chaiwatthanaram 3, Ayutthaya, Thailand",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Wat_Chaiwatthanaram_2%2C_Ayutthaya%2C_Thailand.jpg/1280px-Wat_Chaiwatthanaram_2%2C_Ayutthaya%2C_Thailand.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wat_Chaiwatthanaram_2,_Ayutthaya,_Thailand.jpg",
+   "title": "Wat Chaiwatthanaram 2, Ayutthaya, Thailand",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Wat_Chaiwatthanaram_by_drone.jpg/1280px-Wat_Chaiwatthanaram_by_drone.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wat_Chaiwatthanaram_by_drone.jpg",
+   "title": "Wat Chaiwatthanaram by drone",
+   "author": "Average trinmo",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
  "th-sleeper": [],
  "chiang-mai": [
   {
@@ -1799,10 +1857,76 @@
    "license": "CC BY 2.0"
   }
  ],
- "th-cooking": [],
+ "th-cooking": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Thai_green_chicken_curry_and_roti.jpg/1280px-Thai_green_chicken_curry_and_roti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thai_green_chicken_curry_and_roti.jpg",
+   "title": "Thai green chicken curry and roti",
+   "author": "Takeaway",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Yellow_curry_and_green_curry_-_Nok_Nok_Kitchen_at_The_Cow_2025-09-30.jpg/1280px-Yellow_curry_and_green_curry_-_Nok_Nok_Kitchen_at_The_Cow_2025-09-30.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yellow_curry_and_green_curry_-_Nok_Nok_Kitchen_at_The_Cow_2025-09-30.jpg",
+   "title": "Yellow curry and green curry - Nok Nok Kitchen at The Cow 2025-09-30",
+   "author": "Andy Li",
+   "license": "CC0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Thai_green_curry_paste.jpg/1280px-Thai_green_curry_paste.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thai_green_curry_paste.jpg",
+   "title": "Thai green curry paste",
+   "author": "Papa November",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Green_Curry%2C_Siam_House%2C_Paris_001.jpg/1280px-Green_Curry%2C_Siam_House%2C_Paris_001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Green_Curry,_Siam_House,_Paris_001.jpg",
+   "title": "Green Curry, Siam House, Paris 001",
+   "author": "Guilhem Vellut from Paris, France",
+   "license": "CC BY 2.0"
+  }
+ ],
  "sticky-waterfall": [],
- "cm-walking-street": [],
- "bo-sang": [],
+ "cm-walking-street": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Chiang_Mai_sunday_evening_walking_street.jpg/1280px-Chiang_Mai_sunday_evening_walking_street.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiang_Mai_sunday_evening_walking_street.jpg",
+   "title": "Chiang Mai sunday evening walking street",
+   "author": "Takeaway",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Chiang_mai_sunday_evening_market_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiang_mai_sunday_evening_market_01.jpg",
+   "title": "Chiang mai sunday evening market 01",
+   "author": "Takeaway",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "bo-sang": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Pedestrian_road_with_pavements_and_paper_umbrellas%2C_Higashiyama-ku%2C_Kyoto%2C_Japan%2C_early_morning.jpg/1280px-Pedestrian_road_with_pavements_and_paper_umbrellas%2C_Higashiyama-ku%2C_Kyoto%2C_Japan%2C_early_morning.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedestrian_road_with_pavements_and_paper_umbrellas,_Higashiyama-ku,_Kyoto,_Japan,_early_morning.jpg",
+   "title": "Pedestrian road with pavements and paper umbrellas, Higashiyama-ku, Kyoto, Japan, early morning",
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Schirme_gr%C3%BCn_rot_blau_Bo_Sang_Ching_Mai_Thailand.jpg/1280px-Schirme_gr%C3%BCn_rot_blau_Bo_Sang_Ching_Mai_Thailand.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Schirme_gr%C3%BCn_rot_blau_Bo_Sang_Ching_Mai_Thailand.jpg",
+   "title": "Schirme grün rot blau Bo Sang Ching Mai Thailand",
+   "author": "Grossbildjaeger",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Schirm_rot_mit_Aufschrift_Bo_Sang_Ching_Mai_Thailand.jpg/1280px-Schirm_rot_mit_Aufschrift_Bo_Sang_Ching_Mai_Thailand.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Schirm_rot_mit_Aufschrift_Bo_Sang_Ching_Mai_Thailand.jpg",
+   "title": "Schirm rot mit Aufschrift Bo Sang Ching Mai Thailand",
+   "author": "Grossbildjaeger",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
  "pai": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Pai_canyon_4.jpg/1280px-Pai_canyon_4.jpg",
@@ -1835,7 +1959,22 @@
  ],
  "tham-lod": [],
  "yun-lai": [],
- "pai-hot-spring": [],
+ "pai-hot-spring": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Sai_Ngam_Hot_Spring_1.jpg/1280px-Sai_Ngam_Hot_Spring_1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sai_Ngam_Hot_Spring_1.jpg",
+   "title": "Sai Ngam Hot Spring 1",
+   "author": "Christophe95",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Sai_Ngam_Hot_Spring_2.jpg/1280px-Sai_Ngam_Hot_Spring_2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sai_Ngam_Hot_Spring_2.jpg",
+   "title": "Sai Ngam Hot Spring 2",
+   "author": "Christophe95",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
  "pai-bamboo": [],
  "white-temple": [
   {
@@ -1897,11 +2036,135 @@
    "license": "CC BY-SA 4.0"
   }
  ],
- "baan-dam": [],
- "phu-chi-fa": [],
- "cr-clock-tower": [],
- "golden-triangle": [],
- "chiang-khong": [],
+ "baan-dam": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Muzeum_Baan_Dam%2C_nazywane_%E2%80%9ECzarnym_Domem%E2%80%9D_w_Chiang_Rai%2C_Tajlandia.jpg/1280px-Muzeum_Baan_Dam%2C_nazywane_%E2%80%9ECzarnym_Domem%E2%80%9D_w_Chiang_Rai%2C_Tajlandia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Muzeum_Baan_Dam,_nazywane_%E2%80%9ECzarnym_Domem%E2%80%9D_w_Chiang_Rai,_Tajlandia.jpg",
+   "title": "Muzeum Baan Dam, nazywane „Czarnym Domem” w Chiang Rai, Tajlandia",
+   "author": "Szwendam się",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Baan_Dum_%28Black_House%29_-_By_Thawan_Duchanee_-_Chiang_Rai_-_Thailand_-_08_%2835262881116%29.jpg/1280px-Baan_Dum_%28Black_House%29_-_By_Thawan_Duchanee_-_Chiang_Rai_-_Thailand_-_08_%2835262881116%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Baan_Dum_(Black_House)_-_By_Thawan_Duchanee_-_Chiang_Rai_-_Thailand_-_08_(35262881116).jpg",
+   "title": "Baan Dum (Black House) - By Thawan Duchanee - Chiang Rai - Thailand - 08 (35262881116)",
+   "author": "Adam Jones from Kelowna, BC, Canada",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Black_House_%28152527567%29.jpeg/1280px-Black_House_%28152527567%29.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Black_House_(152527567).jpeg",
+   "title": "Black House (152527567)",
+   "author": "Micael Widell",
+   "license": "CC BY 3.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Baan_Dum_%28Black_House%29_-_By_Thawan_Duchanee_-_Chiang_Rai_-_Thailand_-_11_%2835136727972%29.jpg/1280px-Baan_Dum_%28Black_House%29_-_By_Thawan_Duchanee_-_Chiang_Rai_-_Thailand_-_11_%2835136727972%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Baan_Dum_(Black_House)_-_By_Thawan_Duchanee_-_Chiang_Rai_-_Thailand_-_11_(35136727972).jpg",
+   "title": "Baan Dum (Black House) - By Thawan Duchanee - Chiang Rai - Thailand - 11 (35136727972)",
+   "author": "Adam Jones from Kelowna, BC, Canada",
+   "license": "CC BY-SA 2.0"
+  }
+ ],
+ "phu-chi-fa": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/First_Light_at_Phu_Chi_Fa_National_Park.jpg/1280px-First_Light_at_Phu_Chi_Fa_National_Park.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:First_Light_at_Phu_Chi_Fa_National_Park.jpg",
+   "title": "First Light at Phu Chi Fa National Park",
+   "author": "Phapoom",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "cr-clock-tower": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Chiang_Rai_Clock_Tower_2018-05-23.jpg/1280px-Chiang_Rai_Clock_Tower_2018-05-23.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiang_Rai_Clock_Tower_2018-05-23.jpg",
+   "title": "Chiang Rai Clock Tower 2018-05-23",
+   "author": "Index Librorum Permissorum",
+   "license": "CC0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Clock_tower_in_Chiang_Rai_purple.jpg/1280px-Clock_tower_in_Chiang_Rai_purple.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Clock_tower_in_Chiang_Rai_purple.jpg",
+   "title": "Clock tower in Chiang Rai purple",
+   "author": "Gozitano",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%E0%B8%AB%E0%B8%AD%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2_%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A2_Old_Chiang_Rai_Clock_Tower_03.jpg/1280px-%E0%B8%AB%E0%B8%AD%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2_%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A2_Old_Chiang_Rai_Clock_Tower_03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E0%B8%AB%E0%B8%AD%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2_%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A2_Old_Chiang_Rai_Clock_Tower_03.jpg",
+   "title": "หอนาฬิกาเก่า เชียงราย Old Chiang Rai Clock Tower 03",
+   "author": "Chainwit.",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/%E0%B8%AB%E0%B8%AD%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2_%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A2_Old_Chiang_Rai_Clock_Tower_01.jpg/1280px-%E0%B8%AB%E0%B8%AD%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2_%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A2_Old_Chiang_Rai_Clock_Tower_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E0%B8%AB%E0%B8%AD%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2_%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A2_Old_Chiang_Rai_Clock_Tower_01.jpg",
+   "title": "หอนาฬิกาเก่า เชียงราย Old Chiang Rai Clock Tower 01",
+   "author": "Chainwit.",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "golden-triangle": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Mekong_River_Tributary_-_Sop_Ruak_-_Golden_Triangle_-_Thailand_%2835322462195%29.jpg/1280px-Mekong_River_Tributary_-_Sop_Ruak_-_Golden_Triangle_-_Thailand_%2835322462195%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mekong_River_Tributary_-_Sop_Ruak_-_Golden_Triangle_-_Thailand_(35322462195).jpg",
+   "title": "Mekong River Tributary - Sop Ruak - Golden Triangle - Thailand (35322462195)",
+   "author": "Adam Jones from Kelowna, BC, Canada",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Sop_Ruak-02.jpg/1280px-Sop_Ruak-02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sop_Ruak-02.jpg",
+   "title": "Sop Ruak-02",
+   "author": "Wayne77",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sop_Ruak-03.jpg/1280px-Sop_Ruak-03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sop_Ruak-03.jpg",
+   "title": "Sop Ruak-03",
+   "author": "Wayne77",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Golden_Triangle_Special_Economic_Zone_1.jpg/1280px-Golden_Triangle_Special_Economic_Zone_1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Golden_Triangle_Special_Economic_Zone_1.jpg",
+   "title": "Golden Triangle Special Economic Zone 1",
+   "author": "Slleong",
+   "license": "CC0"
+  }
+ ],
+ "chiang-khong": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chiang_Khong-06-Mekong-gje.jpg/1280px-Chiang_Khong-06-Mekong-gje.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiang_Khong-06-Mekong-gje.jpg",
+   "title": "Chiang Khong-06-Mekong-gje",
+   "author": "Gerd Eichmann",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Mekong_Chiang_Khong.jpg/1280px-Mekong_Chiang_Khong.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mekong_Chiang_Khong.jpg",
+   "title": "Mekong Chiang Khong",
+   "author": "Ondřej Žváček",
+   "license": "CC BY 2.5"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mekong_seen_from_Chiang_Khong_2023-04-08-1.jpg/1280px-Mekong_seen_from_Chiang_Khong_2023-04-08-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mekong_seen_from_Chiang_Khong_2023-04-08-1.jpg",
+   "title": "Mekong seen from Chiang Khong 2023-04-08-1",
+   "author": "Alexey Komarov",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Mekong_seen_from_Chiang_Khong_2023-04-08-2.jpg/1280px-Mekong_seen_from_Chiang_Khong_2023-04-08-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mekong_seen_from_Chiang_Khong_2023-04-08-2.jpg",
+   "title": "Mekong seen from Chiang Khong 2023-04-08-2",
+   "author": "Alexey Komarov",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
  "la-hero": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Pirogue_and_boat_on_the_Mekong_with_colorful_sky_at_sunset_in_Luang_Prabang_Laos.jpg/1280px-Pirogue_and_boat_on_the_Mekong_with_colorful_sky_at_sunset_in_Luang_Prabang_Laos.jpg",
