@@ -54,3 +54,8 @@ export const HOW: Record<string, string> = {
   footprints: "par la frontière, en navette",
   bus: "en bus",
 };
+
+/** Pays (ou section) pas encore détaillé sur la page : affiché en grisé, « bientôt disponible ». */
+const AVAILABLE = new Set<string>((trip as { available?: string[] }).available ?? []);
+export const isSoon = (id: string) => !AVAILABLE.has(id);
+export const SOON = "Bientôt disponible";

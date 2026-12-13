@@ -2,7 +2,7 @@
 import "../styles/global.css";
 import Country from "../components/Country.astro";
 import Photos from "../components/Photos.astro";
-import { T, IMG, pick, days, dayMonth, eur, sized, srcset, HOW } from "../lib/trip";
+import { T, IMG, pick, days, dayMonth, eur, sized, srcset, HOW, isSoon, SOON } from "../lib/trip";
 
 const C = T.countries;
 const total = days(T.start, T.end);
@@ -81,8 +81,8 @@ const base = import.meta.env.BASE_URL;
           <div class="mt-10" role="img" aria-label="Durée de chaque pays sur les six mois">
             <div class="flex h-11 overflow-hidden rounded-sm">
               {C.map((c, i) => (
-                <a href={`#${c.id}`} class="label flex items-center justify-center text-sm text-paper no-underline"
-                  style={`flex:${days(c.start, c.end)};background:${shades[i]}`} title={`${c.name}, ${days(c.start, c.end)} jours`}>
+                <a href={`#${c.id}`} class:list={["label flex items-center justify-center text-sm text-paper no-underline", isSoon(c.id) && "soon"]}
+                  style={`flex:${days(c.start, c.end)};background:${shades[i]}`} title={`${c.name}, ${days(c.start, c.end)} jours${isSoon(c.id) ? `, ${SOON.toLowerCase()}` : ""}`}>
                   {c.code}
                 </a>
               ))}
@@ -101,6 +101,16 @@ const base = import.meta.env.BASE_URL;
             const hop = T.route[i];
             return (
               <>
+                {isSoon(c.id) ? (
+                  <li class="stop pb-7">
+                    <span class="stop-dot" aria-hidden="true">{i + 1}</span>
+                    <div class="soon">
+                      <span class="label text-sm text-muted">{dayMonth(c.start, true)} au {dayMonth(c.end, true)}, {c.duration}</span>
+                      <span class="block text-2xl font-medium">{c.name}</span>
+                      <span class="label soon-tag mt-1 text-muted">{SOON}</span>
+                    </div>
+                  </li>
+                ) : (
                 <li class="stop pb-7">
                   <span class="stop-dot" aria-hidden="true">{i + 1}</span>
                   <a href={`#${c.id}`} class="group block no-underline">
@@ -109,8 +119,9 @@ const base = import.meta.env.BASE_URL;
                     <span class="block text-base text-muted">{season(c.id).text}</span>
                   </a>
                 </li>
+                )}
                 {hop && (
-                  <li class="stop stop-transfer pb-7">
+                  <li class:list={["stop stop-transfer pb-7", isSoon(c.id) && isSoon(C[i + 1]?.id ?? "") && "soon"]}>
                     <span class="stop-dot" aria-hidden="true"></span>
                     <p class="text-base italic text-muted">{hop.from} – {hop.to}, {HOW[hop.how] ?? ""}</p>
                   </li>
@@ -151,8 +162,10 @@ const base = import.meta.env.BASE_URL;
             <h3 class="label text-base text-paper/60">Sur place, {eur(local)}</h3>
             <ul class="mt-3 divide-y divide-paper/15">
               {perCountry.map(({ c, v }) => (
-                <li class="flex items-baseline justify-between gap-4 py-3">
-                  <a href={`#${c.id}`} class="no-underline hover:underline">{c.name}<span class="block text-sm text-paper/60">{c.budget.days} jours à {c.budget.perDay} € par jour</span></a>
+                <li class:list={["flex items-baseline justify-between gap-4 py-3", isSoon(c.id) && "soon"]}>
+                  {isSoon(c.id)
+                    ? <span>{c.name}<span class="block text-sm text-paper/60">{SOON}</span></span>
+                    : <a href={`#${c.id}`} class="no-underline hover:underline">{c.name}<span class="block text-sm text-paper/60">{c.budget.days} jours à {c.budget.perDay} € par jour</span></a>}
                   <span class="label text-lg tabular-nums">{eur(v)}</span>
                 </li>
               ))}
@@ -180,7 +193,10 @@ const base = import.meta.env.BASE_URL;
 
     <!-- Philippines -->
     <section id="philippines" data-dock="budget" class="mx-auto max-w-5xl px-5 py-16 md:py-24" aria-labelledby="ph-title">
-      <h2 id="ph-title" class="text-4xl leading-tight font-medium md:text-5xl">Et peut-être les Philippines</h2>
+      <h2 id="ph-title" class:list={["text-4xl leading-tight font-medium md:text-5xl", isSoon("philippines") && "soon"]}>Et peut-être les Philippines</h2>
+      {isSoon("philippines") ? (
+        <p class="soon label soon-tag mt-4 text-muted">{SOON}</p>
+      ) : (<>
       <p class="mt-4 max-w-2xl">{T.philippines.window} {T.philippines.rule}</p>
       <p class="mt-3 max-w-2xl text-base text-muted">Compter {T.philippines.cost.replace("~", "environ ")}. Pour les caser : {T.philippines.how.map((h) => h.charAt(0).toLowerCase() + h.slice(1)).join(", ou ")}.</p>
       <div class="mt-8 grid gap-10 md:grid-cols-2">
@@ -193,6 +209,7 @@ const base = import.meta.env.BASE_URL;
         ))}
       </div>
       <p class="mt-6 text-base text-muted">En trois semaines, c'est l'une des deux régions, pas les deux.</p>
+      </>)}
     </section>
 
     <!-- Visas -->
@@ -207,7 +224,12 @@ const base = import.meta.env.BASE_URL;
           </p>
         </div>
         <div class="mt-8 md:mt-0">
-          {T.visas.map((v) => (
+          {T.visas.map((v) => isSoon(v.id) ? (
+            <div class="soon flex min-h-14 items-center justify-between gap-4 border-b border-base-300 py-3">
+              <span class="text-xl font-medium">{v.name}</span>
+              <span class="label soon-tag text-muted">{SOON}</span>
+            </div>
+          ) : (
             <details class="collapse collapse-plus rounded-none border-b border-base-300">
               <summary class="collapse-title min-h-14 px-0 pe-10 text-xl font-medium">
                 {v.name}
@@ -235,7 +257,9 @@ const base = import.meta.env.BASE_URL;
   <nav class="dock dock-scroll dock-md z-40 border-t border-base-300 bg-paper/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-0 md:mx-auto md:max-w-xl md:rounded-t-md md:border-x" aria-label="Aller à">
     <a href="#trajet" data-to="trajet" class="no-underline"><span class="label text-sm">Trajet</span></a>
     {C.map((c) => (
-      <a href={`#${c.id}`} data-to={c.id} aria-label={c.name} class="no-underline"><span class="label text-base">{c.code}</span></a>
+      isSoon(c.id)
+        ? <span class="soon" aria-disabled="true" title={`${c.name}, ${SOON.toLowerCase()}`}><span class="label text-base">{c.code}</span></span>
+        : <a href={`#${c.id}`} data-to={c.id} aria-label={c.name} class="no-underline"><span class="label text-base">{c.code}</span></a>
     ))}
     <a href="#budget" data-to="budget" class="no-underline"><span class="label text-sm">Budget</span></a>
   </nav>

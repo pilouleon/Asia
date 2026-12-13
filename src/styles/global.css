@@ -270,3 +270,7 @@ dialog.viewer::backdrop { background: rgb(16 22 20 / 0.92); }
 /* cartes d'activités : un peu plus étroites que les bandeaux photo */
 .acts > li { flex-basis: 78%; }
 @media (min-width: 768px) { .acts > li { flex-basis: 40%; } }
+
+/* Pays pas encore détaillés : en grisé */
+.soon { filter: grayscale(1); opacity: 0.45; }
+.soon-tag { display: inline-block; border: 1px solid currentColor; border-radius: 2px; padding: 0.05rem 0.4rem; font-size: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; }

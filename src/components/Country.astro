@@ -1,7 +1,7 @@
 ---
 import Photos from "./Photos.astro";
 import Bases from "./Bases.astro";
-import { T, IMG, pick, range, days, eur, sized, srcset } from "../lib/trip";
+import { T, IMG, pick, range, days, eur, sized, srcset, isSoon, SOON } from "../lib/trip";
 interface Props { c: (typeof T.countries)[number]; index: number }
 const { c, index } = Astro.props;
 const hero = IMG(c.hero)[0];
@@ -9,7 +9,19 @@ const n = days(c.start, c.end);
 const budget = c.budget.days * c.budget.perDay;
 const HOW: Record<string, string> = { bike: "à moto", ship: "en bateau" };
 let stopNo = 0;
+const soon = isSoon(c.id);
 ---
+{soon ? (
+<section id={c.id} data-dock={c.id} aria-labelledby={`${c.id}-title`} class="mx-auto max-w-5xl px-5">
+  <div class="soon border-t border-base-300 py-8 md:flex md:items-baseline md:justify-between md:gap-8">
+    <div>
+      <p class="label text-sm text-muted">Pays {index + 1} sur {T.countries.length}, {range(c.start, c.end).toLowerCase()}</p>
+      <h2 id={`${c.id}-title`} class="mt-1 text-4xl leading-tight font-medium md:text-5xl">{c.name}</h2>
+    </div>
+    <p class="label soon-tag mt-3 text-muted md:mt-0">{SOON}</p>
+  </div>
+</section>
+) : (
 <section id={c.id} data-dock={c.id} aria-labelledby={`${c.id}-title`}>
   <header class="relative isolate flex min-h-[86svh] items-end overflow-hidden bg-night text-paper">
     {hero && (
@@ -104,3 +116,4 @@ let stopNo = 0;
     )}
   </div>
 </section>
+)}
