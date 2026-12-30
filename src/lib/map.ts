@@ -26,3 +26,9 @@ export function arc([x1, y1]: [number, number], [x2, y2]: [number, number], bend
   const cx = mx - dy * bend, cy = my + dx * bend;
   return `M${x1.toFixed(1)},${y1.toFixed(1)} Q${cx.toFixed(1)},${cy.toFixed(1)} ${x2.toFixed(1)},${y2.toFixed(1)}`;
 }
+
+/** Cadrages régionaux : le trajet entre deux îles se voit mal à l'échelle du pays. */
+export const VIEWS = {
+  sud: { north: 9.15, south: 6.95, west: 98.25, east: 99.8 },
+  nord: { north: 20.6, south: 18.5, west: 98.35, east: 100.85 },
+};

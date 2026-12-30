@@ -1425,7 +1425,22 @@
    "license": "CC BY-SA 4.0"
   }
  ],
- "emerald-cave": [],
+ "emerald-cave": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2016_Prowincja_Trang%2C_Ko_Muk_%2801%29.jpg/1280px-2016_Prowincja_Trang%2C_Ko_Muk_%2801%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2016_Prowincja_Trang,_Ko_Muk_(01).jpg",
+   "title": "2016 Prowincja Trang, Ko Muk (01)",
+   "author": "Marcin Konsek",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/2016_Prowincja_Trang%2C_Ko_Muk_%2802%29.jpg/1280px-2016_Prowincja_Trang%2C_Ko_Muk_%2802%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2016_Prowincja_Trang,_Ko_Muk_(02).jpg",
+   "title": "2016 Prowincja Trang, Ko Muk (02)",
+   "author": "Marcin Konsek",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
  "lanta-old-town": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ko_Lanta_-_Lanta_Old_Town_-_0049.jpg/1280px-Ko_Lanta_-_Lanta_Old_Town_-_0049.jpg",
@@ -3884,6 +3899,106 @@
    "page": "https://commons.wikimedia.org/wiki/File:Siargao_44.jpg",
    "title": "Siargao 44",
    "author": "ChaasPrime",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "koh-jum": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ko_Jum_boat.jpg/1280px-Ko_Jum_boat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko_Jum_boat.jpg",
+   "title": "Ko Jum boat",
+   "author": "https://www.flickr.com/photos/sweijsters/",
+   "license": "CC BY 2.0"
+  }
+ ],
+ "koh-libong": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Dugong.jpg/1280px-Dugong.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dugong.jpg",
+   "title": "Dugong",
+   "author": "Ranveig",
+   "license": "Public domain"
+  }
+ ],
+ "koh-libong-2": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%2813%29.jpg/1280px-Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%2813%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko_Libong,_Kantang_District,_Trang,_Thailand_-_panoramio_(13).jpg",
+   "title": "Ko Libong, Kantang District, Trang, Thailand - panoramio (13)",
+   "author": "Максим Улитин",
+   "license": "CC BY 3.0"
+  }
+ ],
+ "koh-mook": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Komuk.jpg/1280px-Komuk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Komuk.jpg",
+   "title": "Komuk",
+   "author": "Flickr user: Martin Abegglen Bern, Switzerland https://www.flickr.com/people/twi",
+   "license": "CC BY-SA 2.0"
+  }
+ ],
+ "koh-kradan": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2016_Prowincja_Trang%2C_Ko_Kradan_%2811%29.jpg/1280px-2016_Prowincja_Trang%2C_Ko_Kradan_%2811%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2016_Prowincja_Trang,_Ko_Kradan_(11).jpg",
+   "title": "2016 Prowincja Trang, Ko Kradan (11)",
+   "author": "Marcin Konsek",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/2016_Prowincja_Trang%2C_Ko_Kradan_%2801%29.jpg/1280px-2016_Prowincja_Trang%2C_Ko_Kradan_%2801%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2016_Prowincja_Trang,_Ko_Kradan_(01).jpg",
+   "title": "2016 Prowincja Trang, Ko Kradan (01)",
+   "author": "Marcin Konsek",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "chiang-dao": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Doi_Chiang_Dao_%28I%29.jpg/1280px-Doi_Chiang_Dao_%28I%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Doi_Chiang_Dao_(I).jpg",
+   "title": "Doi Chiang Dao (I)",
+   "author": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images",
+   "license": "CC BY 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Doi_Chiang_Dao_%28II%29.jpg/1280px-Doi_Chiang_Dao_%28II%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Doi_Chiang_Dao_(II).jpg",
+   "title": "Doi Chiang Dao (II)",
+   "author": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images",
+   "license": "CC BY 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Doi_Chiang_Dao_in_the_clouds.jpg/1280px-Doi_Chiang_Dao_in_the_clouds.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Doi_Chiang_Dao_in_the_clouds.jpg",
+   "title": "Doi Chiang Dao in the clouds",
+   "author": "Takeaway",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "chiang-dao-cave": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Chiang_Dao_Cave_2023-04-02-1.jpg/1280px-Chiang_Dao_Cave_2023-04-02-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiang_Dao_Cave_2023-04-02-1.jpg",
+   "title": "Chiang Dao Cave 2023-04-02-1",
+   "author": "Alexey Komarov",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Chiang_Dao_Cave_2023-04-02-2.jpg/1280px-Chiang_Dao_Cave_2023-04-02-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiang_Dao_Cave_2023-04-02-2.jpg",
+   "title": "Chiang Dao Cave 2023-04-02-2",
+   "author": "Alexey Komarov",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "doi-chang": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/%E0%B8%9C%E0%B8%B2%E0%B8%AE%E0%B8%B5%E0%B9%89_Pha_Hee_Akha_Village%2C_Chiangrai_02.jpg/1280px-%E0%B8%9C%E0%B8%B2%E0%B8%AE%E0%B8%B5%E0%B9%89_Pha_Hee_Akha_Village%2C_Chiangrai_02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E0%B8%9C%E0%B8%B2%E0%B8%AE%E0%B8%B5%E0%B9%89_Pha_Hee_Akha_Village,_Chiangrai_02.jpg",
+   "title": "ผาฮี้ Pha Hee Akha Village, Chiangrai 02",
+   "author": "Chainwit.",
    "license": "CC BY-SA 4.0"
   }
  ]

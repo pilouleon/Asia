@@ -267,6 +267,19 @@ dialog.viewer::backdrop { background: rgb(16 22 20 / 0.92); }
   to { opacity: 0; transform: scale(2.6); }
 }
 
+/* carte cadrée sur une région : le contour dépasse, on le coupe au cadre */
+.lk-zoom { overflow: hidden; border: 1px solid var(--color-base-300); border-radius: 0.125rem; align-self: start; }
+.lk-zoom .lk-name { font-size: 20px; }
+.lk-zoom .lk-land { vector-effect: non-scaling-stroke; }
+
+/* Billet de trajet : départ → arrivée, sacs, journée heure par heure */
+.leg-times { display: grid; grid-template-columns: auto 1fr auto; column-gap: 0.75rem; align-items: start; }
+.leg-hour { display: block; font-size: 1.75rem; line-height: 1.15; font-weight: 500; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.leg-line { margin-top: 1rem; height: 5px; background: radial-gradient(circle, var(--color-route) 2.4px, transparent 2.6px) 0 0 / 10px 5px repeat-x; }
+.leg-times > p { max-width: 9.5rem; }
+.leg-day { display: grid; grid-template-columns: 4.25rem 1fr; gap: 0.35rem 0.75rem; align-items: baseline; font-size: 1rem; line-height: 1.45; }
+.leg-day dt { font-variant-numeric: tabular-nums; }
+
 /* cartes d'activités : un peu plus étroites que les bandeaux photo */
 .acts > li { flex-basis: 78%; }
 @media (min-width: 768px) { .acts > li { flex-basis: 40%; } }

@@ -1,7 +1,7 @@
 {
  "title": "Roadtrip Asie du Sud-Est",
  "author": "@pilou",
- "updated": "9 déc. 2026",
+ "updated": "30 déc. 2026",
  "start": "2026-12-08",
  "end": "2027-06-06",
  "travelers": 2,
@@ -384,192 +384,175 @@
    "start": "2026-12-29",
    "end": "2027-01-26",
    "duration": "4 sem",
-   "pitch": "Réveillon sur une île, plages de la mer d'Andaman, jungle de Khao Sok, Bangkok, puis le nord par le train de nuit",
+   "pitch": "Bangkok, une nuit de jungle, les îles d'Andaman jusqu'à Koh Libong, puis les montagnes du nord et le Mékong",
    "hero": "th-hero",
    "budget": {
     "days": 28,
     "perDay": 65
    },
    "visa": "Exemption · 30 j (60 avec la prolongation) · TDAC en ligne",
-   "season": "Janvier, c'est la meilleure période : mer calme et sèche côté Andaman, nord frais et ensoleillé (10 °C la nuit à Pai). On quitte le nord fin janvier, avant la saison des brûlis.",
+   "season": "Presque deux fois plus de sud que de nord. On suit le soleil : la mer d'Andaman s'améliore après le 8 janvier, le nord est sec et frais. On part avant la saison des brûlis.",
    "airports": {
-    "in": "Vol Colombo → Bangkok le 29 décembre, puis un vol low-cost vers Krabi (1 h 20). On passe l'immigration à Bangkok : remplir la TDAC, la carte d'arrivée en ligne, dans les 3 jours avant.",
-    "out": "Le 26 au matin, on traverse le pont de l'Amitié pour Huay Xai, au Laos, et on monte dans le slow boat. C'est notre 29ᵉ jour en Thaïlande : un jour de marge sur les 30 de l'exemption.",
+    "in": "Vol Colombo → Bangkok le 29 décembre. On reste à Bangkok jusqu'au soir du 1er janvier, puis on descend dans le sud.",
+    "out": "Le lundi 25, on passe la frontière et on dort à Huay Xai, au Laos, à 1 à 3 km de l'embarcadère (tuk-tuk). Le slow boat part le mardi 26 au matin. On sort de Thaïlande le 28ᵉ jour, sur les 30 autorisés.",
     "entry": {
-     "name": "Krabi (KBV)",
-     "lat": 8.099,
-     "lon": 98.986,
-     "from": "l'aéroport de Krabi"
+     "name": "Bangkok (BKK)",
+     "lat": 13.69,
+     "lon": 100.75,
+     "from": "l'aéroport de Bangkok"
     },
     "exit": {
      "name": "Huay Xai (Laos)",
      "lat": 20.276,
      "lon": 100.413,
      "label": "Frontière",
-     "date": "2027-01-26"
-    }
+     "date": "2027-01-25"
+    },
+    "view": "nord",
+    "last": {
+     "name": "Huay Xai, au Laos",
+     "from": "2027-01-25",
+     "to": "2027-01-26"
+    },
+    "leg": {
+     "date": "2027-01-25",
+     "from": "Chiang Rai",
+     "to": "Huay Xai",
+     "how": "en bus, puis navette du pont",
+     "leave": "9 h",
+     "arrive": "vers 13 h",
+     "length": "2 h de bus, puis la frontière",
+     "price": "environ 250 à 400 ฿ par personne, plus environ 40 $ de visa",
+     "bags": {
+      "state": "Avec nous",
+      "text": "Départ direct le matin, tout avec nous : on ne repasse pas en Thaïlande. Garder à portée de main le passeport (valable 6 mois après la sortie du Laos, 2 pages vierges), une photo et 50 dollars en billets propres."
+     },
+     "link": "https://12go.asia/en/travel/chiang-rai/chiang-khong",
+     "day": [
+      {
+       "at": "9 h",
+       "text": "Bus public depuis le centre de Chiang Rai, un départ toutes les 30 à 60 min, horaires à lire à la gare la veille"
+      },
+      {
+       "at": "11 h",
+       "text": "Chiang Khong, tuk-tuk jusqu'au pont"
+      },
+      {
+       "at": "11 h 30",
+       "text": "Sortie de Thaïlande, navette, visa du Laos"
+      },
+      {
+       "at": "13 h",
+       "text": "Huay Xai, sacs au logement"
+      },
+      {
+       "at": "Avant 16 h",
+       "text": "Retirer ou changer 600 000 kips chacun, puis tuk-tuk à l'embarcadère pour acheter le billet du slow boat"
+      },
+      {
+       "at": "Mardi, 8 h 30",
+       "text": "À l'embarcadère avec les sacs et un pique-nique"
+      }
+     ],
+     "others": [
+      {
+       "how": "Minivan",
+       "time": "11 h → 13 h, puis la frontière",
+       "price": "environ 350 ฿",
+       "text": "Laisse la matinée, arrivée à Huay Xai vers 15 h",
+       "link": "https://12go.asia/en/travel/chiang-rai/chiang-khong"
+      },
+      {
+       "how": "Taxi",
+       "time": "Environ 1 h 30",
+       "price": "1 830 à 2 000 ฿ la voiture",
+       "text": "Dépose directement au pont",
+       "link": "https://12go.asia/en/travel/chiang-rai/chiang-khong"
+      }
+     ]
+    },
+    "stays": [
+     {
+      "name": "Oudomphone Guesthouse 2",
+      "price": "16 €",
+      "note": "8,0 sur Booking",
+      "url": "https://www.booking.com/hotel/la/oudomphone-guesthouse-2.html?aid=8132308&checkin=2027-01-25&checkout=2027-01-26&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-e3ccbd3566768d01"
+     }
+    ],
+    "todo": [
+     {
+      "name": "Le bus de nuit du 1er janvier",
+      "why": "À prendre tout de suite, c'est le week-end du Nouvel An. En ligne ou directement au bureau de Khao San Road."
+     },
+     {
+      "name": "La nuit à Khao Sok et la voiture du 3",
+      "why": "Demander au logement le prix « Khao Sok, barrage, attente, Ao Nang » et s'il réserve le bateau."
+     },
+     {
+      "name": "Le vol Krabi → Chiang Mai du 17",
+      "why": "Si le 19 h 35 n'est pas en vente, viser le 15 h 25 avec un départ privé de Libong."
+     },
+     {
+      "name": "Koh Jum, Lanta et Koh Mook",
+      "why": "Peu de bonnes petites adresses, elles partent vite. Prix relevés le 30 décembre."
+     }
+    ],
+    "dropped": [
+     {
+      "name": "Koh Tao et Koh Phangan",
+      "why": "Du 9 au 16 janvier, 71 % et 64 % de beaux jours, contre 83 % à Krabi, avec une mer plus agitée et une traversée du pays à payer."
+     },
+     {
+      "name": "La nuit sur le lac de Khao Sok",
+      "why": "Remplacée par un tour en bateau de trois heures."
+     },
+     {
+      "name": "Pai",
+      "why": "Deux fois 3 à 4 h de route pour revenir au même point, dans un lieu très touristique. Chiang Dao donne la montagne à 1 h 30."
+     },
+     {
+      "name": "Ayutthaya et la 2e halte à Bangkok",
+      "why": "Le vol direct Krabi → Chiang Mai évite de repasser par la capitale."
+     },
+     {
+      "name": "Koh Lipe, Hat Yai et Koh Phayam",
+      "why": "L'accès habituel passe par des zones orange ou rouge de France Diplomatie, ou tout près."
+     }
+    ],
+    "costs": [
+     {
+      "label": "Logements, du 2 au 26 janvier",
+      "value": "environ 740 €"
+     },
+     {
+      "label": "Trajets, tour du lac, journée à Doi Chang",
+      "value": "720 à 900 €"
+     },
+     {
+      "label": "Visas du Laos",
+      "value": "environ 75 €"
+     }
+    ],
+    "costsNote": "Pour deux, avec les choix conseillés. Repas et activités en plus : compter plutôt 80 à 85 € par jour que les 65 € prévus."
    },
    "bases": [
     {
-     "id": "railay",
-     "name": "Railay",
-     "from": "2026-12-29",
-     "to": "2026-12-31",
-     "lat": 8.011,
-     "lon": 98.838,
-     "get": {
-      "how": "longtail",
-      "time": "1 h",
-      "text": "taxi jusqu'à Ao Nang, puis 15 min de bateau"
-     },
-     "intro": "Une presqu'île coupée de la route par les falaises : on n'y arrive qu'en long-tail. Pas de voitures, du calcaire partout, l'eau turquoise.",
-     "acts": [
-      {
-       "title": "Phra Nang Beach",
-       "text": "La plus belle plage de la presqu'île, sous les falaises. Au bout, la grotte de la princesse et ses offrandes de pêcheurs (des phallus en bois, si si).",
-       "img": "railay-phranang"
-      },
-      {
-       "title": "Initiation à l'escalade",
-       "text": "Railay est l'un des grands spots d'escalade du monde. Une demi-journée avec moniteur, sans expérience, environ 1 000 à 1 500 bahts par personne.",
-       "img": "railay-climbing"
-      },
-      {
-       "title": "Le belvédère et le lagon",
-       "text": "Un sentier très raide, avec des cordes et de la boue rouge : 20 minutes jusqu'à la vue sur les deux plages. La descente au lagon est plus sportive. Des chaussures qui ne craignent rien.",
-       "img": "railay"
-      },
-      {
-       "title": "Kayak autour des falaises",
-       "text": "Location sur Railay West en fin d'après-midi, on longe les parois jusqu'à Phra Nang et on rentre au coucher du soleil.",
-       "img": "railay-west"
-      }
-     ]
-    },
-    {
-     "id": "phi-phi",
-     "name": "Koh Phi Phi",
-     "from": "2026-12-31",
-     "to": "2027-01-02",
-     "lat": 7.738,
-     "lon": 98.77,
-     "tag": "Réveillon",
-     "get": {
-      "how": "ferry",
-      "time": "1 h 30",
-      "text": "depuis la plage de Railay"
-     },
-     "intro": "L'île des cartes postales et des nuits blanches. Deux nuits, pour fêter le Nouvel An sur la plage.",
-     "warn": "C'est la nuit la plus chère et la plus demandée de l'année sur l'île : réserver le logement et le ferry maintenant.",
-     "acts": [
-      {
-       "title": "Le réveillon à Loh Dalum",
-       "text": "Feu d'artifice, jongleurs de feu, seaux de cocktails, on danse sur le sable jusqu'au matin. Pour dormir quand même, on loge côté Long Beach, à 15 min en bateau-taxi.",
-       "img": "phi-phi-night"
-      },
-      {
-       "title": "Maya Bay au lever du jour",
-       "text": "La baie du film La Plage. Un long-tail privé vers 7 h, avant les bateaux de Phuket, avec Pileh Lagoon et la grotte des Vikings sur le chemin. Parc national 400 bahts. On regarde la baie depuis la plage, la baignade y est interdite.",
-       "img": "maya-bay"
-      },
-      {
-       "title": "Le point de vue",
-       "text": "30 minutes de marches au-dessus du village, pour voir les deux baies en forme de papillon. Au coucher du soleil.",
-       "img": "phi-phi"
-      },
-      {
-       "title": "Snorkeling à Bamboo Island",
-       "text": "Sable blanc, eau claire, et à Shark Point les petits requins à pointe noire, inoffensifs, le matin.",
-       "img": "bamboo-island"
-      }
-     ]
-    },
-    {
-     "id": "lanta",
-     "name": "Koh Lanta",
-     "from": "2027-01-02",
-     "to": "2027-01-07",
-     "lat": 7.58,
-     "lon": 99.04,
-     "tag": "On se pose",
-     "get": {
-      "how": "ferry",
-      "time": "1 h 30",
-      "text": ""
-     },
-     "intro": "La grande île tranquille, avec de longues plages et des couchers de soleil sur la mer. Cinq nuits pour se poser : bouquin, baignade, massage, et une ou deux sorties en bateau.",
-     "acts": [
-      {
-       "title": "Les plages de la côte ouest",
-       "text": "Long Beach pour les couchers de soleil et les bars les pieds dans le sable ; plus au sud, Kantiang Bay et Bamboo Bay, presque vides.",
-       "img": "koh-lanta"
-      },
-      {
-       "title": "L'excursion des 4 îles",
-       "text": "La sortie préférée de Lanta : à Koh Mook, on nage dans le noir à travers la grotte d'Émeraude jusqu'à une plage cachée, puis Koh Kradan et Koh Ngai pour le snorkeling. Environ 1 200 à 1 800 bahts.",
-       "img": "emerald-cave"
-      },
-      {
-       "title": "Le tour de l'île à scooter",
-       "text": "La vieille ville sur pilotis côté est, les villages de pêcheurs, et le parc national au bout sud, avec son phare et ses singes.",
-       "img": "lanta-old-town"
-      },
-      {
-       "title": "Plonger à Hin Daeng",
-       "text": "Parmi les plus beaux sites de plongée du pays, et janvier est la saison des raies manta. Baptême possible ; sinon snorkeling aux îles Koh Haa.",
-       "img": "lanta-dive",
-       "optional": true
-      }
-     ]
-    },
-    {
-     "id": "khao-sok",
-     "name": "Khao Sok",
-     "from": "2027-01-07",
-     "to": "2027-01-09",
-     "lat": 8.917,
-     "lon": 98.528,
-     "get": {
-      "how": "minibus",
-      "time": "5 h",
-      "text": ""
-     },
-     "intro": "Une forêt tropicale plus vieille que l'Amazonie, et un lac turquoise entre des pitons de calcaire. Le grand changement de décor entre les plages et Bangkok.",
-     "acts": [
-      {
-       "title": "Une nuit sur le lac Cheow Lan",
-       "text": "Deux jours en long-tail entre les falaises, une grotte, du kayak, et la nuit dans un bungalow flottant. Réveil dans la brume, avec les gibbons. Environ 2 500 à 3 500 bahts par personne, repas compris, réservé par notre logement.",
-       "img": "cheow-lan"
-      },
-      {
-       "title": "La jungle de nuit",
-       "text": "Une sortie à la lampe avec un guide : grenouilles, scorpions, serpents, et avec de la chance des calaos au retour du jour.",
-       "img": "khao-sok"
-      },
-      {
-       "title": "Descendre la rivière Sok",
-       "text": "En bouée ou en canoë, au pied des falaises, en regardant les singes dans les arbres.",
-       "img": "sok-river"
-      }
-     ]
-    },
-    {
      "id": "bangkok",
      "name": "Bangkok",
-     "from": "2027-01-09",
-     "to": "2027-01-12",
      "lat": 13.752,
      "lon": 100.494,
+     "intro": "Trois nuits dans la démesure, réveillon compris. Le fleuve se fait en bateau, le reste à pied.",
+     "from": "2026-12-29",
+     "to": "2027-01-01",
      "get": {
-      "how": "plane",
-      "time": "1 h 15",
-      "text": "de Surat Thani à Don Mueang, à 1 h 45 de route du lac"
+      "how": "taxi",
+      "time": "30 min à 1 h",
+      "text": ""
      },
-     "intro": "Trois nuits dans la démesure. On dort près du fleuve, vers Chinatown ou Banglamphu, pour tout faire en bateau et à pied.",
      "acts": [
       {
        "title": "Le Grand Palais",
-       "text": "Le Bouddha d'émeraude et les toits dorés. À l'ouverture, 8 h 30, avant la chaleur et les groupes. Épaules et genoux couverts. 500 bahts.",
+       "text": "Le Bouddha d'émeraude et les toits dorés. À l'ouverture, 8 h 30, avant la chaleur et les groupes. Épaules et genoux couverts. 500 bahts.",
        "img": "grand-palace"
       },
       {
@@ -584,68 +567,889 @@
       },
       {
        "title": "Chinatown la nuit",
-       "text": "Yaowarat après 18 h : les néons, les stands de rue, les nouilles et les fruits de mer. Le meilleur dîner de Bangkok.",
+       "text": "Yaowarat après 18 h : les néons, les stands de rue, les nouilles et les fruits de mer. Le meilleur dîner de Bangkok.",
        "img": "chinatown-bkk"
       },
       {
        "title": "Un vrai combat de Muay Thai",
-       "text": "Au stade Rajadamnern ou au Lumpinee, avec l'orchestre, les parieurs et les cris. On regarde le programme de la semaine. Environ 1 500 à 2 000 bahts.",
+       "text": "Au stade Rajadamnern ou au Lumpinee, avec l'orchestre, les parieurs et les cris. On regarde le programme de la semaine. Environ 1 500 à 2 000 bahts.",
        "img": "muay-thai"
-      },
-      {
-       "title": "Le marché de Chatuchak",
-       "text": "Le dimanche 10 : 15 000 stands, on s'y perd une matinée.",
-       "img": "chatuchak"
       }
      ]
     },
     {
-     "id": "ayutthaya",
-     "name": "Ayutthaya",
-     "from": "2027-01-12",
-     "to": "2027-01-13",
-     "lat": 14.355,
-     "lon": 100.568,
-     "tag": "Nuit dans le train",
-     "get": {
-      "how": "train",
-      "time": "1 h 30",
-      "text": "depuis la gare Krung Thep Aphiwat"
+     "id": "khao-sok",
+     "name": "Khao Sok",
+     "from": "2027-01-02",
+     "to": "2027-01-03",
+     "lat": 8.917,
+     "lon": 98.528,
+     "tag": "Jungle",
+     "intro": "Une nuit dans la jungle, pas plus. L'après-midi sur la rivière, le soir une marche à la lampe, et le lendemain un tour de bateau sur le lac en partant.",
+     "sun": "Environ 64 % de beaux jours début janvier.",
+     "view": "sud",
+     "leg": {
+      "date": "2027-01-01",
+      "from": "Bangkok, Khao San Road",
+      "to": "Khao Sok",
+      "how": "en bus de nuit",
+      "leave": "19 h",
+      "arrive": "10 h 30",
+      "length": "15 h 30",
+      "price": "679 à 1 080 ฿ par personne",
+      "bags": {
+       "state": "À l'hôtel la journée",
+       "text": "On rend la chambre le matin et les sacs restent à la réception. On les reprend vers 17 h 30 avant d'aller au bus. Si l'hôtel est loin de Khao San Road, on y va avec les sacs dès le check-out et on les laisse au bureau du bus ou dans une consigne du quartier (à demander) : pas d'aller-retour pour rien. Dans le bus, papiers, argent et téléphones avec nous, jamais en soute : des vols sont signalés de nuit."
+      },
+      "link": "https://12go.asia/en/travel/bangkok/khao-sok",
+      "day": [
+       {
+        "at": "11 h",
+        "text": "Check-out, sacs à la réception"
+       },
+       {
+        "at": "17 h 30",
+        "text": "On reprend les sacs"
+       },
+       {
+        "at": "18 h 15",
+        "text": "Bureau de Montanatip, sur Khao San Road"
+       },
+       {
+        "at": "19 h",
+        "text": "Départ"
+       },
+       {
+        "at": "Au matin",
+        "text": "Un changement pour un minivan est fréquent"
+       },
+       {
+        "at": "10 h 30",
+        "text": "Khao Sok, sacs déposés au logement même si la chambre n'est pas prête"
+       }
+      ],
+      "others": [
+       {
+        "how": "Vol Bangkok → Surat Thani, puis minivan",
+        "time": "Environ 5 à 7 h en tout",
+        "price": "dès 1 860 ฿",
+        "text": "Le plus confortable. 1 624 ฿ de vol plus 240 ฿ de van, bagage en soute en plus",
+        "link": "https://12go.asia/en/travel/bangkok/surat-thani"
+       },
+       {
+        "how": "Bus de nuit Twin 2000",
+        "time": "18 h 40 → 10 h 10",
+        "price": "800 ฿",
+        "text": "Même principe, à choisir si le premier est complet",
+        "link": "https://12go.asia/en/travel/bangkok/khao-sok"
+       },
+       {
+        "how": "Train de nuit en siège, puis minivan",
+        "time": "20 h 30 → 7 h 16, van 8 h 30 → 11 h",
+        "price": "environ 450 ฿",
+        "text": "Le moins cher et le plus fatigant. Il n'y avait plus de couchette affichée le 30 décembre",
+        "link": "https://12go.asia/en/travel/bangkok/surat-thani"
+       },
+       {
+        "how": "Vol Bangkok → Krabi, et Khao Sok supprimé",
+        "time": "Environ 1 h 20 de vol",
+        "price": "environ 2 040 ฿",
+        "text": "On gagne une journée de plage et on perd la jungle et le lac",
+        "link": "https://12go.asia/en/travel/bangkok/krabi"
+       }
+      ],
+      "nextDay": true,
+      "othersOpen": true
      },
-     "intro": "L'ancienne capitale du Siam, en ruines. On la visite à vélo, les sacs à la consigne de la gare, et on monte dans le train de nuit pour Chiang Mai le soir même.",
-     "acts": [
+     "stays": [
       {
-       "title": "Les temples à vélo",
-       "text": "Wat Mahathat et sa tête de Bouddha prise dans les racines d'un figuier, puis les trois chedis de Wat Phra Si Sanphet. Vélos loués en face de la gare.",
-       "img": "ayutthaya-head"
+       "name": "Khao Sok Bluesky",
+       "price": "47 €",
+       "note": "9,3 sur 48 avis",
+       "url": "https://www.booking.com/hotel/th/khao-sok-bluesky.html?aid=8132308&checkin=2027-01-02&checkout=2027-01-03&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-8d0f5489cbbb6acb"
       },
       {
-       "title": "Wat Chaiwatthanaram au coucher du soleil",
-       "text": "Le plus beau temple de la ville, au bord du fleuve, juste avant d'aller prendre le train.",
-       "img": "chaiwatthanaram"
+       "name": "Paivana Khao Sok Village",
+       "price": "25 €",
+       "note": "Pas encore de note ; bagagerie indiquée sur Booking",
+       "url": "https://www.booking.com/hotel/th/paivana-khaosok-village.html?aid=8132308&checkin=2027-01-02&checkout=2027-01-03&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-8d0f5489cbbb6acb"
+      }
+     ],
+     "choice": {
+      "title": "Le lac Cheow Lan : trois façons d'y aller",
+      "text": "Le ponton est à plus d'une heure du village. Tout dépend donc de ce qu'on fait des sacs.",
+      "view": "sud",
+      "options": [
+       {
+        "label": "Tour en partant",
+        "why": "On fait le lac sur la route d'Ao Nang, avec un bateau rien que pour nous. Ni nuit sur l'eau, ni aller-retour, et on arrive avant le soir.",
+        "facts": ["Bateau loué au ponton : 2 800 ฿ les 3 h, 2 000 ฿ les 2 h, pour le bateau entier", "Voiture : Khao Sok → ponton dès 1 400 ฿, ponton → Ao Nang dès 3 795 ฿", "Demander au logement un seul prix pour « Khao Sok, barrage, attente, Ao Nang »", "Entrée du parc et taxe de ponton : environ 340 ฿ par personne, en espèces"],
+        "leg": {
+         "date": "2027-01-03",
+         "from": "Khao Sok",
+         "to": "Ao Nang",
+         "how": "en voiture avec chauffeur",
+         "leave": "8 h",
+         "arrive": "vers 16 h 30",
+         "length": "1 h 15 de route, 3 h de bateau, 2 h 30 à 3 h de route",
+         "price": "environ 4 350 ฿ par personne, bateau et parc compris, attente du chauffeur à négocier",
+         "bags": {
+          "state": "Avec nous",
+          "text": "On quitte le logement pour de bon à 8 h. Les sacs restent dans la voiture du chauffeur, qui attend au ponton, ou montent dans le bateau. Passeports, argent et téléphones sur nous. On ne repasse pas par Khao Sok."
+         },
+         "link": "https://12go.asia/en/travel/khao-sok/ao-nang",
+         "day": [
+          {
+           "at": "8 h",
+           "text": "Départ de Khao Sok avec tous les sacs"
+          },
+          {
+           "at": "9 h 15",
+           "text": "Ponton de Ratchaprapha, long-tail pour nous deux, réservé la veille par le logement : c'est le dimanche du Nouvel An"
+          },
+          {
+           "at": "9 h 30",
+           "text": "Trois heures sur le lac, entre les pitons, avec une baignade"
+          },
+          {
+           "at": "12 h 30",
+           "text": "Déjeuner au ponton"
+          },
+          {
+           "at": "13 h 30",
+           "text": "Route directe vers Ao Nang"
+          },
+          {
+           "at": "16 h 30",
+           "text": "Arrivée au logement, coucher de soleil sur la plage"
+          }
+         ]
+        }
+       },
+       {
+        "label": "Excursion",
+        "why": "La journée organisée : kayak, grotte et déjeuner compris. Plus complète, mais longue, et on arrive à Ao Nang de nuit.",
+        "facts": ["2 900 ฿ par personne, plus environ 340 ฿ de parc et de ponton", "On rentre trop tard pour compter sur les vans de 16 h et 16 h 30"],
+        "leg": {
+         "date": "2027-01-03",
+         "from": "Khao Sok",
+         "to": "Ao Nang",
+         "how": "en taxi, après l'excursion",
+         "leave": "17 h 30",
+         "arrive": "vers 20 h",
+         "length": "2 h 30",
+         "price": "environ 4 350 ฿ par personne, excursion et parc compris",
+         "bags": {
+          "state": "Au logement la journée",
+          "text": "Les sacs restent à la réception de notre logement, bouclés avant 8 h. L'excursion vient nous chercher et nous ramène au village : on les reprend en passant, sans détour, puis le taxi part de là. Demander avant de réserver la chambre s'ils les gardent."
+         },
+         "link": "https://12go.asia/en/travel/khao-sok/ao-nang",
+         "day": [
+          {
+           "at": "8 h",
+           "text": "L'excursion passe nous prendre, sacs à la réception"
+          },
+          {
+           "at": "8 h à 16 h",
+           "text": "Lac, kayak, grotte et déjeuner"
+          },
+          {
+           "at": "16 h à 17 h",
+           "text": "Retour au village, on reprend les sacs"
+          },
+          {
+           "at": "17 h 30",
+           "text": "Taxi réservé la veille"
+          },
+          {
+           "at": "20 h",
+           "text": "Arrivée à Ao Nang, de nuit"
+          }
+         ]
+        }
+       },
+       {
+        "label": "2ᵉ nuit",
+        "why": "La même excursion sans courir ensuite. On perd une nuit à Ao Nang et on dort deux fois dans la jungle : à garder en secours s'il pleut le 3.",
+        "leg": {
+         "date": "2027-01-04",
+         "from": "Khao Sok",
+         "to": "Ao Nang",
+         "how": "en minivan",
+         "leave": "9 h",
+         "arrive": "12 h",
+         "length": "3 h",
+         "price": "environ 195 à 290 ฿ par personne",
+         "bags": {
+          "state": "Avec nous",
+          "text": "Le 3, rien à déplacer : on garde la chambre une deuxième nuit. Le 4 au matin, on part directement avec tout."
+         },
+         "link": "https://12go.asia/en/travel/khao-sok/ao-nang"
+        }
+       }
+      ]
+     },
+     "acts": [
+      {
+       "title": "Descendre la rivière Sok",
+       "text": "En canoë, ou en bouée si la rivière est assez haute, au pied des falaises. Départ vers 14 h le jour de l'arrivée, à partir de 1 100 bahts.",
+       "img": "sok-river"
+      },
+      {
+       "title": "La jungle de nuit",
+       "text": "Deux heures à la lampe avec un guide, à 19 h : grenouilles, insectes, serpents, parfois un loris. À partir de 900 bahts par personne.",
+       "img": "khao-sok"
+      },
+      {
+       "title": "Le lac, en bateau",
+       "text": "Des pitons de calcaire plantés dans l'eau turquoise. Le matin, il y a moins de vent et moins de bateaux.",
+       "img": "cheow-lan"
+      }
+     ],
+     "get": {
+      "how": "bus",
+      "time": "",
+      "text": ""
+     }
+    },
+    {
+     "id": "ao-nang",
+     "name": "Ao Nang et Railay",
+     "short": "Ao Nang",
+     "from": "2027-01-03",
+     "to": "2027-01-05",
+     "lat": 8.032,
+     "lon": 98.823,
+     "view": "sud",
+     "get": {
+      "how": "chauffeur",
+      "time": "2 h 30",
+      "text": "selon le choix fait pour le lac"
+     },
+     "intro": "On dort à Ao Nang, côté terre, et on passe la journée du 4 à Railay, à 15 minutes de bateau. Dormir à Railay même coûte beaucoup plus cher.",
+     "sun": "Environ 69 % de beaux jours. La mer peut être agitée du 3 au 5 : Railay reste faisable, à voir avec les bateliers le matin.",
+     "stays": [
+      {
+       "name": "The Havana by Surf Hostel",
+       "price": "45 €",
+       "note": "À environ 2 km du centre. Pas encore de note : lire les avis avant",
+       "url": "https://www.booking.com/hotel/th/the-havana-by-surf-hostel-krabi-ao-nang.html?aid=8132308&checkin=2027-01-03&checkout=2027-01-05&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-4b2d2938266e63dd"
+      },
+      {
+       "name": "Naga Peak Resort",
+       "price": "83 €",
+       "note": "8,3 sur 236 avis, mais à 5 km du centre : taxi pour la plage, et on part le matin directement avec les sacs",
+       "url": "https://www.booking.com/hotel/th/naga-peak-resort.html?aid=8132308&checkin=2027-01-03&checkout=2027-01-05&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-4b2d2938266e63dd"
+      }
+     ],
+     "acts": [
+      {
+       "title": "Phra Nang Beach",
+       "text": "La plus belle plage de la presqu'île, sous les falaises. Au bout, la grotte de la princesse et ses offrandes de pêcheurs (des phallus en bois, si si).",
+       "img": "railay-phranang"
+      },
+      {
+       "title": "Le belvédère et le lagon",
+       "text": "Un sentier très raide, avec des cordes et de la boue rouge : 20 minutes jusqu'à la vue sur les deux plages. La descente au lagon est plus sportive. Des chaussures qui ne craignent rien.",
+       "img": "railay"
+      },
+      {
+       "title": "Kayak autour des falaises",
+       "text": "Location sur Railay West en fin d'après-midi, on longe les parois jusqu'à Phra Nang et on rentre au coucher du soleil.",
+       "img": "railay-west"
+      }
+     ]
+    },
+    {
+     "id": "koh-jum",
+     "name": "Deux nuits au choix",
+     "from": "2027-01-05",
+     "to": "2027-01-07",
+     "lat": 7.8,
+     "lon": 98.965,
+     "get": {
+      "how": "ferry",
+      "time": "",
+      "text": ""
+     },
+     "intro": "Réduire Khao Sok à une nuit libère deux nuits. Les trois options rejoignent Koh Lanta au plus tard le 7, donc la suite ne change pas.",
+     "swap": {
+      "title": "Où passer ces deux nuits ?",
+      "text": "Pas de chiffre de soleil propre à Koh Jum : elle est entre Krabi (69 % de beaux jours) et Lanta (52 % jusqu'au 8).",
+      "view": "sud",
+      "options": [
+       {
+        "label": "Koh Jum",
+        "name": "Koh Jum",
+        "lat": 7.8,
+        "lon": 98.965,
+        "why": "Une petite île de villages de pêcheurs, posée sur la ligne de ferry entre Ao Nang et Lanta. Aucun détour, peu de monde, des bungalows sur la plage.",
+        "leg": {
+         "date": "2027-01-05",
+         "from": "Ao Nang",
+         "to": "Koh Jum",
+         "how": "en ferry",
+         "leave": "9 h 30",
+         "arrive": "12 h 30",
+         "length": "3 h",
+         "price": "environ 520 à 560 ฿ par personne",
+         "bags": {
+          "state": "Avec nous",
+          "text": "On part directement le matin, sacs sur le dos. Il n'y a pas de quai à Koh Jum : on passe du ferry à un long-tail, donc sacs fermés et téléphones à l'abri."
+         },
+         "link": "https://12go.asia/en/travel/ao-nang/koh-jum",
+         "day": [
+          {
+           "at": "8 h 30",
+           "text": "On quitte le logement pour l'embarcadère"
+          },
+          {
+           "at": "9 h 30",
+           "text": "Ferry"
+          },
+          {
+           "at": "12 h 30",
+           "text": "Un long-tail nous dépose sur la plage. Prévenir le logement de l'heure"
+          }
+         ],
+         "others": [
+          {
+           "how": "Speedboat du matin",
+           "time": "10 h 10 → 11 h 20",
+           "price": "environ 610 ฿",
+           "text": "Plus rapide, plus secoué",
+           "link": "https://12go.asia/en/travel/ao-nang/koh-jum"
+          },
+          {
+           "how": "Speedboat de l'après-midi",
+           "time": "13 h → 14 h 10",
+           "price": "environ 610 ฿",
+           "text": "Laisse la matinée à Ao Nang, sacs à la réception",
+           "link": "https://12go.asia/en/travel/ao-nang/koh-jum"
+          },
+          {
+           "how": "Par la route, puis petit bateau",
+           "time": "Songthaew jusqu'à Laem Kruat, bateau de 45 min",
+           "price": "environ 200 ฿",
+           "text": "Le bateau des habitants, 100 à 120 ฿. Pas d'horaire fiable trouvé pour le songthaew"
+          }
+         ]
+        },
+        "stays": [
+         {
+          "name": "Ban Ban Bangalow",
+          "price": "44 €",
+          "note": "9,3 sur 178 avis",
+          "url": "https://www.booking.com/hotel/th/ban-ban-bangalow.html?aid=8132308&checkin=2027-01-05&checkout=2027-01-07&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-823d8925c5b92af0"
+         },
+         {
+          "name": "Coral Bay Resort",
+          "price": "66 €",
+          "note": "8,8 sur 349 avis, sur la plage",
+          "url": "https://www.booking.com/hotel/th/coral-bay-resort.html?aid=8132308&checkin=2027-01-05&checkout=2027-01-07&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-823d8925c5b92af0"
+         }
+        ],
+        "acts": [
+         {
+          "title": "Les trois villages à scooter",
+          "text": "Ban Koh Jum, Ting Rai et Koh Pu. Les pêcheurs rentrent le matin, on mange le poisson du jour. Le reste du temps : hamac et baignade.",
+          "img": "koh-jum"
+         }
+        ]
+       },
+       {
+        "label": "Phi Phi",
+        "name": "Koh Phi Phi",
+        "lat": 7.741,
+        "lon": 98.774,
+        "why": "Les falaises les plus spectaculaires et Maya Bay, mais la foule, la fête et des chambres deux fois plus chères. À prendre si c'est un rêve, pas pour se reposer.",
+        "leg": {
+         "date": "2027-01-05",
+         "from": "Ao Nang",
+         "to": "Koh Phi Phi",
+         "how": "en ferry",
+         "leave": "9 h 30",
+         "arrive": "11 h 30",
+         "length": "2 h",
+         "price": "environ 425 ฿ par personne",
+         "bags": {
+          "state": "Avec nous",
+          "text": "On part directement le matin. Au port de Phi Phi, tout se fait à pied : choisir un logement près du village."
+         },
+         "link": "https://12go.asia/en/travel/ao-nang/koh-phi-phi",
+         "others": [
+          {
+           "how": "Ferry de l'après-midi",
+           "time": "15 h 30 → 17 h 30",
+           "price": "environ 425 ฿",
+           "text": "Sacs à la réception d'Ao Nang jusqu'à 14 h 30",
+           "link": "https://12go.asia/en/travel/ao-nang/koh-phi-phi"
+          }
+         ]
+        },
+        "stays": [
+         {
+          "name": "The View Hostel",
+          "price": "129 €",
+          "note": "9,3 sur 1 187 avis",
+          "url": "https://www.booking.com/hotel/th/the-view-hostel.html?aid=8132308&checkin=2027-01-05&checkout=2027-01-07&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-065f879a33ffd342"
+         },
+         {
+          "name": "Phi Phi Coral Bay",
+          "price": "75 €",
+          "note": "7,3 sur 491 avis, à l'écart du village",
+          "url": "https://www.booking.com/hotel/th/phi-phi-coralbay.html?aid=8132308&checkin=2027-01-05&checkout=2027-01-07&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-065f879a33ffd342"
+         }
+        ],
+        "acts": [
+         {
+          "title": "Maya Bay",
+          "text": "La plage du film, en bateau, tôt le matin pour éviter le gros des visites.",
+          "img": "maya-bay"
+         },
+         {
+          "title": "Les falaises de Phi Phi Leh",
+          "text": "Le tour en long-tail, avec baignade et snorkeling.",
+          "img": "phi-phi"
+         }
+        ],
+        "out": {
+         "date": "2027-01-07",
+         "from": "Koh Phi Phi",
+         "to": "Koh Lanta",
+         "how": "en ferry",
+         "leave": "15 h",
+         "arrive": "16 h",
+         "length": "1 h",
+         "price": "environ 270 à 285 ฿ par personne",
+         "bags": {
+          "state": "Au logement la matinée",
+          "text": "Check-out le matin, les sacs restent à la réception pendant la dernière baignade. On les reprend vers 14 h 15, le port est à pied."
+         },
+         "link": "https://12go.asia/en/travel/koh-phi-phi/koh-lanta"
+        }
+       },
+       {
+        "label": "Lanta +2",
+        "name": "Koh Lanta",
+        "lat": 7.58,
+        "lon": 99.04,
+        "why": "Six nuits au même endroit et un trajet de moins. Le plus simple et le plus reposant, mais Lanta début janvier a un peu moins de soleil : environ 52 % de beaux jours jusqu'au 8.",
+        "facts": ["Dans ce cas, on ignore le trajet Koh Jum → Koh Lanta plus bas"],
+        "leg": {
+         "date": "2027-01-05",
+         "from": "Ao Nang",
+         "to": "Koh Lanta",
+         "how": "en minivan",
+         "leave": "12 h",
+         "arrive": "14 h 30",
+         "length": "2 h 30",
+         "price": "environ 280 ฿ par personne",
+         "bags": {
+          "state": "Au logement la matinée",
+          "text": "Dernière baignade à Ao Nang, les sacs restent à la réception. Le van passe en général prendre les gens à leur logement : à confirmer en réservant."
+         },
+         "link": "https://12go.asia/en/travel/ao-nang/koh-lanta",
+         "others": [
+          {
+           "how": "Van du matin",
+           "time": "10 h 30 → 14 h",
+           "price": "environ 300 ฿",
+           "text": "",
+           "link": "https://12go.asia/en/travel/ao-nang/koh-lanta"
+          },
+          {
+           "how": "Speedboat",
+           "time": "13 h → 14 h 50",
+           "price": "720 à 790 ฿",
+           "text": "",
+           "link": "https://12go.asia/en/travel/ao-nang/koh-lanta"
+          },
+          {
+           "how": "Taxi privé",
+           "time": "À l'heure qu'on veut",
+           "price": "environ 2 200 ฿ la voiture",
+           "text": "",
+           "link": "https://12go.asia/en/travel/ao-nang/koh-lanta"
+          }
+         ]
+        },
+        "stays": [
+         {
+          "name": "Lanta Happy House",
+          "price": "331 € les six nuits",
+          "note": "9,1 sur 212 avis",
+          "url": "https://www.booking.com/hotel/th/lanta-happy-house.html?aid=8132308&checkin=2027-01-05&checkout=2027-01-11&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-69bb088e72da4ea4"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "lanta",
+     "name": "Koh Lanta",
+     "from": "2027-01-07",
+     "to": "2027-01-11",
+     "lat": 7.58,
+     "lon": 99.04,
+     "tag": "On se pose",
+     "view": "sud",
+     "intro": "La grande île tranquille, avec de longues plages et des couchers de soleil sur la mer. Quatre nuits pour se poser : baignade, scooter, massage.",
+     "sun": "Environ 52 % de beaux jours jusqu'au 8, puis 73 %.",
+     "leg": {
+      "date": "2027-01-07",
+      "from": "Koh Jum",
+      "to": "Koh Lanta",
+      "how": "en ferry",
+      "leave": "12 h 45",
+      "arrive": "13 h 45",
+      "length": "1 h",
+      "price": "environ 480 ฿ par personne",
+      "bags": {
+       "state": "Au logement la matinée",
+       "text": "Check-out, puis les sacs restent à la réception pendant une dernière baignade. On les reprend vers 12 h, quand le long-tail nous emmène au ferry depuis la plage."
+      },
+      "link": "https://12go.asia/en/travel/koh-jum/koh-lanta",
+      "day": [
+       {
+        "at": "9 h à 11 h",
+        "text": "Dernière baignade"
+       },
+       {
+        "at": "11 h",
+        "text": "Check-out, sacs à la réception"
+       },
+       {
+        "at": "12 h",
+        "text": "On reprend les sacs, long-tail depuis la plage"
+       },
+       {
+        "at": "12 h 45",
+        "text": "Ferry (certains jours 12 h 30)"
+       },
+       {
+        "at": "13 h 45",
+        "text": "Port de Saladan, tuk-tuk jusqu'au logement"
+       }
+      ],
+      "others": [
+       {
+        "how": "Speedboat",
+        "time": "11 h 30 → 12 h",
+        "price": "environ 575 ฿",
+        "text": "Aussi à 14 h → 14 h 30",
+        "link": "https://12go.asia/en/travel/koh-jum/koh-lanta"
+       }
+      ]
+     },
+     "stays": [
+      {
+       "name": "Palm Garden Bungalow",
+       "price": "155 €",
+       "note": "8,7 sur 157 avis",
+       "url": "https://www.booking.com/hotel/th/palm-garden-bungalows.html?aid=8132308&checkin=2027-01-07&checkout=2027-01-11&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-a3ddde9591d12bda"
+      },
+      {
+       "name": "Lanta Happy House",
+       "price": "221 €",
+       "note": "9,1 sur 212 avis",
+       "url": "https://www.booking.com/hotel/th/lanta-happy-house.html?aid=8132308&checkin=2027-01-07&checkout=2027-01-11&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-a3ddde9591d12bda"
+      }
+     ],
+     "acts": [
+      {
+       "title": "Les plages de la côte ouest",
+       "text": "Long Beach pour les couchers de soleil et les bars les pieds dans le sable ; plus au sud, Kantiang Bay et Bamboo Bay, presque vides.",
+       "img": "koh-lanta"
+      },
+      {
+       "title": "Le tour de l'île à scooter",
+       "text": "La vieille ville sur pilotis côté est, les villages de pêcheurs, et le parc national au bout sud, avec son phare et ses singes.",
+       "img": "lanta-old-town"
+      }
+     ],
+     "get": {
+      "how": "bus",
+      "time": "",
+      "text": ""
+     }
+    },
+    {
+     "id": "mook",
+     "name": "Koh Mook",
+     "from": "2027-01-11",
+     "to": "2027-01-15",
+     "lat": 7.373,
+     "lon": 99.3,
+     "tag": "Coup de cœur",
+     "view": "sud",
+     "intro": "Une île encore habitée par ses pêcheurs, avec une plage sous les falaises et la grotte d'Émeraude. Quatre nuits, et Koh Kradan juste en face. Prévoir des espèces.",
+     "sun": "Environ 74 % de beaux jours.",
+     "leg": {
+      "date": "2027-01-11",
+      "from": "Koh Lanta",
+      "to": "Koh Mook",
+      "how": "en ferry",
+      "leave": "10 h",
+      "arrive": "11 h 45",
+      "length": "1 h 45",
+      "price": "473 ฿ par personne",
+      "bags": {
+       "state": "Avec nous",
+       "text": "Départ direct le matin, avec tous les sacs. On n'a rien à laisser ni à revenir chercher."
+      },
+      "link": "https://12go.asia/en/travel/koh-lanta/koh-muk",
+      "day": [
+       {
+        "at": "9 h",
+        "text": "Tuk-tuk jusqu'à l'embarcadère de Saladan"
+       },
+       {
+        "at": "10 h",
+        "text": "Ferry Petpailin"
+       },
+       {
+        "at": "11 h 45",
+        "text": "Koh Mook, sacs au logement et déjeuner"
+       }
+      ],
+      "others": [
+       {
+        "how": "Speedboat",
+        "time": "10 h 30 → 11 h 30",
+        "price": "595 à 650 ฿",
+        "text": "Des retards reviennent dans les avis",
+        "link": "https://12go.asia/en/travel/koh-lanta/koh-muk"
+       },
+       {
+        "how": "Speedboat de midi",
+        "time": "12 h 30 → 13 h 20",
+        "price": "595 à 650 ฿",
+        "text": "",
+        "link": "https://12go.asia/en/travel/koh-lanta/koh-muk"
+       },
+       {
+        "how": "Taxi et bateau privés",
+        "time": "À l'heure qu'on veut",
+        "price": "environ 3 210 ฿ la voiture",
+        "text": "",
+        "link": "https://12go.asia/en/travel/koh-lanta/koh-muk"
+       }
+      ]
+     },
+     "stays": [
+      {
+       "name": "Mook Mellow Hill Bungalows",
+       "price": "166 €",
+       "note": "9,5 sur 51 avis",
+       "url": "https://www.booking.com/hotel/th/mook-mellow-hill-bungalows.html?aid=8132308&checkin=2027-01-11&checkout=2027-01-15&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-9f7de2aa34886159"
+      },
+      {
+       "name": "Koh Mook Alita Beach House",
+       "price": "268 €",
+       "note": "8,7 sur 6 avis seulement, sur la plage",
+       "url": "https://www.booking.com/hotel/th/kohmook-alita-beach-house-amp-restaurant.html?aid=8132308&checkin=2027-01-11&checkout=2027-01-15&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-9f7de2aa34886159"
+      }
+     ],
+     "acts": [
+      {
+       "title": "La grotte d'Émeraude",
+       "text": "On nage 80 mètres dans le noir jusqu'à une plage cachée au milieu des falaises. Le 12, 13 ou 14, avant 9 h, avant les bateaux d'excursion. 200 bahts d'entrée.",
+       "img": "emerald-cave"
+      },
+      {
+       "title": "Koh Kradan",
+       "text": "L'une des plus belles plages du pays, en long-tail privé : environ 1 000 bahts le bateau, plus 200 bahts d'entrée par personne.",
+       "img": "koh-kradan"
+      },
+      {
+       "title": "Le village et la plage de Farang",
+       "text": "Le côté est vit de la pêche, le côté ouest regarde le coucher de soleil. Tout se fait à pied ou à scooter.",
+       "img": "koh-mook"
+      }
+     ],
+     "get": {
+      "how": "bus",
+      "time": "",
+      "text": ""
+     }
+    },
+    {
+     "id": "libong",
+     "name": "Koh Libong",
+     "from": "2027-01-15",
+     "to": "2027-01-17",
+     "lat": 7.255,
+     "lon": 99.4,
+     "tag": "Authentique",
+     "view": "sud",
+     "get": {
+      "how": "longtail",
+      "time": "",
+      "text": ""
+     },
+     "intro": "Une île musulmane de pêcheurs, presque sans touristes, connue pour ses dugongs. On dort chez l'habitant et on mange ce qui sort de l'eau.",
+     "leg": {
+      "date": "2027-01-15",
+      "from": "Koh Mook",
+      "to": "Koh Libong",
+      "how": "en bateau et minivan",
+      "leave": "9 h",
+      "arrive": "12 h 20",
+      "length": "3 h 20",
+      "price": "environ 500 ฿ par personne",
+      "bags": {
+       "state": "Avec nous",
+       "text": "Départ direct le matin. Le billet enchaîne bateau, van et bateau : les sacs nous suivent à chaque changement."
+      },
+      "link": "https://12go.asia/en/travel/koh-muk/koh-libong",
+      "others": [
+       {
+        "how": "Long-tail privé",
+        "time": "50 min, à l'heure qu'on veut",
+        "price": "environ 2 000 ฿ le bateau",
+        "text": "Le double du billet, mais direct d'île à île. À prendre si la mer est calme"
+       },
+       {
+        "how": "Plus tard dans la journée",
+        "time": "11 h → 14 h 20 ou 13 h 15 → 16 h 35",
+        "price": "environ 500 ฿",
+        "text": "Pour une dernière matinée à Mook, sacs à la réception",
+        "link": "https://12go.asia/en/travel/koh-muk/koh-libong"
+       }
+      ]
+     },
+     "stays": [
+      {
+       "name": "Libong De Loft",
+       "price": "52 €",
+       "note": "9,1 sur Booking",
+       "url": "https://www.booking.com/hotel/th/libong-de-loft-libnged-l-fth-tambl-ekaaalibng.html?aid=8132308&checkin=2027-01-15&checkout=2027-01-17&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-7f561d74f6931e43"
+      },
+      {
+       "name": "Fisherman Homestay",
+       "price": "50 €",
+       "note": "Chez des pêcheurs",
+       "url": "https://www.booking.com/hotel/th/fisherman-homestay-ekaaalibng-chaawpramng-ohmsety.html?aid=8132308&checkin=2027-01-15&checkout=2027-01-17&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-7f561d74f6931e43"
+      }
+     ],
+     "acts": [
+      {
+       "title": "Chercher les dugongs",
+       "text": "Depuis la colline ou en bateau avec un pêcheur, à marée haute. Ils sont devenus rares : on peut très bien ne pas en voir.",
+       "img": "koh-libong"
+      },
+      {
+       "title": "L'île à scooter",
+       "text": "Des villages sur pilotis, des hévéas, des plages vides à marée basse.",
+       "img": "koh-libong-2"
       }
      ]
     },
     {
      "id": "chiang-mai",
      "name": "Chiang Mai",
-     "from": "2027-01-13",
-     "to": "2027-01-18",
+     "from": "2027-01-17",
+     "to": "2027-01-20",
      "lat": 18.788,
      "lon": 98.986,
-     "get": {
-      "how": "night-train",
-      "time": "12 h",
-      "text": "en couchettes"
+     "view": "nord",
+     "intro": "La ville aux 300 temples, dans les montagnes du nord. Le matin il fait 13 à 15 °C : un pull. On loge près de la vieille ville.",
+     "sun": "Environ 96 % de beaux jours.",
+     "leg": {
+      "date": "2027-01-17",
+      "from": "Koh Libong",
+      "to": "Chiang Mai",
+      "how": "en bateau, minivan et avion",
+      "leave": "8 h",
+      "arrive": "22 h 30",
+      "length": "Environ 14 h 30 porte à porte, dont 2 h de vol",
+      "price": "environ 4 400 à 6 400 ฿ par personne, bagage compris",
+      "bags": {
+       "state": "À l'aéroport",
+       "text": "Départ direct le matin avec tout. En réservant, demander la dépose à l'aéroport de Krabi. On y laisse les sacs à la consigne, environ 100 ฿ par sac, horaires à confirmer. Si elle est fermée, on déjeune sur place avec les sacs : pas d'aller-retour en ville."
+      },
+      "link": "https://12go.asia/en/travel/krabi/chiang-mai",
+      "day": [
+       {
+        "at": "8 h",
+        "text": "Bateau puis minivan depuis Libong"
+       },
+       {
+        "at": "13 h",
+        "text": "Aéroport de Krabi, si la dépose est acceptée, et sacs à la consigne"
+       },
+       {
+        "at": "14 h",
+        "text": "Déjeuner, et si on a le courage, le temple de la grotte du Tigre, à environ 15 minutes"
+       },
+       {
+        "at": "17 h 30",
+        "text": "Retour à l'aéroport, enregistrement"
+       },
+       {
+        "at": "19 h 35",
+        "text": "Vol AirAsia FD3075"
+       },
+       {
+        "at": "21 h 30",
+        "text": "Chiang Mai"
+       },
+       {
+        "at": "22 h 30",
+        "text": "Logement. Le prévenir de l'arrivée tardive"
+       }
+      ],
+      "others": [
+       {
+        "how": "Partir plus tard de Libong",
+        "time": "10 h → 15 h",
+        "price": "752 à 1 170 ฿ jusqu'à Krabi",
+        "text": "Une matinée de plus sur l'île, 4 h 30 de marge avant le vol",
+        "link": "https://12go.asia/en/travel/koh-libong/krabi"
+       },
+       {
+        "how": "Taxi et bateau privés jusqu'à Krabi",
+        "time": "2 h 30",
+        "price": "environ 2 900 ฿ pour deux",
+        "text": "Permet aussi de viser le vol de 15 h 25",
+        "link": "https://12go.asia/en/travel/koh-libong/krabi"
+       },
+       {
+        "how": "Vol Lion Air via Bangkok, le lendemain",
+        "time": "8 h 25 → 18 h 05",
+        "price": "environ 1 810 ฿",
+        "text": "Moins cher, mais une nuit à Krabi et une journée perdue",
+        "link": "https://12go.asia/en/travel/krabi/chiang-mai"
+       },
+       {
+        "how": "Bus et train de nuit par Bangkok",
+        "time": "Environ 26 h",
+        "price": "1 100 à 1 750 ฿",
+        "text": "Le moins cher. On y laisse plus d'une journée"
+       }
+      ]
      },
-     "train": "On embarque à Ayutthaya en début de soirée. Les banquettes deviennent des lits superposés avec rideaux, et on se réveille vers 7 h au milieu des montagnes. Environ 1 000 bahts la couchette du bas en 2ᵉ classe climatisée. Réserver maintenant sur D-Ticket, le site de la SRT : les couchettes du bas partent en premier.",
-     "trainImg": "th-sleeper",
-     "trainCaption": "Le train de nuit pour Chiang Mai",
-     "intro": "La ville aux 300 temples, dans les montagnes du nord. Le matin il fait 15 °C : un pull. On loge dans la vieille ville, entre les douves.",
+     "warn": "Il reste à vérifier que le vol de 19 h 35 est bien en vente le 17 janvier. À prendre tôt : tout le nord en dépend.",
+     "stays": [
+      {
+       "name": "Canary House Rachawong",
+       "price": "99 €",
+       "note": "9,1 sur 882 avis, bagagerie indiquée sur Booking",
+       "url": "https://www.booking.com/hotel/th/canary-house-rachawong.html?aid=8132308&checkin=2027-01-17&checkout=2027-01-20&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-fd6e7473d73a6bfb"
+      },
+      {
+       "name": "Baan Chinnakarn",
+       "price": "99 €",
+       "note": "8,8 sur 153 avis",
+       "url": "https://www.booking.com/hotel/th/baan-chinnakarn-ameph-emuue-ngechiiyngaihm4.html?aid=8132308&checkin=2027-01-17&checkout=2027-01-20&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-fd6e7473d73a6bfb"
+      }
+     ],
      "acts": [
       {
        "title": "Les temples de la vieille ville",
-       "text": "Wat Chedi Luang, Wat Phra Singh, et le « monk chat » de Wat Chedi Luang : on s'assoit et on discute avec des moines.",
+       "text": "Wat Chedi Luang, Wat Phra Singh, et le « monk chat » de Wat Chedi Luang : on s'assoit et on discute avec des moines.",
        "img": "chiang-mai"
       },
       {
@@ -654,93 +1458,253 @@
        "img": "doi-suthep"
       },
       {
-       "title": "Un sanctuaire d'éléphants éthique",
-       "text": "On les nourrit, on marche avec eux, on les regarde se baigner, sans jamais monter dessus. Elephant Nature Park est la référence : réserver dès maintenant.",
-       "img": "elephant-sanctuary"
-      },
-      {
        "title": "Cours de cuisine dans une ferme",
-       "text": "Le marché le matin, le potager, puis curry vert, pad thaï et khao soi. Une journée, environ 1 000 à 1 500 bahts.",
+       "text": "Le marché le matin, le potager, puis curry vert, pad thaï et khao soi. Une journée, environ 1 000 à 1 500 bahts.",
        "img": "th-cooking"
       },
       {
-       "title": "La cascade collante",
-       "text": "À Bua Thong, le calcaire n'est pas glissant : on remonte la cascade à pied, à mains nues. 1 h de route.",
-       "img": "sticky-waterfall"
-      },
-      {
-       "title": "Les marchés du week-end",
-       "text": "Samedi 16, Wualai Road ; dimanche 17, le grand Sunday Walking Street. On y mange un khao soi, la soupe de nouilles au curry de Chiang Mai.",
-       "img": "cm-walking-street"
-      },
-      {
-       "title": "La fête des ombrelles de Bo Sang",
-       "text": "Prévue du 15 au 17 janvier (dates confirmées deux mois avant) : défilés d'ombrelles peintes à la main, à 30 minutes de la ville.",
-       "img": "bo-sang",
+       "title": "Un sanctuaire d'éléphants éthique",
+       "text": "On les nourrit, on marche avec eux, on les regarde se baigner, sans jamais monter dessus. Elephant Nature Park est la référence : réserver dès maintenant.",
+       "img": "elephant-sanctuary",
        "optional": true
       }
-     ]
+     ],
+     "get": {
+      "how": "bus",
+      "time": "",
+      "text": ""
+     }
     },
     {
-     "id": "pai",
-     "name": "Pai",
-     "from": "2027-01-18",
+     "id": "chiang-dao",
+     "name": "Chiang Dao",
+     "from": "2027-01-20",
      "to": "2027-01-22",
-     "lat": 19.359,
-     "lon": 98.441,
-     "tag": "On se pose",
-     "get": {
-      "how": "minibus",
-      "time": "3 h",
-      "text": "par la route aux 762 virages (un cachet contre le mal des transports)"
+     "lat": 19.4,
+     "lon": 98.93,
+     "tag": "Montagne",
+     "view": "nord",
+     "intro": "Un village au pied d'une montagne de calcaire de 2 200 mètres, à 1 h 30 de Chiang Mai. Il remplace Pai, qui demande deux fois 3 à 4 h de virages pour revenir au même point.",
+     "leg": {
+      "date": "2027-01-20",
+      "from": "Chiang Mai",
+      "to": "Chiang Dao",
+      "how": "à scooter",
+      "leave": "9 h 30",
+      "arrive": "11 h 30",
+      "length": "1 h 30 à 2 h, environ 75 km",
+      "price": "200 à 300 ฿ par jour le scooter pour deux",
+      "bags": {
+       "state": "Les gros restent à Chiang Mai",
+       "text": "Les gros sacs restent deux nuits à notre hôtel de Chiang Mai, on part avec un petit sac. Ce n'est pas un détour : le 22, on repasse de toute façon par Chiang Mai pour rendre le scooter et prendre le bus. À demander à l'hôtel en arrivant."
+      },
+      "others": [
+       {
+        "how": "Bus local",
+        "time": "Toutes les 30 min depuis Chang Phuak, 1 h 30",
+        "price": "40 ฿",
+        "text": "Le moins cher, sacs avec nous ou laissés à l'hôtel. Sur place, il faut louer un scooter"
+       },
+       {
+        "how": "Taxi",
+        "time": "1 h 15 à 1 h 30",
+        "price": "1 000 à 1 200 ฿ la voiture",
+        "text": "12go l'affiche plus cher, à partir de 1 950 ฿",
+        "link": "https://12go.asia/en/travel/chiang-mai/chiang-dao"
+       }
+      ]
      },
-     "intro": "Le village bohème des montagnes : rizières, cascades, sources chaudes, et un marché de nuit tous les soirs. Quatre nuits dans un bungalow au milieu des champs, pour ralentir. Les nuits sont froides : une polaire.",
-     "warn": "Scooter : sans permis moto et permis international, l'assurance ne nous couvre pas, et la police contrôle à la sortie de Pai. Sinon, songthaews et sorties à la journée avec chauffeur.",
+     "stays": [
+      {
+       "name": "Huan Chiang Dao Resort",
+       "price": "61 €",
+       "note": "8,0 sur Booking",
+       "url": "https://www.booking.com/hotel/th/huan-chiang-dao-resort.html?aid=8132308&checkin=2027-01-20&checkout=2027-01-22&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-759cb4b16cfbba22"
+      },
+      {
+       "name": "Chiang Dao Roundhouses",
+       "price": "88 €",
+       "note": "8,8 sur Booking",
+       "url": "https://www.booking.com/hotel/th/chiang-dao-roundhouses.html?aid=8132308&checkin=2027-01-20&checkout=2027-01-22&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-759cb4b16cfbba22"
+      }
+     ],
      "acts": [
       {
-       "title": "Pai Canyon au coucher du soleil",
-       "text": "Des crêtes de terre rouge étroites, sans barrière, au-dessus de la forêt. On y va une heure avant.",
-       "img": "pai"
+       "title": "La montagne de Chiang Dao",
+       "text": "On la regarde changer de couleur au coucher du soleil. Le sommet demande un permis et un guide.",
+       "img": "chiang-dao"
       },
       {
-       "title": "La grotte de Tham Lod",
-       "text": "À une heure de route. On traverse la grotte en radeau de bambou à la lanterne ; au crépuscule, des milliers de martinets y rentrent.",
-       "img": "tham-lod"
-      },
-      {
-       "title": "La mer de nuages de Yun Lai",
-       "text": "Au lever du soleil, la vallée sous la brume. Il fait 10 °C : on garde la polaire.",
-       "img": "yun-lai"
-      },
-      {
-       "title": "Sources chaudes et cascades",
-       "text": "Les bassins de Sai Ngam dans la forêt, puis la cascade de Mo Paeng, où on glisse sur la roche.",
-       "img": "pai-hot-spring"
-      },
-      {
-       "title": "Le pont de bambou",
-       "text": "Boon Ko Ku So : 800 mètres de bambou tressé au-dessus des rizières, jusqu'à un temple au milieu des champs.",
-       "img": "pai-bamboo"
+       "title": "La grotte et le temple",
+       "text": "Des galeries à la lanterne avec une guide du village, puis les marches de Wat Tham Pha Plong dans la forêt.",
+       "img": "chiang-dao-cave"
       }
-     ]
+     ],
+     "get": {
+      "how": "bus",
+      "time": "",
+      "text": ""
+     }
     },
     {
      "id": "chiang-rai",
      "name": "Chiang Rai",
      "from": "2027-01-22",
      "to": "2027-01-25",
-     "lat": 19.91,
-     "lon": 99.84,
-     "get": {
-      "how": "minibus",
-      "time": "6 h",
-      "text": "en général avec un changement à Chiang Mai"
+     "lat": 19.905,
+     "lon": 99.832,
+     "view": "nord",
+     "intro": "Plus calme que Chiang Mai, avec les temples les plus fous du pays et les villages de montagne à portée. Le samedi soir, tout le monde dîne dans la rue Thanalai.",
+     "sun": "Environ 93 % de beaux jours.",
+     "leg": {
+      "date": "2027-01-22",
+      "from": "Chiang Dao",
+      "to": "Chiang Rai",
+      "how": "à scooter puis en bus",
+      "leave": "8 h 30",
+      "arrive": "15 h 35",
+      "length": "2 h de scooter, 3 h 20 de bus",
+      "price": "422 ฿ par personne en bus VIP",
+      "bags": {
+       "state": "Récupérés en passant",
+       "text": "On rend le scooter à Chiang Mai et on reprend les gros sacs à l'hôtel, sur le chemin de la gare routière. Terminal 3 est à 3 km du centre."
+      },
+      "link": "https://12go.asia/en/travel/chiang-mai/chiang-rai",
+      "day": [
+       {
+        "at": "8 h 30",
+        "text": "Scooter vers Chiang Mai"
+       },
+       {
+        "at": "10 h 30",
+        "text": "Scooter rendu, sacs repris à l'hôtel"
+       },
+       {
+        "at": "11 h 30",
+        "text": "Taxi jusqu'à Terminal 3, 100 à 150 ฿"
+       },
+       {
+        "at": "12 h 15",
+        "text": "Green Bus VIP"
+       },
+       {
+        "at": "15 h 35",
+        "text": "Terminal 1, au centre de Chiang Rai"
+       }
+      ],
+      "others": [
+       {
+        "how": "Green Bus standard",
+        "time": "11 h → 14 h 45, puis dans l'après-midi",
+        "price": "301 ฿",
+        "text": "Le 11 h oblige à quitter Chiang Dao vers 7 h 30",
+        "link": "https://12go.asia/en/travel/chiang-mai/chiang-rai"
+       },
+       {
+        "how": "Voiture privée",
+        "time": "Environ 3 h",
+        "price": "2 300 à 3 300 ฿ la voiture",
+        "text": "Peut s'arrêter au Temple blanc avant la ville",
+        "link": "https://12go.asia/en/travel/chiang-mai/chiang-rai"
+       }
+      ]
      },
-     "intro": "Plus calme que Chiang Mai, avec les temples les plus fous du pays.",
+     "stays": [
+      {
+       "name": "Tourist Inn",
+       "price": "54 €",
+       "note": "8,7 sur 932 avis",
+       "url": "https://www.booking.com/hotel/th/tourist-inn.html?aid=8132308&checkin=2027-01-22&checkout=2027-01-25&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-2e16a27fa34d60fd"
+      }
+     ],
+     "choice": {
+      "title": "Doi Chang : la journée ou la nuit ?",
+      "text": "Un village akha et lisu à 1 200 mètres, au milieu du café. Les 20 derniers kilomètres sont raides : chauffeur plutôt que scooter.",
+      "options": [
+       {
+        "label": "La journée",
+        "why": "Les sacs ne bougent pas, un seul aller-retour à payer, et on est revenus pour le marché du samedi soir.",
+        "leg": {
+         "date": "2027-01-23",
+         "from": "Chiang Rai",
+         "to": "Doi Chang et retour",
+         "how": "en voiture avec chauffeur",
+         "leave": "8 h 30",
+         "arrive": "17 h 30",
+         "length": "Environ 2 h de route dans chaque sens",
+         "price": "environ 2 500 ฿ la voiture pour la journée",
+         "bags": {
+          "state": "Dans la chambre",
+          "text": "Trois nuits dans la même chambre : les sacs ne bougent pas."
+         },
+         "day": [
+          {
+           "at": "8 h 30",
+           "text": "Départ de Chiang Rai"
+          },
+          {
+           "at": "10 h 30",
+           "text": "Plantations de café et village akha"
+          },
+          {
+           "at": "12 h",
+           "text": "Déjeuner au village"
+          },
+          {
+           "at": "15 h 30",
+           "text": "On redescend de jour"
+          },
+          {
+           "at": "17 h 30",
+           "text": "Chiang Rai, juste à temps pour le marché du samedi"
+          }
+         ]
+        }
+       },
+       {
+        "label": "Une nuit là-haut",
+        "why": "Le lever du soleil sur la mer de nuages et une soirée au village. Plus fort, mais le chauffeur revient plus cher et on rate le marché du samedi.",
+        "leg": {
+         "date": "2027-01-23",
+         "from": "Chiang Rai",
+         "to": "Doi Chang",
+         "how": "en voiture avec chauffeur",
+         "leave": "9 h",
+         "arrive": "11 h",
+         "length": "Environ 2 h, 70 km",
+         "price": "2 500 ฿ la journée pour la voiture ; aller et retour sur deux jours à négocier",
+         "bags": {
+          "state": "Les gros restent à Chiang Rai",
+          "text": "On garde le même logement à Chiang Rai avant et après : les gros sacs y restent la nuit du 23, on monte avec un petit sac."
+         }
+        },
+        "facts": ["Chez l'habitant : environ 400 à 800 ฿, par téléphone seulement", "Il fait froid la nuit : 10 °C ou moins possible"],
+        "stays": [
+         {
+          "name": "Doichang View",
+          "price": "54 €",
+          "note": "9,3 sur Booking",
+          "url": "https://www.booking.com/hotel/th/doichang-view.html?aid=8132308&checkin=2027-01-23&checkout=2027-01-24&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-da58c60743dcf18d"
+         },
+         {
+          "name": "The BC2 Doichang",
+          "price": "57 €",
+          "note": "8,9 sur Booking",
+          "url": "https://www.booking.com/hotel/th/the-bc2-doichang.html?aid=8132308&checkin=2027-01-23&checkout=2027-01-24&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-da58c60743dcf18d"
+         }
+        ]
+       }
+      ]
+     },
      "acts": [
       {
+       "title": "Les villages akha et leur café",
+       "text": "Autour de Doi Chang, on boit le café chez ceux qui le font pousser. Photo prise à Pha Hee, un autre village akha de la province.",
+       "img": "doi-chang"
+      },
+      {
        "title": "Le Temple blanc",
-       "text": "Wat Rong Khun, l'œuvre d'un artiste vivant : tout blanc et miroirs, avec Spider-Man et Neo cachés dans les fresques. À l'ouverture, 8 h.",
+       "text": "Wat Rong Khun, l'œuvre d'un artiste vivant : tout blanc et miroirs, avec Spider-Man et Neo cachés dans les fresques. À l'ouverture, 8 h.",
        "img": "white-temple"
       },
       {
@@ -750,48 +1714,20 @@
       },
       {
        "title": "La Maison noire",
-       "text": "Baan Dam, le contrepoint du Temple blanc : des maisons noires remplies de cornes, de peaux et d'os. Étrange et fascinant.",
+       "text": "Baan Dam, le contrepoint du Temple blanc : des maisons noires remplies de cornes, de peaux et d'os. Étrange et fascinant.",
        "img": "baan-dam"
       },
       {
-       "title": "Phu Chi Fa au lever du soleil",
-       "text": "La mer de nuages sur le Laos, depuis une crête à 1 600 m. Départ à 3 h du matin, en sortie organisée. Janvier est la meilleure saison.",
-       "img": "phu-chi-fa",
-       "optional": true
-      },
-      {
        "title": "La tour de l'horloge",
-       "text": "Son et lumière à 19 h, 20 h et 21 h, puis le marché de nuit à côté.",
+       "text": "Son et lumière à 19 h, 20 h et 21 h, puis le marché de nuit à côté.",
        "img": "cr-clock-tower"
       }
-     ]
-    },
-    {
-     "id": "chiang-khong",
-     "name": "Chiang Khong",
-     "from": "2027-01-25",
-     "to": "2027-01-26",
-     "lat": 20.262,
-     "lon": 100.405,
+     ],
      "get": {
       "how": "bus",
-      "time": "2 h 30",
-      "text": "le bus vert depuis la gare routière"
-     },
-     "intro": "Une petite ville au bord du Mékong, face au Laos. Une nuit, pour passer la frontière tôt et ne pas rater le slow boat.",
-     "acts": [
-      {
-       "title": "Le Triangle d'or en chemin",
-       "text": "Sop Ruak, là où la Thaïlande, le Laos et la Birmanie se rejoignent sur le Mékong, et la Maison de l'opium. Si on prend une voiture avec chauffeur plutôt que le bus.",
-       "img": "golden-triangle",
-       "optional": true
-      },
-      {
-       "title": "Le Mékong au coucher du soleil",
-       "text": "Une Chang fraîche sur une terrasse au bord du fleuve, en regardant le Laos.",
-       "img": "chiang-khong"
-      }
-     ]
+      "time": "",
+      "text": ""
+     }
     }
    ]
   },
@@ -818,38 +1754,26 @@
      "days": "2 j",
      "text": "Deux jours de bateau sur le Mékong, nuit à Pakbeng.",
      "icon": "ship",
-     "imgs": [
-      "slow-boat"
-     ]
+     "imgs": ["slow-boat"]
     },
     {
      "title": "Luang Prabang",
      "days": "4 j",
      "text": "Procession des moines à l'aube, chutes de Kuang Si, mont Phousi.",
-     "imgs": [
-      "luang-prabang",
-      "alms",
-      "kuang-si",
-      "phousi"
-     ]
+     "imgs": ["luang-prabang", "alms", "kuang-si", "phousi"]
     },
     {
      "title": "Nong Khiaw et Muang Ngoi",
      "days": "3 j",
      "text": "Villages, randonnées, kayak.",
-     "imgs": [
-      "nong-khiaw",
-      "muang-ngoi"
-     ]
+     "imgs": ["nong-khiaw", "muang-ngoi"]
     },
     {
      "title": "Vang Vieng",
      "days": "3 j",
      "text": "Kayak, grottes, lagons, montgolfière.",
      "note": "Le train rapide relie Luang Prabang, Vang Vieng et Vientiane.",
-     "imgs": [
-      "vang-vieng"
-     ]
+     "imgs": ["vang-vieng"]
     },
     {
      "title": "Boucle de Thakhek à moto",
@@ -857,19 +1781,13 @@
      "text": "Falaises karstiques et grotte de Kong Lor.",
      "tag": "2ᵉ roadtrip moto",
      "icon": "bike",
-     "imgs": [
-      "thakhek",
-      "kong-lor"
-     ]
+     "imgs": ["thakhek", "kong-lor"]
     },
     {
      "title": "4 000 îles",
      "days": "3 j",
      "text": "Don Det et Don Khone à vélo, chutes de Khone Phapheng.",
-     "imgs": [
-      "don-det",
-      "khone"
-     ]
+     "imgs": ["don-det", "khone"]
     }
    ]
   },
@@ -900,39 +1818,25 @@
      "title": "Siem Reap",
      "days": "4 j",
      "text": "Temples d'Angkor avec le pass 3 jours, lac Tonlé Sap.",
-     "imgs": [
-      "angkor-wat",
-      "bayon",
-      "ta-prohm",
-      "tonle-sap"
-     ]
+     "imgs": ["angkor-wat", "bayon", "ta-prohm", "tonle-sap"]
     },
     {
      "title": "Phnom Penh",
      "days": "2 j",
      "text": "Prison S-21 et Killing Fields : deux visites dures, mais essentielles.",
-     "imgs": [
-      "phnom-penh",
-      "s21"
-     ]
+     "imgs": ["phnom-penh", "s21"]
     },
     {
      "title": "Koh Rong Samloem",
      "days": "3 j",
      "text": "Plages, et plancton bioluminescent la nuit.",
-     "imgs": [
-      "koh-rong"
-     ]
+     "imgs": ["koh-rong"]
     },
     {
      "title": "Kampot et Kep",
      "days": "3 j",
      "text": "Plantations de poivre, crabe au poivre vert, mont Bokor à scooter.",
-     "imgs": [
-      "kampot",
-      "kep",
-      "bokor"
-     ]
+     "imgs": ["kampot", "kep", "bokor"]
     },
     {
      "move": true,
@@ -963,71 +1867,50 @@
      "title": "Delta du Mékong",
      "days": "2 j",
      "text": "Can Tho et ses marchés flottants.",
-     "imgs": [
-      "can-tho"
-     ]
+     "imgs": ["can-tho"]
     },
     {
      "title": "Hô Chi Minh-Ville",
      "days": "3 j",
      "text": "Tunnels de Cu Chi, street food.",
-     "imgs": [
-      "saigon",
-      "cu-chi"
-     ]
+     "imgs": ["saigon", "cu-chi"]
     },
     {
      "title": "Da Lat",
      "days": "3 j",
      "text": "Canyoning, cascades, fraîcheur.",
-     "imgs": [
-      "da-lat"
-     ]
+     "imgs": ["da-lat"]
     },
     {
      "title": "Hoi An et Da Nang",
      "days": "4-5 j",
      "text": "Vieille ville, tailleurs, plage d'An Bang.",
-     "imgs": [
-      "hoi-an",
-      "an-bang"
-     ]
+     "imgs": ["hoi-an", "an-bang"]
     },
     {
      "title": "Col de Hai Van → Hué",
      "days": "2-3 j",
      "text": "La route côtière la plus célèbre du pays, à moto, puis la cité impériale.",
      "icon": "bike",
-     "imgs": [
-      "hai-van",
-      "hue"
-     ]
+     "imgs": ["hai-van", "hue"]
     },
     {
      "title": "Phong Nha",
      "days": "3 j",
      "text": "Les plus belles grottes du pays.",
-     "imgs": [
-      "phong-nha"
-     ]
+     "imgs": ["phong-nha"]
     },
     {
      "title": "Ninh Binh",
      "days": "3 j",
      "text": "Tam Coc et Trang An en barque, vélo dans les rizières.",
-     "imgs": [
-      "ninh-binh",
-      "trang-an"
-     ]
+     "imgs": ["ninh-binh", "trang-an"]
     },
     {
      "title": "Hanoï",
      "days": "3 j",
      "text": "Vieux quartier, train street, café à l'œuf.",
-     "imgs": [
-      "hanoi",
-      "train-street"
-     ]
+     "imgs": ["hanoi", "train-street"]
     },
     {
      "title": "Ha Giang Loop",
@@ -1035,29 +1918,21 @@
      "text": "Environ 350 km de cols, le col de Ma Pi Leng et les villages hmong.",
      "tag": "Le gros morceau",
      "icon": "bike",
-     "imgs": [
-      "ha-giang",
-      "vn-hero"
-     ],
+     "imgs": ["ha-giang", "vn-hero"],
      "hagiang": true
     },
     {
      "title": "Baie de Lan Ha depuis Cat Ba",
      "days": "2-3 j",
      "text": "Les mêmes karsts que la baie d'Ha Long, avec moins de monde.",
-     "imgs": [
-      "lan-ha"
-     ]
+     "imgs": ["lan-ha"]
     },
     {
      "title": "En option : Sapa ou Ban Gioc",
      "days": "option",
      "optional": true,
      "text": "Sapa, ou les chutes de Ban Gioc vers Cao Bang.",
-     "imgs": [
-      "sapa",
-      "ban-gioc"
-     ]
+     "imgs": ["sapa", "ban-gioc"]
     }
    ]
   },
@@ -1089,32 +1964,20 @@
      "days": "10-12 j",
      "text": "Ubud (rizières, temples), Sidemen, Amed pour le snorkeling, Uluwatu pour les plages et le temple au coucher du soleil.",
      "warn": "Prolonger le visa avant le 30ᵉ jour, à Bali.",
-     "imgs": [
-      "ubud",
-      "sidemen",
-      "amed",
-      "uluwatu"
-     ]
+     "imgs": ["ubud", "sidemen", "amed", "uluwatu"]
     },
     {
      "title": "Nusa Penida et Lembongan",
      "days": "3 j",
      "text": "Falaise de Kelingking, snorkeling avec les raies manta.",
-     "imgs": [
-      "nusa-penida",
-      "manta"
-     ]
+     "imgs": ["nusa-penida", "manta"]
     },
     {
      "title": "Îles Gili et Lombok",
      "days": "6-7 j",
      "text": "Tortues à Gili Air et Meno. En option, le trek du Rinjani (2-3 j).",
      "note": "Ouverture du Rinjani à vérifier en avril.",
-     "imgs": [
-      "gili",
-      "gili-turtle",
-      "rinjani"
-     ]
+     "imgs": ["gili", "gili-turtle", "rinjani"]
     },
     {
      "title": "Flores et Komodo",
@@ -1122,23 +1985,14 @@
      "text": "Bateau depuis Labuan Bajo pour voir les dragons, l'île de Padar et les raies manta.",
      "note": "Variante : traversée Lombok → Labuan Bajo en bateau (4 jours, 3 nuits).",
      "icon": "ship",
-     "imgs": [
-      "komodo",
-      "padar",
-      "labuan-bajo"
-     ]
+     "imgs": ["komodo", "padar", "labuan-bajo"]
     },
     {
      "title": "Java",
      "days": "6-7 j",
      "text": "Feu bleu de l'Ijen de nuit, Bromo au lever du soleil, Yogyakarta avec Borobudur et Prambanan.",
      "note": "Vol retour depuis Yogyakarta, Jakarta ou Bali.",
-     "imgs": [
-      "ijen",
-      "bromo",
-      "borobudur",
-      "prambanan"
-     ]
+     "imgs": ["ijen", "bromo", "borobudur", "prambanan"]
     }
    ]
   }
@@ -1182,7 +2036,7 @@
    "id": "thailande",
    "month": "Janv.",
    "icon": "waves",
-   "text": "Mer calme côté Andaman, nord frais et sec. On quitte le nord fin janvier, avant les fumées des brûlis."
+   "text": "Mer d'Andaman de plus en plus calme, nord frais et sec. On quitte le nord avant les fumées des brûlis."
   },
   {
    "id": "laos",
@@ -1258,8 +2112,8 @@
    "form": "Exemption de visa + carte d'arrivée TDAC",
    "length": "30 j depuis le 15 septembre 2026 (60 j auparavant), prolongeable une fois de 30 j dans un bureau de l'immigration",
    "price": "Gratuit (prolongation : 1 900 bahts par personne)",
-   "todo": "Remplir la TDAC en ligne dans les 3 jours avant d'arriver. Sortie prévue le 26 janvier, notre 29ᵉ jour",
-   "alert": "30 jours, sortie au 29ᵉ"
+   "todo": "Remplir la TDAC en ligne dans les 3 jours avant d'arriver. Sortie prévue le 25 janvier, notre 28ᵉ jour",
+   "alert": "30 jours, sortie au 28ᵉ"
   },
   {
    "id": "laos",
@@ -1313,47 +2167,30 @@
    "label": "Easy rider",
    "price": "150-200 $",
    "per": "par personne",
-   "points": [
-    "Un pilote local conduit, on est passagers",
-    "Même route, mêmes homestays",
-    "Aucun permis nécessaire"
-   ]
+   "points": ["Un pilote local conduit, on est passagers", "Même route, mêmes homestays", "Aucun permis nécessaire"]
   },
   "self": {
    "label": "Conduire soi-même",
    "price": "67-105 $",
    "per": "par personne · 3 j",
-   "points": [
-    "Permis moto + permis international (convention de 1968)",
-    "Sans eux : assurance nulle, amendes de 150 à 190 €",
-    "Permis de zone frontalière géré par l'agence"
-   ]
+   "points": ["Permis moto + permis international (convention de 1968)", "Sans eux : assurance nulle, amendes de 150 à 190 €", "Permis de zone frontalière géré par l'agence"]
   }
  },
  "philippines": {
   "cost": "~2 000 € à deux pour 3 semaines, vols compris",
   "window": "Entre le Vietnam et l'Indonésie (fin avril-mi-mai) : la saison des typhons commence en juin.",
   "rule": "Décision à l'arrivée au Vietnam (~9 mars) : si on a dépensé moins de ~6 000 € (hors assurance et vol retour), les Philippines deviennent jouables.",
-  "how": [
-   "Prolonger le voyage jusqu'à mi-juin si l'argent suit",
-   "Ou réduire l'Indonésie à 4 semaines et gratter une semaine ailleurs"
-  ],
+  "how": ["Prolonger le voyage jusqu'à mi-juin si l'argent suit", "Ou réduire l'Indonésie à 4 semaines et gratter une semaine ailleurs"],
   "regions": [
    {
     "name": "Palawan",
     "places": "El Nido, Coron",
-    "imgs": [
-     "el-nido",
-     "coron"
-    ]
+    "imgs": ["el-nido", "coron"]
    },
    {
     "name": "Visayas",
     "places": "Bohol, Siquijor, Siargao",
-    "imgs": [
-     "bohol",
-     "siargao"
-    ]
+    "imgs": ["bohol", "siargao"]
    }
   ]
  }

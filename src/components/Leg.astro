@@ -1,0 +1,56 @@
+---
+/** Le billet d'un trajet : départ, arrivée, les sacs, la journée heure par heure, les autres façons d'y aller. */
+import type { Leg } from "../lib/stage";
+import { dayMonth } from "../lib/trip";
+interface Props { leg: Leg }
+const { leg } = Astro.props;
+const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"];
+const day = JOURS[new Date(leg.date + "T12:00:00").getDay()];
+---
+<div class="ticket leg max-w-[38rem]">
+  <div class="p-4">
+    <p class="label text-sm text-muted whitespace-normal">{day} {dayMonth(leg.date)}, {leg.how}</p>
+    <div class="leg-times mt-2">
+      <p><span class="leg-hour">{leg.leave}</span><span class="block text-base leading-snug">{leg.from}</span></p>
+      <span class="leg-line" aria-hidden="true"></span>
+      <p class="text-right"><span class="leg-hour">{leg.arrive}</span><span class="block text-base leading-snug">{leg.to}{leg.nextDay && ", le lendemain"}</span></p>
+    </div>
+    <p class="mt-3 text-base text-muted">
+      {leg.length}, {leg.price}.{leg.link && <>{" "}<a href={leg.link} target="_blank" rel="noopener" class="underline">Horaires et billets</a></>}
+    </p>
+  </div>
+  <div class="ticket-cut"></div>
+  <div class="p-4">
+    <p class="flex flex-wrap items-center gap-x-2 gap-y-1">
+      <span class="label text-sm text-muted">Les sacs</span>
+      <span class="label rounded-sm bg-route px-2 py-0.5 text-sm text-ink">{leg.bags.state}</span>
+    </p>
+    <p class="mt-1.5 text-base">{leg.bags.text}</p>
+    {leg.day && (
+      <dl class="leg-day mt-4">
+        {leg.day.map((d) => (<><dt class="label">{d.at}</dt><dd>{d.text}</dd></>))}
+      </dl>
+    )}
+  </div>
+  {leg.others && (
+    <details class="collapse collapse-plus rounded-none border-t border-base-300" open={leg.othersOpen}>
+      <summary class="collapse-title label min-h-12 py-3 ps-4 pe-10 text-base">
+        {leg.others.length > 1 ? `${leg.others.length} autres façons d'y aller` : "Une autre façon d'y aller"}
+      </summary>
+      <div class="collapse-content px-4">
+        <ul class="divide-y divide-base-300">
+          {leg.others.map((o) => (
+            <li class="py-3 text-base">
+              <p class="flex flex-wrap items-baseline justify-between gap-x-4">
+                <strong class="font-semibold">{o.how}</strong>
+                {o.price && <span class="label tabular-nums">{o.price}</span>}
+              </p>
+              {(o.time || o.text) && <p class="text-muted">{[o.time, o.text].filter(Boolean).join(". ")}</p>}
+              {o.link && <a href={o.link} target="_blank" rel="noopener" class="underline">Horaires et billets</a>}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </details>
+  )}
+</div>

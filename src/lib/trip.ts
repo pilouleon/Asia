@@ -17,6 +17,8 @@ export const dayMonth = (iso: string, short = false) => {
   const x = d(iso);
   return `${x.getDate() === 1 ? "1er" : x.getDate()} ${(short ? MOIS_COURT : MOIS)[x.getMonth()]}`;
 };
+/** « 1er », « 29 » */
+export const dayNum = (iso: string) => dayMonth(iso, true).split(" ")[0];
 /** « du 8 au 29 décembre », « du 29 décembre au 28 janvier » */
 export const range = (a: string, b: string) => {
   const A = d(a), B = d(b);

@@ -1,0 +1,41 @@
+---
+/** Un moment au choix, en onglets. La première option est celle qu'on conseille. */
+import Leg from "./Leg.astro";
+import Stays from "./Stays.astro";
+import Acts from "./Acts.astro";
+import StepMap from "./StepMap.astro";
+import type { Choice } from "../lib/stage";
+type P = { name: string; lat: number; lon: number };
+/** `bases` + `at` : le parcours et la place du choix dedans, pour redessiner la carte de chaque option. */
+interface Props { choice: Choice; uid: string; code: string; bases: P[]; at: number; entry: P; exit: P }
+const { choice, uid, code, bases, at, entry, exit } = Astro.props;
+---
+<div class="mt-6 max-w-[38rem]">
+  <h4 class="text-xl leading-snug font-medium">{choice.title}</h4>
+  <p class="mt-1 text-base text-muted">{choice.text}</p>
+  <div class="tabs tabs-border mt-3">
+    {choice.options.map((o, i) => {
+      const spot = o.lat !== undefined && o.lon !== undefined ? { name: o.name ?? o.label, lat: o.lat, lon: o.lon } : null;
+      const route = spot ? [...bases.slice(0, at), spot, ...bases.slice(at + 1)] : bases;
+      return (
+        <>
+          <input type="radio" name={`choix-${uid}`} class="tab label px-3 text-base" aria-label={o.label} checked={i === 0} />
+          <div class="tab-content border-0 border-t border-base-300 pt-4">
+            <div class:list={[spot && "grid grid-cols-[minmax(0,1fr)_9.5rem] gap-x-3 md:grid-cols-[minmax(0,1fr)_12rem] md:gap-x-8"]}>
+              <div>
+                {i === 0 && <span class="label mb-2 inline-block rounded-sm bg-route px-2 py-0.5 text-sm text-ink">Conseillé</span>}
+                <p>{o.why}</p>
+              </div>
+              {spot && <StepMap code={code} bases={route} entry={entry} exit={exit} at={at} view={choice.view} uid={`${uid}-${i}`} />}
+            </div>
+            {o.facts && <ul class="mt-3 list-disc pl-5 text-base">{o.facts.map((f) => <li>{f}</li>)}</ul>}
+            {o.leg && <div class="mt-5"><Leg leg={o.leg} /></div>}
+            {o.stays && <Stays stays={o.stays} />}
+            {o.acts && <><p class="label mt-6 text-sm text-muted">Autour de {o.name ?? o.label}</p><Acts acts={o.acts} name={o.name ?? o.label} /></>}
+            {o.out && <><p class="label mt-7 mb-2 text-sm text-muted">Et ensuite</p><Leg leg={o.out} /></>}
+          </div>
+        </>
+      );
+    })}
+  </div>
+</div>

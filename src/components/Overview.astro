@@ -1,0 +1,33 @@
+---
+/** Le parcours en un coup d'œil : dates, nuits, comment on part. */
+import { days, dayMonth, dayNum } from "../lib/trip";
+type B = { id: string; name: string; from: string; to: string; short?: string };
+interface Props { code: string; bases: B[]; last: { name: string; from: string; to: string }; costs?: { label: string; value: string }[]; costsNote?: string }
+const { code, bases, last, costs, costsNote } = Astro.props;
+const rows = [...bases, { ...last, id: "depart", short: undefined }];
+---
+<div class="ticket max-w-[38rem]">
+  <ol class="p-4">
+    {rows.map((b) => {
+      const n = days(b.from, b.to);
+      return (
+        <li>
+          <a href={`#${code.toLowerCase()}-${b.id}`} class="flex min-h-9 items-baseline gap-3 no-underline hover:underline">
+            <span class="label w-28 shrink-0 text-sm text-muted tabular-nums">{b.from.slice(0, 7) === b.to.slice(0, 7) ? dayNum(b.from) : dayMonth(b.from, true)} → {dayMonth(b.to, true)}</span>
+            <span class="grow">{b.name}</span>
+            <span class="label shrink-0 text-sm tabular-nums">{n} {n > 1 ? "nuits" : "nuit"}</span>
+          </a>
+        </li>
+      );
+    })}
+  </ol>
+  {costs && (
+    <>
+      <div class="ticket-cut"></div>
+      <dl class="grid grid-cols-[1fr_auto] gap-x-4 gap-y-1 p-4 text-base">
+        {costs.map((c) => (<><dt>{c.label}</dt><dd class="label tabular-nums">{c.value}</dd></>))}
+      </dl>
+      {costsNote && <p class="px-4 pb-4 text-base text-muted">{costsNote}</p>}
+    </>
+  )}
+</div>

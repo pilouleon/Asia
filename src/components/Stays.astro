@@ -1,0 +1,18 @@
+---
+import type { Stay } from "../lib/stage";
+interface Props { stays: Stay[] }
+const { stays } = Astro.props;
+---
+<div class="mt-6 max-w-[38rem]">
+  <p class="label text-sm text-muted">Où dormir</p>
+  <ul class="mt-1 divide-y divide-base-300 border-y border-base-300">
+    {stays.map((s) => (
+      <li class="py-2.5 text-base">
+        <a href={s.url} target="_blank" rel="noopener" class="flex min-h-7 items-baseline justify-between gap-4 no-underline hover:underline">
+          <span class="underline">{s.name}</span><span class="label shrink-0 tabular-nums">{s.price}</span>
+        </a>
+        {s.note && <p class="text-muted">{s.note}</p>}
+      </li>
+    ))}
+  </ul>
+</div>

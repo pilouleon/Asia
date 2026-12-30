@@ -3,18 +3,30 @@
  * Petite carte d'une étape : le contour du pays (Natural Earth), les villes déjà
  * faites, et le trajet en pointillés jusqu'à l'étape courante.
  * `at` : index de la base où l'on arrive ; `at === bases.length` = on quitte le pays.
+ * `view` : cadre la carte sur une région, pour les étapes trop proches à l'échelle du pays.
  * `entry` / `exit` : le point d'arrivée dans le pays et celui de départ (aéroport ou frontière).
  */
-import { OUTLINES, size, xy, arc } from "../lib/map";
+import { OUTLINES, VIEWS, size, xy, arc } from "../lib/map";
+import type { View } from "../lib/stage";
 type P = { name: string; lat: number; lon: number };
-interface Props { code: string; bases: P[]; entry: P; exit: P; at: number; uid: string }
-const { code, bases, entry, exit, at, uid } = Astro.props;
+interface Props { code: string; bases: P[]; entry: P; exit: P; at: number; uid: string; view?: View }
+const { code, bases, entry, exit, at, uid, view } = Astro.props;
 const O = OUTLINES[code];
-const { w: MAP_W, h: MAP_H } = size(O);
-const p = (x: P) => xy(O, x.lat, x.lon);
+const full = size(O);
+// Zoom : on garde la largeur de la carte, donc points et étiquettes gardent leur taille
+const box = view && VIEWS[view];
+const [x0, y0] = box ? xy(O, box.north, box.west) : [0, 0];
+const [x1, y1] = box ? xy(O, box.south, box.east) : [full.w, full.h];
+const k = full.w / (x1 - x0);
+const MAP_W = full.w;
+const MAP_H = (y1 - y0) * k;
+const p = (x: P): [number, number] => {
+  const [a, b] = xy(O, x.lat, x.lon);
+  return [(a - x0) * k, (b - y0) * k];
+};
 
 // Pays où les étapes sont serrées (les îles thaïlandaises) : points plus petits, sans numéro
-const tight = code === "TH";
+const tight = code === "TH" && !view;
 const start = p(entry);
 const end = p(exit);
 const pts = bases.map(p);
@@ -26,17 +38,19 @@ const ahead = pts.slice(at + 1);
 // trajet déjà parcouru : arrivée, puis chaque base jusqu'à la précédente
 const past = [start, ...done].map((q, i, a) => (i ? arc(a[i - 1], q) : "")).join(" ");
 const name = leaving ? exit.name : bases[at].name;
-const right = here[0] < MAP_W * 0.4;
+const right = here[0] < MAP_W * (view ? 0.5 : 0.4);
 const lx = here[0] + (right ? 17 : -17);
 const ly = here[1] + (leaving && !tight ? 34 : 7);
+/** cadrage serré : sans la précision entre parenthèses */
+const label = view ? name.replace(/\s*\(.*\)$/, "") : name;
 ---
 <svg
-  class="lk-map"
-  viewBox={`-10 -10 ${MAP_W + 20} ${MAP_H + 20}`}
+  class:list={["lk-map", view && "lk-zoom"]}
+  viewBox={view ? `0 0 ${MAP_W} ${MAP_H.toFixed(1)}` : `-10 -10 ${MAP_W + 20} ${MAP_H + 20}`}
   role="img"
   aria-label={`Carte : ${leaving ? bases[bases.length - 1].name : at === 0 ? entry.name : bases[at - 1].name} vers ${name}`}
 >
-  <path d={O.d} class="lk-land" />
+  <path d={O.d} class="lk-land" transform={view ? `scale(${k.toFixed(3)}) translate(${(-x0).toFixed(2)} ${(-y0).toFixed(2)})` : undefined} />
   {ahead.map(([x, y]) => <circle cx={x} cy={y} r="4" class="lk-ahead" />)}
   {past && <path d={past} class="lk-past" />}
   <mask id={`m-${uid}`} maskUnits="userSpaceOnUse">
@@ -55,5 +69,5 @@ const ly = here[1] + (leaving && !tight ? 34 : 7);
     <circle cx={here[0]} cy={here[1]} r="12" class="lk-dot" />
     {!leaving && <text x={here[0]} y={here[1] + 0.5} class="lk-num">{at + 1}</text>}
   </g>
-  <text x={lx} y={ly} text-anchor={right ? "start" : "end"} class="lk-name">{name}</text>
+  <text x={lx} y={ly} text-anchor={right ? "start" : "end"} class="lk-name">{label}</text>
 </svg>
