@@ -1,5 +1,5 @@
 /** Types des étapes « avec options » : horaires, sacs, logements, choix. Utilisés par la Thaïlande. */
-export type Act = { title: string; text: string; img: string; safari?: boolean; optional?: boolean };
+export type Act = { title: string; text: string; img: string; safari?: boolean; optional?: boolean; kind?: "Incontournable" | "Authentique" | "Fun" };
 
 /** Une autre façon de faire le même trajet. */
 export type Way = { how: string; time?: string; price?: string; text?: string; link?: string };

@@ -29,6 +29,6 @@ export function arc([x1, y1]: [number, number], [x2, y2]: [number, number], bend
 
 /** Cadrages régionaux : le trajet entre deux îles se voit mal à l'échelle du pays. */
 export const VIEWS = {
-  sud: { north: 9.15, south: 6.95, west: 98.25, east: 99.8 },
+  sud: { north: 9.15, south: 6.3, west: 98.1, east: 100.0 },
   nord: { north: 20.6, south: 18.5, west: 98.35, east: 100.85 },
 };

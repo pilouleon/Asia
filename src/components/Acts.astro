@@ -4,6 +4,12 @@ import type { Act } from "../lib/stage";
 import { IMG, sized, srcset, cleanTitle } from "../lib/trip";
 interface Props { acts: Act[]; name: string }
 const { acts, name } = Astro.props;
+/** une couleur par famille, pour repérer d'un coup d'œil l'incontournable, l'authentique et le fun */
+const KIND = {
+  Incontournable: "bg-route text-ink",
+  Authentique: "border border-current text-laterite",
+  Fun: "bg-night text-paper",
+};
 ---
 <ul class="strip acts -mx-5 mt-2 md:mx-0" aria-label={`À faire autour de ${name}`}>
   {acts.map((a) => {
@@ -29,16 +35,24 @@ const { acts, name } = Astro.props;
               decoding="async"
               class="aspect-[4/3] w-full rounded-sm object-cover bg-base-300"
             />
-            {(a.safari || a.optional) && (
+            {!a.kind && (a.safari || a.optional) && (
               <span class="label absolute top-2 left-2 rounded-sm bg-route px-2 py-0.5 text-sm text-ink">
                 {[a.safari && "Safari", a.optional && "en option"].filter(Boolean).join(", ")}
               </span>
             )}
           </button>
         ) : (
-          <div class="aspect-[4/3] w-full rounded-sm bg-base-300"></div>
+          // pas de photo libre qui montre vraiment ce lieu : son titre prend la place, plutôt qu'une photo d'ailleurs
+          <div class="flex aspect-[4/3] w-full items-end rounded-sm bg-night p-5 text-paper">
+            <h4 class="w-full border-t-[5px] border-dotted border-route pt-3 text-2xl leading-tight font-medium">{a.title}</h4>
+          </div>
         )}
-        <h4 class="mt-3 text-lg leading-snug font-medium">{a.title}</h4>
+        {a.kind && (
+          <p class:list={["label mt-3 inline-block rounded-sm px-2 py-0.5 text-sm", KIND[a.kind]]}>
+            {a.kind}{a.optional && ", en option"}
+          </p>
+        )}
+        {img && <h4 class:list={["text-lg leading-snug font-medium", a.kind ? "mt-1.5" : "mt-3"]}>{a.title}</h4>}
         <p class="mt-1 text-base text-muted">{a.text}</p>
       </li>
     );

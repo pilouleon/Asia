@@ -117,7 +117,7 @@ const nights = (n: number) => (n > 1 ? `${n} nuits` : "1 nuit");
             )}
             {b.acts && (
               <>
-                <p class="label mt-6 text-sm text-muted">Autour de {b.name}</p>
+                <p class="label mt-6 text-sm text-muted whitespace-normal">{b.acts[0].kind ? `À faire autour de ${b.short ?? b.name} : ${b.acts.length} idées, à faire glisser` : `Autour de ${b.name}`}</p>
                 <Acts acts={b.acts} name={b.name} />
               </>
             )}
