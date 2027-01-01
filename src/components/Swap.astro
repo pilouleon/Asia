@@ -1,0 +1,94 @@
+---
+/** L'ancien planning et le nouveau côte à côte, jour par jour : ce qu'on retire est barré, ce qu'on ajoute est en jaune. */
+import D from "../data/swap.json";
+import Leg from "./Leg.astro";
+import Stays from "./Stays.astro";
+import StepMap from "./StepMap.astro";
+type P = { name: string; lat: number; lon: number };
+interface Props { code: string; entry: P; exit: P; start: P }
+const { code, entry, exit, start } = Astro.props;
+const FROM = 2, TO = 26;
+const J = ["dim.", "lun.", "mar.", "mer.", "jeu.", "ven.", "sam."];
+const nights = (n: number) => `${n} nuit${n > 1 ? "s" : ""}`;
+const rows = Array.from({ length: TO - FROM }, (_, i) => FROM + i);
+const pos = (b: { from: number; to: number }) => `grid-row:${b.from - FROM + 2} / span ${b.to - b.from}`;
+/** le tracé complet, sans la frontière qui est déjà le point de sortie */
+const route = (l: P[]) => [start, ...l.filter((b) => b.name !== "Huay Xai")];
+---
+<div class="mx-auto max-w-5xl px-5 pt-12 md:pt-16" id="avant-apres">
+  <div class="max-w-[38rem]">
+    <h3 class="text-3xl leading-tight font-medium md:text-4xl">{D.title}</h3>
+    <p class="mt-3">{D.intro}</p>
+    <p class="mt-4 rounded-sm bg-route/25 p-3 text-base"><strong class="label text-sm">{D.first.title}.</strong> {D.first.text}</p>
+
+    <div class="tabs tabs-border mt-6">
+      {D.options.map((o: any, i) => (
+        <>
+          <input type="radio" name="avant-apres" class="tab label px-2.5 text-base" aria-label={o.label} checked={i === 0} />
+          <div class="tab-content border-0 border-t border-base-300 pt-4">
+            {o.best && <span class="label mb-2 inline-block rounded-sm bg-route px-2 py-0.5 text-sm text-ink">Conseillé</span>}
+            <p>{o.why}</p>
+            <p class="mt-2">{o.meet}</p>
+            <p class="mt-4 flex items-baseline gap-3">
+              <span class="text-3xl text-muted line-through decoration-laterite decoration-2">{o.old.length}</span>
+              <span class="text-4xl font-medium">{o.new.length}</span>
+              <span>logements, du 2 au 26 janvier</span>
+            </p>
+            {o.warn && <p class="mt-4 rounded-sm bg-route/25 p-3 text-base"><strong class="label text-sm">Attention.</strong> {o.warn}</p>}
+
+            <div class="swap mt-6">
+              <p class="label swap-head" style="grid-column:2">Avant</p>
+              <p class="label swap-head" style="grid-column:3">Après</p>
+              {rows.map((d) => <p class="label swap-day" style={`grid-row:${d - FROM + 2}`}>{J[new Date(Date.UTC(2027, 0, d)).getUTCDay()]} {d}</p>)}
+              {o.old.map((b: any) => (
+                <div class:list={["swap-old", `is-${b.state}`]} style={pos(b)}>
+                  {b.state === "gone" ? <del>{b.name}</del> : <span>{b.name}</span>}
+                  {b.to - b.from > 1 && <small>{b.tag || nights(b.to - b.from)}</small>}
+                </div>
+              ))}
+              {o.new.map((b: any) => (
+                <div class:list={["swap-new", `is-${b.state}`]} style={pos(b)}>
+                  <strong>{b.name}</strong>
+                  {b.to - b.from > 1 && <small>{nights(b.to - b.from)}{b.tag && <span class="block">{b.tag}</span>}</small>}
+                </div>
+              ))}
+            </div>
+            <p class="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted">
+              <span><i class="swap-key is-gone"></i>Retiré</span>
+              <span><i class="swap-key is-more"></i>Ajouté ou allongé</span>
+              <span><i class="swap-key"></i>Gardé, parfois déplacé</span>
+            </p>
+
+            <div class="mt-6 grid grid-cols-2 gap-4">
+              {([["Avant", o.old], ["Après", o.new]] as const).map(([t, l], k) => (
+                <div>
+                  <p class="label mb-1 text-sm text-muted">{t}</p>
+                  <StepMap code={code} bases={route(l)} entry={entry} exit={exit} at={route(l).length} uid={`swap-${o.id}-${k}`} />
+                </div>
+              ))}
+            </div>
+
+            <h4 class="mt-8 text-xl font-medium">Ce qu'on retire</h4>
+            <ul class="mt-2 space-y-3 text-base">
+              {o.removed.map((x: any) => <li><del class="font-semibold decoration-laterite decoration-2">{x.name}</del><span class="block text-muted">{x.why}</span></li>)}
+            </ul>
+            <h4 class="mt-6 text-xl font-medium">Ce qu'on ajoute</h4>
+            <ul class="mt-2 space-y-3 text-base">
+              {o.added.map((x: any) => <li><strong class="font-semibold">{x.name}</strong><span class="block text-muted">{x.why}</span></li>)}
+            </ul>
+            {o.cost && <p class="mt-4 text-base">{o.cost}</p>}
+
+            <details class="collapse collapse-plus mt-6 rounded-none border-y border-base-300">
+              <summary class="collapse-title min-h-14 px-0 pe-10 text-xl font-medium">Les trajets et les sacs</summary>
+              <div class="collapse-content space-y-5 px-0">
+                {o.legs.map((l: any) => <Leg leg={l} />)}
+              </div>
+            </details>
+            {o.stays && <Stays stays={o.stays} />}
+          </div>
+        </>
+      ))}
+    </div>
+    <p class="mt-10 border-t border-base-300 pt-6 text-base text-muted">Plus bas, le détail de l'ancien planning, tel quel. Il sera remplacé une fois la version choisie.</p>
+  </div>
+</div>

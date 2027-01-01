@@ -284,6 +284,22 @@ dialog.viewer::backdrop { background: rgb(16 22 20 / 0.92); }
 .acts > li { flex-basis: 78%; }
 @media (min-width: 768px) { .acts > li { flex-basis: 40%; } }
 
+/* Avant / après : deux colonnes de nuits, une ligne par nuit */
+.swap { display: grid; grid-template-columns: 3.1rem minmax(0, 1fr) minmax(0, 1.3fr); grid-template-rows: auto repeat(24, 2.15rem); column-gap: 0.4rem; row-gap: 3px; }
+.swap-head { grid-row: 1; padding-bottom: 0.25rem; font-size: 0.9rem; color: var(--color-muted); }
+.swap-day { grid-column: 1; align-self: start; padding-top: 0.35rem; font-size: 0.85rem; white-space: nowrap; color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.swap-old, .swap-new { border-radius: 3px; padding: 0.28rem 0.5rem; line-height: 1.2; overflow: hidden; }
+.swap-old { grid-column: 2; background: var(--color-base-200); color: var(--color-muted); font-size: 1rem; }
+.swap-new { grid-column: 3; background: #fff; border: 1px solid var(--color-base-300); }
+.swap small { display: block; margin-top: 0.1rem; font-size: 0.85rem; }
+.swap-new strong { font-weight: 600; }
+.swap-old.is-gone { background: transparent; border: 2px dashed var(--color-laterite); color: var(--color-laterite); }
+.swap-old del { text-decoration-thickness: 2px; }
+.swap-new.is-more, .swap-new.is-add { background: var(--color-route); border-color: var(--color-route); }
+.swap-key { display: inline-block; width: 0.9rem; height: 0.9rem; margin-right: 0.35rem; vertical-align: -0.1rem; border-radius: 2px; background: #fff; border: 1px solid var(--color-base-300); }
+.swap-key.is-gone { background: transparent; border: 2px dashed var(--color-laterite); }
+.swap-key.is-more { background: var(--color-route); border-color: var(--color-route); }
+
 /* Pays pas encore détaillés : en grisé */
 .soon { filter: grayscale(1); opacity: 0.45; }
 .soon-tag { display: inline-block; border: 1px solid currentColor; border-radius: 2px; padding: 0.05rem 0.4rem; font-size: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; }
