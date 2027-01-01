@@ -300,6 +300,37 @@ dialog.viewer::backdrop { background: rgb(16 22 20 / 0.92); }
 .swap-key.is-gone { background: transparent; border: 2px dashed var(--color-laterite); }
 .swap-key.is-more { background: var(--color-route); border-color: var(--color-route); }
 
+/* Carte zoomée d'un logement : les sorties à la journée */
+.around svg { display: block; width: 100%; height: auto; border: 1px solid var(--color-base-300); border-radius: 0.25rem; }
+.ar-sea { fill: #dbe4e7; }
+.ar-land { fill: #f1efe8; stroke: #c6c2b5; stroke-width: 1; fill-rule: evenodd; }
+.ar-lake { fill: #c3d4db; fill-rule: evenodd; }
+.ar-road { fill: none; stroke: #cfcbbe; stroke-width: 2.5; stroke-linejoin: round; }
+.ar-line { fill: none; stroke-linejoin: round; stroke-linecap: round; stroke-width: 5; }
+.ar-line.is-scooter { stroke: var(--color-route); stroke-width: 7; }
+.ar-line.is-bateau { stroke: var(--color-info); stroke-dasharray: 1 10; }
+.ar-line.is-van { stroke: var(--color-ink); stroke-width: 3; stroke-dasharray: 9 8; }
+.ar-lead { stroke: var(--color-ink); stroke-width: 1.5; }
+.ar-pin { fill: var(--color-ink); }
+.ar-dot circle { fill: var(--color-route); stroke: #fff; stroke-width: 3; }
+.ar-dot text { fill: var(--color-ink); font: 700 21px var(--font-label, sans-serif); text-anchor: middle; dominant-baseline: central; }
+.ar-dot.is-bateau circle { fill: var(--color-info); }
+.ar-dot.is-van circle { fill: var(--color-ink); }
+.ar-dot.is-pied circle { fill: #fff; stroke: var(--color-ink); }
+.ar-dot.is-bateau text, .ar-dot.is-van text { fill: #fff; }
+.ar-home circle { fill: var(--color-laterite); stroke: #fff; stroke-width: 4; }
+.ar-home path { fill: none; stroke: #fff; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.ar-num { display: grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 99px; font-size: 0.85rem; font-weight: 700; background: var(--color-route); }
+.ar-num.is-bateau { background: var(--color-info); color: #fff; }
+.ar-num.is-van { background: var(--color-ink); color: #fff; }
+.ar-num.is-pied { background: #fff; box-shadow: inset 0 0 0 2px var(--color-ink); }
+.ar-key { display: inline-block; width: 1.3rem; margin-right: 0.35rem; vertical-align: 0.2rem; border-top: 4px solid var(--color-route); }
+.ar-key.is-bateau { border-top: 4px dotted var(--color-info); }
+.ar-key.is-van { border-top: 3px dashed var(--color-ink); }
+.ar-key.is-pied { width: 0.8rem; height: 0.8rem; vertical-align: -0.1rem; border: 2px solid var(--color-ink); border-radius: 99px; }
+.ar-key.is-home { width: 0.9rem; height: 0.9rem; vertical-align: -0.1rem; border: 0; border-radius: 99px; background: var(--color-laterite); }
+.base-day { display: grid; align-items: baseline; grid-template-columns: max-content minmax(0, 1fr); gap: 0.5rem 1rem; }
+
 /* Pays pas encore détaillés : en grisé */
 .soon { filter: grayscale(1); opacity: 0.45; }
 .soon-tag { display: inline-block; border: 1px solid currentColor; border-radius: 2px; padding: 0.05rem 0.4rem; font-size: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; }

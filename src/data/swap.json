@@ -1,17 +1,122 @@
 {
  "title": "Le planning, avant et après",
- "intro": "À gauche ce qu'on avait, à droite ce qu'on mettrait à la place. Les trois versions suivent les conseils d'un ami qui vit en Thaïlande : moins de logements, et plus de temps sur chaque étape.",
+ "intro": "À gauche ce qu'on avait, à droite ce qu'on mettrait à la place. La première version est celle qu'on conseille.",
  "first": {
-  "title": "À faire sans attendre",
-  "text": "Les trois versions commencent pareil : Khao Sok du 2 au 4, puis Koh Lanta à partir du 4. On réserve Khao Sok pour deux nuits et Koh Lanta du 4 au 7, si possible avec annulation gratuite, et on choisit la suite sur place avant le 6 janvier. La 4ᵉ nuit à Koh Lanta s'ajoute si on prend « Moins bouger »."
+  "title": "À faire ce soir",
+  "text": "Réserver Khao Sok pour deux nuits : sur Booking il ne reste presque que des tentes et des dortoirs. Et réserver Koh Lanta du 4 au 8, annulable jusqu'au 2 janvier à minuit : prendre la chambre double ou lits jumeaux, pas la tente. Pour Krabi et Chiang Mai, choisir d'abord la version : les moins chers ne sont pas remboursables.",
+  "links": [
+   {
+    "name": "Khao Sok, 80 €",
+    "url": "https://www.booking.com/hotel/th/evergreen-guest-house.html?aid=8132308&checkin=2027-01-02&checkout=2027-01-04&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-68b45b9541f2b0ae"
+   },
+   {
+    "name": "Koh Lanta, 167 €",
+    "url": "https://www.booking.com/hotel/th/lanta-local-hut.html?aid=8132308&checkin=2027-01-04&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-dac59b265acbfd34"
+   }
+  ]
+ },
+ "verdict": {
+  "title": "Rester posé, ou bouger ?",
+  "lead": "Rester posé coûte moins cher. Mais ce n'est pas le nombre de logements qui fait la différence, c'est d'aller loin.",
+  "rows": [
+   {
+    "name": "Comme avant",
+    "sub": "6 logements dans le sud, avec Koh Mook et Koh Lipe",
+    "v": "1 525 €"
+   },
+   {
+    "name": "Avec Koh Tao",
+    "sub": "4 logements, plongée non comptée",
+    "v": "1 325 €"
+   },
+   {
+    "name": "Conseillé",
+    "sub": "Khao Sok, Koh Lanta, Krabi, puis Chiang Mai",
+    "v": "1 150 €",
+    "best": true
+   },
+   {
+    "name": "Une seule base",
+    "sub": "Khao Sok, puis 14 nuits à Krabi",
+    "v": "1 085 €"
+   }
+  ],
+  "foot": "À deux, du 2 au 18 janvier : chambres, trajets, excursions, scooter et vol pour Chiang Mai. Sans les repas, les bagages en soute, ni la plongée et le snorkeling à Koh Lipe et Koh Tao. Ce sont des estimations à partir de prix relevés le 1ᵉʳ janvier.",
+  "text": [
+   "Entre l'ancien planning et celui qu'on conseille, on gagne environ 375 €. Koh Lipe en représente environ les quatre cinquièmes.",
+   "Descendre à une seule base ne fait gagner que 60 € de plus, et on perd Koh Lanta. Ça ne vaut pas le coup.",
+   "Donc : trois logements dans le sud, deux dans le nord, tous dans des endroits d'où presque tout se fait en scooter. On ne paie un bateau que pour les îles qui le méritent."
+  ],
+  "isl_title": "Les îles : en excursion, ou on y dort ?",
+  "isl_lead": "Prix pour deux. Une excursion coûte moins cher que dormir sur place, parce que l'île ajoute des bateaux et des chambres plus chères.",
+  "isl": [
+   {
+    "name": "Koh Mook",
+    "do": "En excursion",
+    "state": "yes",
+    "day": "66 à 70 €",
+    "sleep": "30 à 125 € de plus",
+    "text": "Depuis Koh Lanta, avec la grotte d'Émeraude."
+   },
+   {
+    "name": "Koh Hong",
+    "do": "En excursion",
+    "state": "yes",
+    "day": "83 à 94 €",
+    "sleep": "Pas utile",
+    "text": "Depuis Krabi. Un lagon fermé, à voir à marée haute."
+   },
+   {
+    "name": "Railay",
+    "do": "En excursion",
+    "state": "yes",
+    "day": "12 €",
+    "sleep": "Pas utile",
+    "text": "Depuis Ao Nang, 15 minutes de longtail."
+   },
+   {
+    "name": "Koh Phi Phi",
+    "do": "Si on a envie",
+    "state": "maybe",
+    "day": "94 à 110 €",
+    "sleep": "Au moins 75 € de plus",
+    "text": "Depuis Krabi, avec Maya Bay. Très fréquenté."
+   },
+   {
+    "name": "Koh Tao",
+    "do": "En option",
+    "state": "maybe",
+    "day": "Impossible",
+    "sleep": "Environ 180 € de plus",
+    "text": "Sept heures de trajet. Quatre nuits ou rien, et plutôt si on veut plonger."
+   },
+   {
+    "name": "Koh Yao Noi",
+    "do": "On oublie",
+    "state": "no",
+    "day": "Environ 50 €",
+    "sleep": "Environ 25 € de plus",
+    "text": "Remplacée par une nuit de plus à Khao Sok, puis Koh Lanta directement."
+   },
+   {
+    "name": "Koh Lipe",
+    "do": "On oublie",
+    "state": "no",
+    "day": "Impossible",
+    "sleep": "Environ 300 € de plus",
+    "text": "Trois heures de speedboat par trajet depuis Koh Lanta."
+   }
+  ],
+  "bases_title": "Chaque logement et ses excursions",
+  "bases_lead": "Une carte par logement, avec tout ce qui en part. Prix pour deux, entrées et essence comprises. La location du scooter est à part."
  },
  "options": [
   {
    "id": "bases",
-   "label": "Moins bouger",
+   "label": "Conseillé",
    "best": true,
-   "why": "On pose les sacs à trois endroits dans le sud au lieu de six. Une semaine entière à Ao Nang, avec une voiture quelques jours, et le nord moins pressé. À Koh Lanta, quatre nuits plutôt que trois : on y arrive à 14 h 30, et une journée part à Koh Mook.",
-   "meet": "On est à Krabi du 8 au 15 janvier : large pour voir notre pote.",
+   "why": "Trois logements dans le sud, deux dans le nord, puis Huay Xai. À chaque endroit on loue un scooter et on rentre dormir au même lit.",
+   "meet": "On est à Krabi du 8 au 15 janvier : large pour voir notre pote, même s'il n'est libre qu'après le 12.",
    "old": [
     {
      "name": "Khao Sok",
@@ -80,8 +185,8 @@
      "name": "Chiang Dao",
      "from": 21,
      "to": 23,
-     "state": "change",
-     "tag": "Avancé",
+     "state": "gone",
+     "tag": "En excursion",
      "lat": 19.4,
      "lon": 98.93
     },
@@ -124,31 +229,22 @@
      "lon": 99.04
     },
     {
-     "name": "Ao Nang",
+     "name": "Krabi",
      "from": 8,
      "to": 15,
      "state": "more",
-     "tag": "5 nuits de plus",
-     "lat": 8.032,
-     "lon": 98.823
+     "tag": "Ao Nang et les îles en excursion",
+     "lat": 8.063,
+     "lon": 98.916
     },
     {
      "name": "Chiang Mai",
      "from": 15,
-     "to": 19,
-     "state": "more",
-     "tag": "1 nuit de plus",
-     "lat": 18.788,
-     "lon": 98.986
-    },
-    {
-     "name": "Chiang Dao",
-     "from": 19,
      "to": 22,
      "state": "more",
-     "tag": "1 nuit de plus",
-     "lat": 19.4,
-     "lon": 98.93
+     "tag": "Chiang Dao en excursion",
+     "lat": 18.788,
+     "lon": 98.986
     },
     {
      "name": "Chiang Rai",
@@ -172,32 +268,31 @@
    "removed": [
     {
      "name": "Koh Yao Noi",
-     "why": "Rien d'extraordinaire d'après quelqu'un qui vit ici. Une de ces nuits va à Khao Sok, l'autre à Ao Nang."
+     "why": "Rien d'extraordinaire d'après quelqu'un qui vit ici. À la place, une nuit de plus à Khao Sok pour faire le lac sans les sacs, puis directement Koh Lanta. Environ 60 € de moins à deux."
     },
     {
      "name": "Trois nuits à Koh Mook",
-     "why": "On la voit en excursion depuis Koh Lanta, avec la grotte d'Émeraude : 1 000 à 1 600 ฿ par personne en long-tail, plus 200 ฿ de parc."
+     "why": "On la voit en une journée de bateau depuis Koh Lanta."
     },
     {
      "name": "Koh Lipe",
-     "why": "La plus belle eau du sud, mais la plus loin. En la retirant, on supprime aussi la journée la plus fragile : bateau puis avion du soir le 18."
+     "why": "La plus belle eau du sud, mais environ 300 € à deux entre les bateaux et les chambres. C'est elle qui coûtait cher."
+    },
+    {
+     "name": "Deux nuits à Chiang Dao",
+     "why": "On y va à la journée en scooter depuis Chiang Mai. Si on veut y dormir une nuit, on laisse les gros sacs à Chiang Mai."
     }
    ],
    "added": [
     {
-     "name": "Cinq nuits de plus à Ao Nang",
-     "why": "Railay, kayak en mer, quad, boxe, kayak à Ao Thalane, sans refaire le sac."
+     "name": "Cinq nuits de plus à Krabi",
+     "why": "Au même prix, Krabi loge deux fois plus longtemps qu'Ao Nang. La plage est à 25 minutes de scooter."
     },
     {
-     "name": "Une voiture deux ou trois jours",
-     "why": "Environ 900 à 1 000 ฿ par jour. Pour le mont Ngon Nak, la piscine d'Émeraude et les sources chaudes de Khlong Thom."
-    },
-    {
-     "name": "Trois nuits de plus dans le nord",
-     "why": "Une à Chiang Mai, une à Chiang Dao, une à Chiang Rai."
+     "name": "Quatre nuits de plus à Chiang Mai",
+     "why": "Cascade collante, Doi Inthanon, Chiang Dao, Mae Kampong : tout part de là."
     }
    ],
-   "cost": "Environ 4 000 ฿ de transport en moins par personne, surtout grâce aux bateaux de Koh Mook et de Koh Lipe qui sautent. Une fois la voiture et l'excursion à Koh Mook payées, il reste environ 1 000 à 2 000 ฿ d'économie.",
    "legs": [
     {
      "date": "2027-01-04",
@@ -209,7 +304,7 @@
      "price": "environ 450 à 700 ฿ par personne",
      "bags": {
       "state": "Avec nous",
-      "text": "Le 3, rien à porter : l'excursion sur le lac part du logement et y revient, les sacs restent dans la chambre. Le 4 au matin, on part directement avec tout."
+      "text": "Le 3, rien à porter : l'excursion sur le lac part du logement et y revient. Le 4 au matin, on part directement avec tout."
      },
      "link": "https://12go.asia/en/travel/khao-sok/koh-lanta",
      "from": "Khao Sok",
@@ -225,100 +320,98 @@
     },
     {
      "date": "2027-01-08",
-     "to": "Ao Nang",
+     "to": "Krabi",
      "how": "en van, bac compris",
      "leave": "10 h 50",
      "arrive": "14 h",
      "length": "3 h 10",
-     "price": "350 à 480 ฿ par personne",
+     "price": "environ 400 ฿ par personne",
      "bags": {
       "state": "Avec nous",
-      "text": "Petit déjeuner, dernière baignade, puis on rend la chambre à 10 h et on monte dans le van avec les sacs. Demander le ramassage au logement."
+      "text": "On rend la chambre et on monte dans le van avec les sacs. Demander le ramassage au logement."
      },
-     "link": "https://12go.asia/en/travel/koh-lanta/ao-nang",
+     "link": "https://12go.asia/en/travel/koh-lanta/krabi",
      "from": "Koh Lanta",
      "others": [
       {
-       "how": "En ferry",
-       "time": "13 h 30 → 16 h 30",
-       "price": "environ 475 ฿",
-       "text": "Laisse toute la matinée à la plage, sacs à la réception",
-       "link": "https://12go.asia/en/travel/koh-lanta/ao-nang"
+       "how": "Van plus tard",
+       "time": "12 h 50 → 16 h",
+       "price": "même prix",
+       "text": "Laisse la matinée à la plage, sacs à la réception",
+       "link": "https://12go.asia/en/travel/koh-lanta/krabi"
       }
      ]
     },
     {
      "date": "2027-01-15",
      "to": "Chiang Mai",
-     "how": "en navette, puis en avion direct",
-     "leave": "8 h",
-     "arrive": "12 h 20",
-     "length": "40 min de route, 1 h 55 de vol",
-     "price": "vol environ 3 000 à 5 000 ฿ par personne, à vérifier, navette environ 400 ฿",
+     "how": "en avion, avec une escale",
+     "leave": "8 h 45",
+     "arrive": "15 h 55",
+     "length": "7 h 10 jusqu'à l'aéroport de Chiang Mai",
+     "price": "environ 2 350 ฿ par personne, plus la navette",
      "bags": {
       "state": "Avec nous",
-      "text": "On part directement le matin avec tout. Le bagage en soute se paie à part sur AirAsia."
+      "text": "On part directement le matin avec tout. Le bagage en soute se paie souvent à part : regarder le prix avec bagage avant de choisir."
      },
      "link": "https://12go.asia/en/travel/krabi/chiang-mai",
-     "from": "Ao Nang",
+     "from": "Krabi",
      "day": [
       {
-       "at": "8 h",
-       "text": "Navette depuis Ao Nang"
+       "at": "8 h 45",
+       "text": "Navette ou taxi pour l'aéroport, à réserver la veille"
       },
       {
-       "at": "10 h 25",
-       "text": "Vol AirAsia FD3073, direct et quotidien"
+       "at": "10 h 50",
+       "text": "Vol AirAsia, escale à Bangkok"
       },
       {
-       "at": "12 h 20",
-       "text": "Chiang Mai, à temps pour un khao soi"
+       "at": "15 h 55",
+       "text": "Chiang Mai"
       }
      ],
      "others": [
       {
-       "how": "Vol avec escale à Bangkok",
-       "time": "toute la journée, 5 h ou plus",
-       "price": "dès 1 900 ฿",
-       "text": "Moins cher, mais la journée y passe",
+       "how": "Vol direct",
+       "time": "10 h 25 → 12 h 20",
+       "price": "environ 3 000 à 5 000 ฿, à vérifier",
+       "text": "Trois heures et demie de gagnées, mais plus cher",
        "link": "https://12go.asia/en/travel/krabi/chiang-mai"
       }
      ]
-    }
-   ],
-   "stays": [
-    {
-     "name": "Khao Sok Hill Top Resort",
-     "price": "31 €",
-     "note": "8,6 sur 336 avis, pour les deux nuits",
-     "url": "https://www.booking.com/hotel/th/khao-sok-hill-top-resort.html?aid=8132308&checkin=2027-01-02&checkout=2027-01-04&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-8f04bdfef999fd94"
     },
     {
-     "name": "Lanta Siri Resort",
-     "price": "190 €",
-     "note": "8,6 sur 57 avis, prix vu pour 4 nuits (4 → 8)",
-     "url": "https://www.booking.com/hotel/th/pup-room-amp-bamboo-bungalow.html?aid=8132308&checkin=2027-01-04&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-36cc7b1ee4bda293"
-    },
-    {
-     "name": "Snooze Owl Hostel, Ao Nang",
-     "price": "223 €",
-     "note": "8,4 sur 25 avis, prix vu pour 7 nuits (8 → 15). Vérifier que c'est une chambre privée",
-     "url": "https://www.booking.com/hotel/th/snooze-owl-hostel-ao-nang.html?aid=8132308&checkin=2027-01-08&checkout=2027-01-15&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-331546c340555cfb"
-    },
-    {
-     "name": "The Answer Hotel, Ao Nang",
-     "price": "639 €",
-     "note": "7,9 sur 315 avis, un vrai hôtel, à 3 km de la plage. Mêmes dates",
-     "url": "https://www.booking.com/hotel/th/the-answer.html?aid=8132308&checkin=2027-01-08&checkout=2027-01-15&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-331546c340555cfb"
+     "date": "2027-01-22",
+     "to": "Chiang Rai",
+     "how": "en bus GreenBus",
+     "leave": "8 h 45",
+     "arrive": "12 h 30",
+     "length": "3 h 45",
+     "price": "environ 210 à 430 ฿ par personne",
+     "bags": {
+      "state": "Avec nous",
+      "text": "Les sacs vont dans la soute du bus. On part de Chiang Mai avec tout, sans y revenir."
+     },
+     "link": "https://12go.asia/en/travel/chiang-mai/chiang-rai",
+     "from": "Chiang Mai",
+     "others": [
+      {
+       "how": "Bus VIP",
+       "time": "7 h 30 → 10 h 50",
+       "price": "environ 430 ฿",
+       "text": "Plus rapide, sièges plus larges",
+       "link": "https://12go.asia/en/travel/chiang-mai/chiang-rai"
+      }
+     ]
     }
    ]
   },
   {
    "id": "tao",
    "label": "Koh Tao",
-   "why": "La même base, mais on remplace Koh Mook et Koh Lipe par Koh Tao, pour la plongée et le snorkeling. On y va en van et en bateau depuis Ao Nang.",
+   "why": "La même chose, avec quatre nuits à Koh Tao pour la plongée et le snorkeling. Ça enlève deux nuits à Chiang Mai, une à Chiang Rai et une à Koh Lanta.",
    "meet": "On est à Krabi du 7 au 14 janvier.",
-   "warn": "Du 9 au 16 janvier, Koh Tao a environ 71 % de beaux jours, contre 83 % à Krabi, et la mer y est agitée environ un jour sur trois. Ça s'améliore surtout après le 17, donc à la fin du séjour. On regarde la prévision le 12 ou le 13 : si elle est mauvaise, on reste à Ao Nang et on part de Krabi le 18. Ne pas acheter le vol depuis Surat Thani avant.",
+   "warn": "Du 9 au 16 janvier, Koh Tao a environ 71 % de beaux jours, contre 83 % à Krabi, et la mer y est agitée environ un jour sur trois. On regarde la prévision le 12 ou le 13 : si elle est mauvaise, on reste à Krabi. Ne pas acheter le vol depuis Surat Thani avant.",
    "old": [
     {
      "name": "Khao Sok",
@@ -378,8 +471,8 @@
      "name": "Chiang Mai",
      "from": 18,
      "to": 21,
-     "state": "keep",
-     "tag": "",
+     "state": "change",
+     "tag": "Allongé",
      "lat": 18.788,
      "lon": 98.986
     },
@@ -387,8 +480,8 @@
      "name": "Chiang Dao",
      "from": 21,
      "to": 23,
-     "state": "keep",
-     "tag": "",
+     "state": "gone",
+     "tag": "En excursion",
      "lat": 19.4,
      "lon": 98.93
     },
@@ -431,13 +524,13 @@
      "lon": 99.04
     },
     {
-     "name": "Ao Nang",
+     "name": "Krabi",
      "from": 7,
      "to": 14,
      "state": "more",
      "tag": "5 nuits de plus",
-     "lat": 8.032,
-     "lon": 98.823
+     "lat": 8.063,
+     "lon": 98.916
     },
     {
      "name": "Koh Tao",
@@ -451,20 +544,11 @@
     {
      "name": "Chiang Mai",
      "from": 18,
-     "to": 21,
-     "state": "keep",
-     "tag": "",
+     "to": 23,
+     "state": "more",
+     "tag": "Chiang Dao en excursion",
      "lat": 18.788,
      "lon": 98.986
-    },
-    {
-     "name": "Chiang Dao",
-     "from": 21,
-     "to": 23,
-     "state": "keep",
-     "tag": "",
-     "lat": 19.4,
-     "lon": 98.93
     },
     {
      "name": "Chiang Rai",
@@ -488,25 +572,25 @@
    "removed": [
     {
      "name": "Koh Yao Noi",
-     "why": "Rien d'extraordinaire d'après quelqu'un qui vit ici. Une de ces nuits va à Khao Sok, l'autre à Ao Nang."
+     "why": "Rien d'extraordinaire d'après quelqu'un qui vit ici. À la place, une nuit de plus à Khao Sok pour faire le lac sans les sacs, puis directement Koh Lanta. Environ 60 € de moins à deux."
     },
     {
      "name": "Trois nuits à Koh Mook",
-     "why": "On la voit en excursion depuis Koh Lanta, avec la grotte d'Émeraude : 1 000 à 1 600 ฿ par personne en long-tail, plus 200 ฿ de parc."
+     "why": "On la voit en une journée de bateau depuis Koh Lanta."
     },
     {
      "name": "Koh Lipe",
-     "why": "Remplacée par Koh Tao, aussi pour quatre nuits."
+     "why": "La plus belle eau du sud, mais environ 300 € à deux entre les bateaux et les chambres. C'est elle qui coûtait cher."
+    },
+    {
+     "name": "Deux nuits à Chiang Dao",
+     "why": "On y va à la journée en scooter depuis Chiang Mai. Si on veut y dormir une nuit, on laisse les gros sacs à Chiang Mai."
     }
    ],
    "added": [
     {
      "name": "Quatre nuits à Koh Tao",
-     "why": "Plongée, snorkeling avec les tortues, belvédère de Koh Nang Yuan."
-    },
-    {
-     "name": "Cinq nuits de plus à Ao Nang",
-     "why": "Avec quelques jours de voiture, environ 900 à 1 000 ฿ par jour."
+     "why": "Impossible à la journée : sept heures de route et de bateau depuis Krabi. En dessous de trois nuits, ça ne vaut pas le trajet."
     }
    ],
    "legs": [
@@ -520,7 +604,7 @@
      "price": "environ 450 à 700 ฿ par personne",
      "bags": {
       "state": "Avec nous",
-      "text": "Le 3, rien à porter : l'excursion sur le lac part du logement et y revient, les sacs restent dans la chambre. Le 4 au matin, on part directement avec tout."
+      "text": "Le 3, rien à porter : l'excursion sur le lac part du logement et y revient. Le 4 au matin, on part directement avec tout."
      },
      "link": "https://12go.asia/en/travel/khao-sok/koh-lanta",
      "from": "Khao Sok",
@@ -536,56 +620,49 @@
     },
     {
      "date": "2027-01-07",
-     "to": "Ao Nang",
+     "to": "Krabi",
      "how": "en van, bac compris",
      "leave": "10 h 50",
      "arrive": "14 h",
      "length": "3 h 10",
-     "price": "350 à 480 ฿ par personne",
+     "price": "environ 400 ฿ par personne",
      "bags": {
       "state": "Avec nous",
-      "text": "Petit déjeuner, dernière baignade, puis on rend la chambre à 10 h et on monte dans le van avec les sacs. Demander le ramassage au logement."
+      "text": "On rend la chambre et on monte dans le van avec les sacs. Demander le ramassage au logement."
      },
-     "link": "https://12go.asia/en/travel/koh-lanta/ao-nang",
+     "link": "https://12go.asia/en/travel/koh-lanta/krabi",
      "from": "Koh Lanta",
      "others": [
       {
-       "how": "En ferry",
-       "time": "13 h 30 → 16 h 30",
-       "price": "environ 475 ฿",
-       "text": "Laisse toute la matinée à la plage, sacs à la réception",
-       "link": "https://12go.asia/en/travel/koh-lanta/ao-nang"
+       "how": "Van plus tard",
+       "time": "12 h 50 → 16 h",
+       "price": "même prix",
+       "text": "Laisse la matinée à la plage, sacs à la réception",
+       "link": "https://12go.asia/en/travel/koh-lanta/krabi"
       }
      ]
     },
     {
      "date": "2027-01-14",
      "to": "Koh Tao",
-     "how": "en bus, puis en speedboat",
-     "leave": "7 h",
-     "arrive": "14 h",
-     "length": "7 h",
-     "price": "environ 1 260 ฿ par personne",
+     "how": "en bus, puis en bateau",
+     "leave": "8 h",
+     "arrive": "14 h 15",
+     "length": "6 h 15",
+     "price": "environ 1 050 ฿ par personne",
      "bags": {
       "state": "Avec nous",
       "text": "On part directement le matin avec tout, un seul billet."
      },
-     "link": "https://12go.asia/en/travel/ao-nang/koh-tao",
-     "from": "Ao Nang",
+     "link": "https://12go.asia/en/travel/krabi/koh-tao",
+     "from": "Krabi",
      "others": [
       {
        "how": "Départ plus tard",
-       "time": "8 h 30 → 16 h",
-       "price": "environ 1 350 ฿",
-       "text": "Van et speedboat",
-       "link": "https://12go.asia/en/travel/ao-nang/koh-tao"
-      },
-      {
-       "how": "Bateau de nuit",
-       "time": "14 h 30 → 6 h",
-       "price": "environ 1 100 ฿",
-       "text": "Économise une nuit d'hôtel, à éviter si la mer bouge",
-       "link": "https://12go.asia/en/travel/ao-nang/koh-tao"
+       "time": "11 h 30 → 17 h 45",
+       "price": "même prix",
+       "text": "Bus et bateau, même compagnie",
+       "link": "https://12go.asia/en/travel/krabi/koh-tao"
       }
      ]
     },
@@ -630,22 +707,38 @@
        "link": "https://12go.asia/en/travel/surat-thani-airport/chiang-mai"
       }
      ]
-    }
-   ],
-   "stays": [
+    },
     {
-     "name": "Khao Sok Hill Top Resort",
-     "price": "31 €",
-     "note": "8,6 sur 336 avis, pour les deux nuits",
-     "url": "https://www.booking.com/hotel/th/khao-sok-hill-top-resort.html?aid=8132308&checkin=2027-01-02&checkout=2027-01-04&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-8f04bdfef999fd94"
+     "date": "2027-01-23",
+     "to": "Chiang Rai",
+     "how": "en bus GreenBus",
+     "leave": "8 h 45",
+     "arrive": "12 h 30",
+     "length": "3 h 45",
+     "price": "environ 210 à 430 ฿ par personne",
+     "bags": {
+      "state": "Avec nous",
+      "text": "Les sacs vont dans la soute du bus. On part de Chiang Mai avec tout, sans y revenir."
+     },
+     "link": "https://12go.asia/en/travel/chiang-mai/chiang-rai",
+     "from": "Chiang Mai",
+     "others": [
+      {
+       "how": "Bus VIP",
+       "time": "7 h 30 → 10 h 50",
+       "price": "environ 430 ฿",
+       "text": "Plus rapide, sièges plus larges",
+       "link": "https://12go.asia/en/travel/chiang-mai/chiang-rai"
+      }
+     ]
     }
    ]
   },
   {
-   "id": "lipe",
-   "label": "Garder Koh Lipe",
-   "why": "Si on tient à l'eau turquoise. On supprime Koh Yao Noi et Koh Mook, on garde les quatre nuits à Koh Lipe, mais avant Krabi.",
-   "meet": "On est à Krabi du 11 au 18 janvier.",
+   "id": "seule",
+   "label": "Une seule base",
+   "why": "Deux semaines à Krabi sans refaire le sac. C'est la moins chère, mais on perd Koh Lanta et la grotte de Koh Mook, et on finit par refaire les mêmes sorties.",
+   "meet": "On est à Krabi du 4 au 18 janvier.",
    "old": [
     {
      "name": "Khao Sok",
@@ -678,8 +771,8 @@
      "name": "Koh Lanta",
      "from": 7,
      "to": 11,
-     "state": "change",
-     "tag": "Avancé",
+     "state": "gone",
+     "tag": "Supprimé",
      "lat": 7.58,
      "lon": 99.04
     },
@@ -688,7 +781,7 @@
      "from": 11,
      "to": 14,
      "state": "gone",
-     "tag": "En excursion",
+     "tag": "Supprimé",
      "lat": 7.373,
      "lon": 99.3
     },
@@ -696,8 +789,8 @@
      "name": "Koh Lipe",
      "from": 14,
      "to": 18,
-     "state": "change",
-     "tag": "Avancé",
+     "state": "gone",
+     "tag": "Supprimé",
      "lat": 6.488,
      "lon": 99.303
     },
@@ -705,8 +798,8 @@
      "name": "Chiang Mai",
      "from": 18,
      "to": 21,
-     "state": "keep",
-     "tag": "",
+     "state": "change",
+     "tag": "Allongé",
      "lat": 18.788,
      "lon": 98.986
     },
@@ -714,8 +807,8 @@
      "name": "Chiang Dao",
      "from": 21,
      "to": 23,
-     "state": "keep",
-     "tag": "",
+     "state": "gone",
+     "tag": "En excursion",
      "lat": 19.4,
      "lon": 98.93
     },
@@ -749,49 +842,22 @@
      "lon": 98.528
     },
     {
-     "name": "Koh Lanta",
+     "name": "Krabi",
      "from": 4,
-     "to": 7,
-     "state": "move",
-     "tag": "1 nuit de moins",
-     "lat": 7.58,
-     "lon": 99.04
-    },
-    {
-     "name": "Koh Lipe",
-     "from": 7,
-     "to": 11,
-     "state": "move",
-     "tag": "Une semaine plus tôt",
-     "lat": 6.488,
-     "lon": 99.303
-    },
-    {
-     "name": "Ao Nang",
-     "from": 11,
      "to": 18,
      "state": "more",
-     "tag": "5 nuits de plus",
-     "lat": 8.032,
-     "lon": 98.823
+     "tag": "12 nuits de plus",
+     "lat": 8.063,
+     "lon": 98.916
     },
     {
      "name": "Chiang Mai",
      "from": 18,
-     "to": 21,
-     "state": "keep",
-     "tag": "",
+     "to": 23,
+     "state": "more",
+     "tag": "Chiang Dao en excursion",
      "lat": 18.788,
      "lon": 98.986
-    },
-    {
-     "name": "Chiang Dao",
-     "from": 21,
-     "to": 23,
-     "state": "keep",
-     "tag": "",
-     "lat": 19.4,
-     "lon": 98.93
     },
     {
      "name": "Chiang Rai",
@@ -815,133 +881,104 @@
    "removed": [
     {
      "name": "Koh Yao Noi",
-     "why": "Rien d'extraordinaire d'après quelqu'un qui vit ici. Une de ces nuits va à Khao Sok, l'autre à Ao Nang."
+     "why": "Rien d'extraordinaire d'après quelqu'un qui vit ici. À la place, une nuit de plus à Khao Sok pour faire le lac sans les sacs, puis directement Krabi. Environ 60 € de moins à deux."
     },
     {
-     "name": "Trois nuits à Koh Mook",
-     "why": "On la voit en excursion depuis Koh Lanta, avec la grotte d'Émeraude : 1 000 à 1 600 ฿ par personne en long-tail, plus 200 ฿ de parc."
+     "name": "Koh Lanta et Koh Mook",
+     "why": "Trop loin de Krabi pour une journée tranquille."
+    },
+    {
+     "name": "Koh Lipe",
+     "why": "La plus belle eau du sud, mais environ 300 € à deux entre les bateaux et les chambres. C'est elle qui coûtait cher."
+    },
+    {
+     "name": "Deux nuits à Chiang Dao",
+     "why": "On y va à la journée en scooter depuis Chiang Mai. Si on veut y dormir une nuit, on laisse les gros sacs à Chiang Mai."
     }
    ],
    "added": [
     {
-     "name": "Cinq nuits de plus à Ao Nang",
-     "why": "Avec quelques jours de voiture, environ 900 à 1 000 ฿ par jour."
-    },
-    {
-     "name": "Un départ tranquille pour Chiang Mai",
-     "why": "Le 18, vol direct du matin depuis Krabi. Plus de bateau et d'avion le même jour."
+     "name": "Douze nuits de plus à Krabi",
+     "why": "Le programme remplit cinq jours. Le reste, c'est de la plage."
     }
    ],
-   "warn": "C'est la version où l'on passe le plus de temps en bateau. Entre Koh Lipe et Krabi, prendre le trajet par la mer : Pak Bara est en zone orange à France Diplomatie. Côté soleil, c'est un peu moins bien qu'à la mi-janvier : environ 60 % de beaux jours jusqu'au 8, puis 76 %.",
    "legs": [
     {
      "date": "2027-01-04",
-     "to": "Koh Lanta",
-     "how": "en van, bac compris",
+     "to": "Krabi",
+     "how": "en van",
      "leave": "9 h",
-     "arrive": "14 h 30",
-     "length": "5 h 30",
-     "price": "environ 450 à 700 ฿ par personne",
-     "bags": {
-      "state": "Avec nous",
-      "text": "Le 3, rien à porter : l'excursion sur le lac part du logement et y revient, les sacs restent dans la chambre. Le 4 au matin, on part directement avec tout."
-     },
-     "link": "https://12go.asia/en/travel/khao-sok/koh-lanta",
-     "from": "Khao Sok",
-     "others": [
-      {
-       "how": "Van suivant",
-       "time": "9 h 20 → 14 h 50",
-       "price": "même prix",
-       "text": "À prendre si celui de 9 h est complet",
-       "link": "https://12go.asia/en/travel/khao-sok/koh-lanta"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-07",
-     "to": "Koh Lipe",
-     "how": "en speedboat",
-     "leave": "10 h 30",
-     "arrive": "13 h 30",
-     "length": "3 h",
-     "price": "1 220 à 1 500 ฿ par personne, plus 200 ฿ de parc",
+     "arrive": "11 h 30",
+     "length": "2 h 30",
+     "price": "environ 235 ฿ par personne",
      "bags": {
       "state": "Avec nous",
       "text": "On part directement le matin avec tout."
      },
-     "link": "https://12go.asia/en/travel/koh-lanta/koh-lipe",
-     "from": "Koh Lanta",
-     "others": [
-      {
-       "how": "Speedboat suivant",
-       "time": "12 h 30 → 15 h 30",
-       "price": "même prix",
-       "text": "Laisse la matinée, sacs à la réception",
-       "link": "https://12go.asia/en/travel/koh-lanta/koh-lipe"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-11",
-     "to": "Ao Nang",
-     "how": "en speedboat, par la mer",
-     "leave": "9 h",
-     "arrive": "15 h",
-     "length": "6 h",
-     "price": "environ 1 500 à 1 950 ฿ par personne",
-     "bags": {
-      "state": "Avec nous",
-      "text": "Départ direct le matin avec tout. Faire confirmer par écrit que le bateau ne passe pas par Pak Bara."
-     },
-     "link": "https://12go.asia/en/travel/koh-lipe/ao-nang",
-     "from": "Koh Lipe"
+     "link": "https://12go.asia/en/travel/khao-sok/krabi",
+     "from": "Khao Sok"
     },
     {
      "date": "2027-01-18",
      "to": "Chiang Mai",
-     "how": "en navette, puis en avion direct",
-     "leave": "8 h",
-     "arrive": "12 h 20",
-     "length": "40 min de route, 1 h 55 de vol",
-     "price": "vol environ 3 000 à 5 000 ฿ par personne, à vérifier, navette environ 400 ฿",
+     "how": "en avion, avec une escale",
+     "leave": "8 h 45",
+     "arrive": "15 h 55",
+     "length": "7 h 10 jusqu'à l'aéroport de Chiang Mai",
+     "price": "environ 2 350 ฿ par personne, plus la navette",
      "bags": {
       "state": "Avec nous",
-      "text": "On part directement le matin avec tout. Le bagage en soute se paie à part sur AirAsia."
+      "text": "On part directement le matin avec tout. Le bagage en soute se paie souvent à part : regarder le prix avec bagage avant de choisir."
      },
      "link": "https://12go.asia/en/travel/krabi/chiang-mai",
-     "from": "Ao Nang",
+     "from": "Krabi",
      "day": [
       {
-       "at": "8 h",
-       "text": "Navette depuis Ao Nang"
+       "at": "8 h 45",
+       "text": "Navette ou taxi pour l'aéroport, à réserver la veille"
       },
       {
-       "at": "10 h 25",
-       "text": "Vol AirAsia FD3073, direct et quotidien"
+       "at": "10 h 50",
+       "text": "Vol AirAsia, escale à Bangkok"
       },
       {
-       "at": "12 h 20",
-       "text": "Chiang Mai, à temps pour un khao soi"
+       "at": "15 h 55",
+       "text": "Chiang Mai"
       }
      ],
      "others": [
       {
-       "how": "Vol avec escale à Bangkok",
-       "time": "toute la journée, 5 h ou plus",
-       "price": "dès 1 900 ฿",
-       "text": "Moins cher, mais la journée y passe",
+       "how": "Vol direct",
+       "time": "10 h 25 → 12 h 20",
+       "price": "environ 3 000 à 5 000 ฿, à vérifier",
+       "text": "Trois heures et demie de gagnées, mais plus cher",
        "link": "https://12go.asia/en/travel/krabi/chiang-mai"
       }
      ]
-    }
-   ],
-   "stays": [
+    },
     {
-     "name": "Khao Sok Hill Top Resort",
-     "price": "31 €",
-     "note": "8,6 sur 336 avis, pour les deux nuits",
-     "url": "https://www.booking.com/hotel/th/khao-sok-hill-top-resort.html?aid=8132308&checkin=2027-01-02&checkout=2027-01-04&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-8f04bdfef999fd94"
+     "date": "2027-01-23",
+     "to": "Chiang Rai",
+     "how": "en bus GreenBus",
+     "leave": "8 h 45",
+     "arrive": "12 h 30",
+     "length": "3 h 45",
+     "price": "environ 210 à 430 ฿ par personne",
+     "bags": {
+      "state": "Avec nous",
+      "text": "Les sacs vont dans la soute du bus. On part de Chiang Mai avec tout, sans y revenir."
+     },
+     "link": "https://12go.asia/en/travel/chiang-mai/chiang-rai",
+     "from": "Chiang Mai",
+     "others": [
+      {
+       "how": "Bus VIP",
+       "time": "7 h 30 → 10 h 50",
+       "price": "environ 430 ฿",
+       "text": "Plus rapide, sièges plus larges",
+       "link": "https://12go.asia/en/travel/chiang-mai/chiang-rai"
+      }
+     ]
     }
    ]
   }
