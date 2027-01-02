@@ -1,0 +1,1808 @@
+{
+ "title": "Du 4 au 17 janvier : quatre façons de faire",
+ "lead": "Treize nuits, de Khao Sok à l'avion pour Chiang Mai. Les quatre itinéraires ont des chambres libres, regardées une par une le 2 janvier.",
+ "keys": [
+  [
+   "yao",
+   "Koh Yao Noi"
+  ],
+  [
+   "lanta",
+   "Koh Lanta"
+  ],
+  [
+   "mook",
+   "Koh Mook"
+  ],
+  [
+   "lipe",
+   "Koh Lipe"
+  ],
+  [
+   "libong",
+   "Koh Libong"
+  ],
+  [
+   "ville",
+   "Ville"
+  ]
+ ],
+ "advice": [
+  {
+   "t": "Notre avis",
+   "text": "« Les quatre îles » : il suit vos envies et garde trois nuits partout. Si vous hésitez sur Koh Lipe, prenez « Sans Lipe » sans regret."
+  },
+  {
+   "t": "À réserver en premier",
+   "text": "Koh Yao Noi du 4 au 7 est presque complète : il reste une chambre dans la plupart des adresses. C'est la seule urgence. Ensuite Koh Mook, puis Koh Lipe."
+  }
+ ],
+ "same": "Les deux premières étapes sont les mêmes dans trois itinéraires sur quatre. Vous pouvez réserver Koh Yao Noi et décider de la suite sur place.",
+ "plans": [
+  {
+   "id": "quatre",
+   "tab": "4 îles",
+   "name": "Les quatre îles",
+   "best": true,
+   "say": "Toutes les îles que vous vouliez garder, avec trois nuits sur chacune. Jamais deux jours de bateau de suite.",
+   "bar": [
+    [
+     "yao",
+     3
+    ],
+    [
+     "lanta",
+     3
+    ],
+    [
+     "mook",
+     3
+    ],
+    [
+     "lipe",
+     3
+    ],
+    [
+     "ville",
+     1
+    ]
+   ],
+   "route": [
+    "yn",
+    "la",
+    "mk",
+    "li",
+    "kb"
+   ],
+   "stages": [
+    {
+     "name": "Koh Yao Noi",
+     "when": "4 au 7",
+     "nights": 3,
+     "leg": {
+      "date": "2027-01-04",
+      "how": "van puis speedboat",
+      "leave": "8 h 45",
+      "arrive": "14 h",
+      "length": "5 h 15",
+      "price": "1 170 à 1 500 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Dans le coffre du van, puis sur le bateau. À l'arrivée, le taxi partagé du quai les dépose au logement avec vous."
+      },
+      "from": "Khao Sok",
+      "to": "Koh Yao Noi",
+      "link": "https://12go.asia/en/travel/khao-sok/koh-yao-noi",
+      "others": [
+       {
+        "how": "Plus tôt",
+        "time": "6 h 45, arrivée 12 h",
+        "text": "Le meilleur si vous voulez l'après-midi entier."
+       },
+       {
+        "how": "Le dernier",
+        "time": "12 h 45, arrivée 18 h",
+        "text": "Pour une matinée de plus à Khao Sok. À éviter s'il y a du vent."
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Lun 4",
+       "text": "Arrivée à 14 h, à marée basse : on marche sur le banc de sable de Tha Khao jusqu'à l'îlot. Scooter pris en arrivant."
+      },
+      {
+       "at": "Mar 5",
+       "text": "Koh Hong tôt le matin. La mer est haute vers 9 h 40, c'est le bon moment pour le lagon. Les sacs attendent au deuxième logement."
+      },
+      {
+       "at": "Mer 6",
+       "text": "Les calaos à 7 h, baignade vers 10 h à marée haute, puis rizières et villages en scooter. Le soir, plancton avec un pêcheur si la mer est calme."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Ja Mia's Bungalow, le 4",
+       "price": "33 €",
+       "note": "Plage de Pasai, clim, salle de bain. Pas encore de note, non remboursable. Dernière chambre.",
+       "url": "https://www.booking.com/hotel/th/ja-mias-bungalow-at-pasai-beach.html?aid=8132308&checkin=2027-01-04&checkout=2027-01-05&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-9b33344badbb33f8"
+      },
+      {
+       "name": "Koh Yao Noi Beach Resort, du 5 au 7",
+       "price": "94 €",
+       "note": "À 350 mètres du premier. Bungalow avec jardin, clim. Non remboursable.",
+       "url": "https://www.booking.com/hotel/th/koh-yao-beach-resort.html?aid=8132308&checkin=2027-01-05&checkout=2027-01-07&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-405c11e5716d7944"
+      },
+      {
+       "name": "Ou Cozy House, du 4 au 7",
+       "price": "127 €",
+       "note": "Le même prix sans changer de chambre : un appartement de 50 m² au village. Pas encore d'avis, non remboursable, dernier disponible.",
+       "url": "https://www.booking.com/hotel/th/cozy-house-in-the-heart-of-the-city.html?aid=8132308&checkin=2027-01-04&checkout=2027-01-07&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-4c80eed24b50e6d4"
+      },
+      {
+       "name": "Ou Baan I Ta Lay, le 4",
+       "price": "54 €",
+       "note": "9,1/10 sur 210 avis, si vous préférez une adresse notée pour la première nuit.",
+       "url": "https://www.booking.com/hotel/th/baan-i-ta-lay-koh-yao-noi.html?aid=8132308&checkin=2027-01-04&checkout=2027-01-05&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-516197a2e9d5836a"
+      }
+     ],
+     "isle": "koh-yao-noi",
+     "img": "koh-yao-noi",
+     "room": "127 €"
+    },
+    {
+     "name": "Koh Lanta",
+     "when": "7 au 10",
+     "nights": 3,
+     "leg": {
+      "date": "2027-01-07",
+      "how": "speedboat direct",
+      "leave": "9 h 20",
+      "arrive": "11 h 30",
+      "length": "2 h 10",
+      "price": "1 300 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Sur le bateau. À Koh Lanta, on débarque à Saladan, au nord, à une vingtaine de kilomètres de la vieille ville : demander au logement de venir vous chercher, avec le prix."
+      },
+      "from": "Koh Yao Noi",
+      "to": "Koh Lanta",
+      "link": "https://12go.asia/en/travel/koh-yao-noi/koh-lanta",
+      "others": [
+       {
+        "how": "Si la mer est mauvaise",
+        "time": "Bateau de 20 min jusqu’à Ao Thalane, puis van",
+        "price": "200 à 300 ฿ le bateau",
+        "text": "Beaucoup moins de mer. Le van de Krabi à Koh Lanta coûte 270 à 290 ฿, le taxi entre les deux est à négocier."
+       },
+       {
+        "how": "Autres départs",
+        "time": "8 h 10, 10 h 30 ou 12 h 10"
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Jeu 7",
+       "text": "Arrivée à 11 h 30. La vieille ville en fin de journée, quand les visiteurs sont partis."
+      },
+      {
+       "at": "Ven 8",
+       "text": "La mangrove à la rame, de 5 h 30 à 8 h. Seul matin possible : elle est fermée le week-end. L'après-midi, le village de Sang Kha U."
+      },
+      {
+       "at": "Sam 9",
+       "text": "Les plages du sud-ouest, Kantiang et Klong Hin, ou la grotte de Khao Mai Kaew. Le soir, le marché du week-end dans la vieille ville."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Malee Sirin Old Town",
+       "price": "122 à 149 €",
+       "note": "Vieille ville, 9,3/10, clim et balcon. 122 € non remboursable, 149 € annulable jusqu'au 4 janvier.",
+       "url": "https://www.booking.com/hotel/th/malee-sirin-old-town.html?aid=8132308&checkin=2027-01-07&checkout=2027-01-10&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-14bae0804f6f563f"
+      },
+      {
+       "name": "Andaman Sunflower",
+       "price": "75 €",
+       "note": "8/10 sur 214 avis. Bungalow avec ventilateur, près des plages du nord-ouest.",
+       "url": "https://www.booking.com/hotel/th/andaman-sunflower.html?aid=8132308&checkin=2027-01-07&checkout=2027-01-10&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-9268fa7e03be0934"
+      }
+     ],
+     "isle": "koh-lanta",
+     "img": "lanta-old-town"
+    },
+    {
+     "name": "Koh Mook",
+     "when": "10 au 13",
+     "nights": 3,
+     "leg": {
+      "date": "2027-01-10",
+      "how": "speedboat",
+      "leave": "10 h 30",
+      "arrive": "11 h 20",
+      "length": "50 min, souvent plus",
+      "price": "900 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "On charge tout au quai de Saladan. Au quai de Koh Mook, side-car jusqu'au logement."
+      },
+      "from": "Koh Lanta",
+      "to": "Koh Mook",
+      "link": "https://12go.asia/en/travel/koh-lanta/koh-muk",
+      "others": [
+       {
+        "how": "Le ferry lent",
+        "time": "10 h, arrivée 11 h 45",
+        "price": "700 ฿",
+        "text": "Moins cher, et il tape moins sur les vagues."
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Dim 10",
+       "text": "Arrivée à 11 h 20. Baignade à la pointe de Sivalai, puis les ruelles sur pilotis au coucher du soleil."
+      },
+      {
+       "at": "Lun 11",
+       "text": "La grotte d'Émeraude vers 8 h, avant les tours. L'après-midi à Charlie Beach."
+      },
+      {
+       "at": "Mar 12",
+       "text": "Koh Kradan en longtail le matin, plage de Sabai l'après-midi. C'est aussi le matin de secours pour la grotte."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Mook Ing Lay",
+       "price": "125 €",
+       "note": "9/10 sur 689 avis, clim. Annulable jusqu'au 4 janvier. Dernière chambre.",
+       "url": "https://www.booking.com/hotel/th/mook-inn-rae.html?aid=8132308&checkin=2027-01-10&checkout=2027-01-13&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-263cf027391a2ae2"
+      },
+      {
+       "name": "Kook Bungalow",
+       "price": "101 à 113 €",
+       "note": "8,9/10, clim. Dernière chambre.",
+       "url": "https://www.booking.com/hotel/th/kook-bungalow.html?aid=8132308&checkin=2027-01-10&checkout=2027-01-13&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-9c9516200909731c"
+      }
+     ],
+     "isle": "koh-mook",
+     "img": "emerald-cave"
+    },
+    {
+     "name": "Koh Lipe",
+     "when": "13 au 16",
+     "nights": 3,
+     "leg": {
+      "date": "2027-01-13",
+      "how": "speedboat direct",
+      "leave": "11 h 20",
+      "arrive": "13 h 30",
+      "length": "2 h 10",
+      "price": "1 400 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Sur le bateau. Affaires de valeur et passeports dans une pochette étanche, sur vous."
+      },
+      "from": "Koh Mook",
+      "to": "Koh Lipe",
+      "link": "https://12go.asia/en/travel/koh-muk/koh-lipe",
+      "others": [
+       {
+        "how": "Autres départs",
+        "time": "11 h 45, 13 h 20 ou 14 h 45"
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Mer 13",
+       "text": "Arrivée à 13 h 30. Masque et tuba devant Sunrise Beach."
+      },
+      {
+       "at": "Jeu 14",
+       "text": "Les îlots en longtail privé : Koh Hin Ngam, Koh Rawi, Koh Yang."
+      },
+      {
+       "at": "Ven 15",
+       "text": "Koh Adang et sa falaise tôt le matin, puis rien du tout."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Forra Dive Resort Sunrise",
+       "price": "216 à 240 €",
+       "note": "Bungalow privé dans un jardin, ventilateur, 7,4/10. Non remboursable. Dernier disponible.",
+       "url": "https://www.booking.com/hotel/th/forra-dive-resort-sunrise.html?aid=8132308&checkin=2027-01-13&checkout=2027-01-16&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-db4c10a996011ea7"
+      },
+      {
+       "name": "Green View Beach Resort",
+       "price": "233 €",
+       "note": "Chambre privée, ventilateur, 7,7/10. Dernière chambre.",
+       "url": "https://www.booking.com/hotel/th/green-view-beach-resort.html?aid=8132308&checkin=2027-01-13&checkout=2027-01-16&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-a6e9c9c43a3c1ed0"
+      }
+     ],
+     "isle": "koh-lipe",
+     "img": "koh-lipe"
+    },
+    {
+     "name": "Krabi ville",
+     "when": "16 au 17",
+     "nights": 1,
+     "leg": {
+      "date": "2027-01-16",
+      "how": "speedboat",
+      "leave": "9 h",
+      "arrive": "14 h 30",
+      "length": "5 h 30",
+      "price": "environ 2 400 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Une seule fois sur le bateau, puis jusqu'à l'hôtel. Prendre un billet par la mer, jamais par Pak Bara."
+      },
+      "from": "Koh Lipe",
+      "to": "Krabi",
+      "link": "https://12go.asia/en/travel/koh-lipe/krabi",
+      "others": [
+       {
+        "how": "Un peu plus tard",
+        "time": "10 h 30, arrivée 15 h 35",
+        "text": "Le premier laisse plus de marge s'il y a un retard."
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Sam 16",
+       "text": "Arrivée à 14 h 30. Marché de nuit."
+      },
+      {
+       "at": "Dim 17",
+       "text": "Si le vol est l'après-midi : Koh Klang le matin, à 5 minutes de barque. Les sacs restent à l'hôtel."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Sweet Dreams Hometel",
+       "price": "25 €",
+       "note": "Krabi ville, 8,1/10 sur 725 avis, clim. Annulable jusqu'au 16 janvier.",
+       "url": "https://www.booking.com/hotel/th/sweet-dreams-hometel.html?aid=8132308&checkin=2027-01-16&checkout=2027-01-17&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-8904921f14feaee4"
+      }
+     ],
+     "isle": "koh-klang",
+     "img": "railay"
+    }
+   ],
+   "end": {
+    "name": "Vol pour Chiang Mai",
+    "when": "17",
+    "leg": {
+     "date": "2027-01-17",
+     "how": "vol direct AirAsia",
+     "leave": "À choisir",
+     "arrive": "2 h après",
+     "length": "environ 2 h",
+     "price": "dès 3 231 ฿ par personne",
+     "bags": {
+      "state": "En soute, en plus",
+      "text": "Le prix affiché est sans valise en soute. L'ajouter dès la réservation. Horaires contradictoires selon les sites : se fier à AirAsia."
+     },
+     "from": "Krabi",
+     "to": "Chiang Mai",
+     "link": "https://www.airasia.com/flights/en/gb/from-krabi-kbv-to-chiang-mai-cnx/"
+    }
+   },
+   "cost": {
+    "total": "1 410 à 1 540 €",
+    "lines": [
+     {
+      "t": "Les chambres",
+      "v": "615 à 666 €"
+     },
+     {
+      "t": "Les trajets",
+      "v": "385 à 414 €"
+     },
+     {
+      "t": "Les excursions et le scooter",
+      "v": "228 à 280 €",
+      "n": "Koh Hong, mangrove, grotte, Koh Kradan, îlots de Koh Lipe, 3 jours de scooter."
+     },
+     {
+      "t": "Le vol, sans valise en soute",
+      "v": "179 €"
+     }
+    ]
+   },
+   "pour": [
+    "Village, vieille ville, grotte, eau turquoise : quatre ambiances vraiment différentes.",
+    "Chaque chose tombe le bon jour : lagon à marée haute le 5, mangrove le vendredi, grotte le 11.",
+    "Koh Lipe arrive après le vent annoncé du 4 au 9."
+   ],
+   "contre": [
+    "Si le bateau du 16 est annulé, l'avion du 17 est perdu.",
+    "Koh Lipe est en vigilance renforcée. France Diplomatie demande d'y aller par la mer depuis Koh Lanta ou Krabi. Ici on embarque à Koh Mook : demander à l'assurance si elle couvre avant de payer."
+   ],
+   "opts": [
+    {
+     "name": "Garder un jour de marge",
+     "cost": "environ + 70 €",
+     "text": "Koh Mook du 10 au 12, Koh Lipe du 12 au 15, Krabi du 15 au 17. Le 16 sert de secours, ou à voir Railay. Koh Lipe est plus chère en arrivant le 12 : 308 € les trois nuits au Lipe Urban Homestay.",
+     "url": "https://www.booking.com/hotel/th/lipe-urban-homestay.html?aid=8132308&checkin=2027-01-12&checkout=2027-01-15&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-e91e66376db1014f"
+    },
+    {
+     "name": "Koh Jum à la place de Koh Lanta",
+     "cost": "28 à 46 €\nla nuit",
+     "text": "Plus vide et plus calme, mais sans vieille ville ni mangrove. Le bateau de Koh Yao Noi à Koh Lanta s'y arrête parfois : à demander."
+    },
+    {
+     "name": "Une nuit sous tente à Koh Adang",
+     "cost": "11 à 20 €",
+     "text": "Le 14 ou le 15. Les gros sacs restent à Koh Lipe, on prend juste de quoi dormir. Seulement sans vent."
+    },
+    {
+     "name": "S'envoler de Phuket",
+     "cost": "à peu près pareil",
+     "text": "Bateau de Koh Lipe à Phuket en 5 h à 5 h 30, environ 2 500 ฿. Vol direct du 17 dès 2 948 ฿. Utile si l'horaire de Krabi ne convient pas.",
+     "url": "https://www.airasia.com/flights/en/gb/from-phuket-hkt-to-chiang-mai-cnx/"
+    }
+   ],
+   "legs": 5
+  },
+  {
+   "id": "sans-lipe",
+   "tab": "Sans Lipe",
+   "name": "Sans Koh Lipe",
+   "say": "Le plus authentique, le moins cher et le plus simple pour l'assurance. Koh Libong et Trang remplacent Koh Lipe.",
+   "bar": [
+    [
+     "yao",
+     3
+    ],
+    [
+     "lanta",
+     3
+    ],
+    [
+     "mook",
+     4
+    ],
+    [
+     "libong",
+     2
+    ],
+    [
+     "ville",
+     1
+    ]
+   ],
+   "route": [
+    "yn",
+    "la",
+    "mk",
+    "lb",
+    "tr"
+   ],
+   "stages": [
+    {
+     "name": "Koh Yao Noi",
+     "when": "4 au 7",
+     "nights": 3,
+     "leg": {
+      "date": "2027-01-04",
+      "how": "van puis speedboat",
+      "leave": "8 h 45",
+      "arrive": "14 h",
+      "length": "5 h 15",
+      "price": "1 170 à 1 500 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Dans le coffre du van, puis sur le bateau. À l'arrivée, le taxi partagé du quai les dépose au logement avec vous."
+      },
+      "from": "Khao Sok",
+      "to": "Koh Yao Noi",
+      "link": "https://12go.asia/en/travel/khao-sok/koh-yao-noi",
+      "others": [
+       {
+        "how": "Plus tôt",
+        "time": "6 h 45, arrivée 12 h",
+        "text": "Le meilleur si vous voulez l'après-midi entier."
+       },
+       {
+        "how": "Le dernier",
+        "time": "12 h 45, arrivée 18 h",
+        "text": "Pour une matinée de plus à Khao Sok. À éviter s'il y a du vent."
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Lun 4",
+       "text": "Arrivée à 14 h, à marée basse : on marche sur le banc de sable de Tha Khao jusqu'à l'îlot. Scooter pris en arrivant."
+      },
+      {
+       "at": "Mar 5",
+       "text": "Koh Hong tôt le matin. La mer est haute vers 9 h 40, c'est le bon moment pour le lagon. Les sacs attendent au deuxième logement."
+      },
+      {
+       "at": "Mer 6",
+       "text": "Les calaos à 7 h, baignade vers 10 h à marée haute, puis rizières et villages en scooter. Le soir, plancton avec un pêcheur si la mer est calme."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Ja Mia's Bungalow, le 4",
+       "price": "33 €",
+       "note": "Plage de Pasai, clim, salle de bain. Pas encore de note, non remboursable. Dernière chambre.",
+       "url": "https://www.booking.com/hotel/th/ja-mias-bungalow-at-pasai-beach.html?aid=8132308&checkin=2027-01-04&checkout=2027-01-05&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-9b33344badbb33f8"
+      },
+      {
+       "name": "Koh Yao Noi Beach Resort, du 5 au 7",
+       "price": "94 €",
+       "note": "À 350 mètres du premier. Bungalow avec jardin, clim. Non remboursable.",
+       "url": "https://www.booking.com/hotel/th/koh-yao-beach-resort.html?aid=8132308&checkin=2027-01-05&checkout=2027-01-07&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-405c11e5716d7944"
+      },
+      {
+       "name": "Ou Cozy House, du 4 au 7",
+       "price": "127 €",
+       "note": "Le même prix sans changer de chambre : un appartement de 50 m² au village. Pas encore d'avis, non remboursable, dernier disponible.",
+       "url": "https://www.booking.com/hotel/th/cozy-house-in-the-heart-of-the-city.html?aid=8132308&checkin=2027-01-04&checkout=2027-01-07&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-4c80eed24b50e6d4"
+      },
+      {
+       "name": "Ou Baan I Ta Lay, le 4",
+       "price": "54 €",
+       "note": "9,1/10 sur 210 avis, si vous préférez une adresse notée pour la première nuit.",
+       "url": "https://www.booking.com/hotel/th/baan-i-ta-lay-koh-yao-noi.html?aid=8132308&checkin=2027-01-04&checkout=2027-01-05&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-516197a2e9d5836a"
+      }
+     ],
+     "isle": "koh-yao-noi",
+     "img": "koh-yao-noi",
+     "room": "127 €"
+    },
+    {
+     "name": "Koh Lanta",
+     "when": "7 au 10",
+     "nights": 3,
+     "leg": {
+      "date": "2027-01-07",
+      "how": "speedboat direct",
+      "leave": "9 h 20",
+      "arrive": "11 h 30",
+      "length": "2 h 10",
+      "price": "1 300 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Sur le bateau. À Koh Lanta, on débarque à Saladan, au nord, à une vingtaine de kilomètres de la vieille ville : demander au logement de venir vous chercher, avec le prix."
+      },
+      "from": "Koh Yao Noi",
+      "to": "Koh Lanta",
+      "link": "https://12go.asia/en/travel/koh-yao-noi/koh-lanta",
+      "others": [
+       {
+        "how": "Si la mer est mauvaise",
+        "time": "Bateau de 20 min jusqu’à Ao Thalane, puis van",
+        "price": "200 à 300 ฿ le bateau",
+        "text": "Beaucoup moins de mer. Le van de Krabi à Koh Lanta coûte 270 à 290 ฿, le taxi entre les deux est à négocier."
+       },
+       {
+        "how": "Autres départs",
+        "time": "8 h 10, 10 h 30 ou 12 h 10"
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Jeu 7",
+       "text": "Arrivée à 11 h 30. La vieille ville en fin de journée, quand les visiteurs sont partis."
+      },
+      {
+       "at": "Ven 8",
+       "text": "La mangrove à la rame, de 5 h 30 à 8 h. Seul matin possible : elle est fermée le week-end. L'après-midi, le village de Sang Kha U."
+      },
+      {
+       "at": "Sam 9",
+       "text": "Les plages du sud-ouest, Kantiang et Klong Hin, ou la grotte de Khao Mai Kaew. Le soir, le marché du week-end dans la vieille ville."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Malee Sirin Old Town",
+       "price": "122 à 149 €",
+       "note": "Vieille ville, 9,3/10, clim et balcon. 122 € non remboursable, 149 € annulable jusqu'au 4 janvier.",
+       "url": "https://www.booking.com/hotel/th/malee-sirin-old-town.html?aid=8132308&checkin=2027-01-07&checkout=2027-01-10&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-14bae0804f6f563f"
+      },
+      {
+       "name": "Andaman Sunflower",
+       "price": "75 €",
+       "note": "8/10 sur 214 avis. Bungalow avec ventilateur, près des plages du nord-ouest.",
+       "url": "https://www.booking.com/hotel/th/andaman-sunflower.html?aid=8132308&checkin=2027-01-07&checkout=2027-01-10&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-9268fa7e03be0934"
+      }
+     ],
+     "isle": "koh-lanta",
+     "img": "lanta-old-town"
+    },
+    {
+     "name": "Koh Mook",
+     "when": "10 au 14",
+     "nights": 4,
+     "leg": {
+      "date": "2027-01-10",
+      "how": "speedboat",
+      "leave": "10 h 30",
+      "arrive": "11 h 20",
+      "length": "50 min, souvent plus",
+      "price": "900 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "On charge tout au quai de Saladan. Au quai de Koh Mook, side-car jusqu'au logement."
+      },
+      "from": "Koh Lanta",
+      "to": "Koh Mook",
+      "link": "https://12go.asia/en/travel/koh-lanta/koh-muk",
+      "others": [
+       {
+        "how": "Le ferry lent",
+        "time": "10 h, arrivée 11 h 45",
+        "price": "700 ฿",
+        "text": "Moins cher, et il tape moins sur les vagues."
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "at",
+       "text": "text"
+      },
+      {
+       "at": "at",
+       "text": "text"
+      },
+      {
+       "at": "at",
+       "text": "text"
+      },
+      {
+       "at": "Mer 13",
+       "text": "Un jour sans rien de prévu. Ou Koh Ngai en longtail."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Mook Mellow Hill",
+       "price": "167 €",
+       "note": "9,5/10, chalet avec ventilateur, près de Charlie Beach et de la grotte. Annulable jusqu'au 6 janvier.",
+       "url": "https://www.booking.com/hotel/th/mook-mellow-hill-bungalows.html?aid=8132308&checkin=2027-01-10&checkout=2027-01-14&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-0980fc235c8048b9"
+      }
+     ],
+     "isle": "koh-mook",
+     "img": "emerald-cave"
+    },
+    {
+     "name": "Koh Libong",
+     "when": "14 au 16",
+     "nights": 2,
+     "leg": {
+      "date": "2027-01-14",
+      "how": "speedboat Tigerline",
+      "leave": "11 h 45",
+      "arrive": "12 h 30",
+      "length": "45 min, parfois 1 h 30",
+      "price": "au moins 920 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Sur le bateau. Sur l'île, side-car ou pick-up du logement : le prévenir de votre heure d'arrivée."
+      },
+      "from": "Koh Mook",
+      "to": "Koh Libong",
+      "link": "https://12go.asia/en/travel/koh-muk/koh-libong",
+      "others": [
+       {
+        "how": "Van et bateau",
+        "time": "9 h, arrivée 12 h 20",
+        "price": "750 ฿",
+        "text": "Par le continent, si Tigerline ne passe pas ce jour-là."
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Jeu 14",
+       "text": "Arrivée vers midi et demi. Le tour de l'île en scooter, puis le coucher du soleil côté ouest."
+      },
+      {
+       "at": "Ven 15",
+       "text": "Pêche au calamar avec un habitant, départ vers 6 h. À marée haute, la falaise d'où l'on guette les dugongs."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Libong de Loft",
+       "price": "52 à 55 €",
+       "note": "9,1/10, clim, petit-déjeuner compris, côté village. La version à 55 € est annulable.",
+       "url": "https://www.booking.com/hotel/th/libong-de-loft-libnged-l-fth-tambl-ekaaalibng.html?aid=8132308&checkin=2027-01-14&checkout=2027-01-16&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-0fb2cbd290138e71"
+      }
+     ],
+     "isle": "koh-libong",
+     "img": "koh-libong"
+    },
+    {
+     "name": "Trang",
+     "when": "16 au 17",
+     "nights": 1,
+     "leg": {
+      "date": "2027-01-16",
+      "how": "bateau puis van",
+      "leave": "10 h",
+      "arrive": "11 h 50",
+      "length": "1 h 50",
+      "price": "450 à 600 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Sur le longtail puis dans le van, jusqu'au centre. Déposer les sacs à l'hôtel en arrivant."
+      },
+      "from": "Koh Libong",
+      "to": "Trang",
+      "link": "https://12go.asia/en/travel/koh-libong/trang"
+     },
+     "days": [
+      {
+       "at": "Sam 16",
+       "text": "L'après-midi dans une vraie ville thaïe, sans touristes. Porc rôti et marché du soir."
+      },
+      {
+       "at": "Dim 17",
+       "text": "Le petit-déjeuner de Trang : dim sum à l'aube, la spécialité de la ville."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Baan Bussaba",
+       "price": "32 €",
+       "note": "9,5/10 sur 449 avis. Annulable jusqu'au 8 janvier.",
+       "url": "https://www.booking.com/hotel/th/baan-bussaba.html?aid=8132308&checkin=2027-01-16&checkout=2027-01-17&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-26e72b90ca200754"
+      },
+      {
+       "name": "Nokhook House",
+       "price": "19 €",
+       "note": "9,3/10, chambre privée, clim. Annulable jusqu'au 12 janvier.",
+       "url": "https://www.booking.com/hotel/th/nokhook-house.html?aid=8132308&checkin=2027-01-16&checkout=2027-01-17&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-fa8dea74b0aa0662"
+      }
+     ],
+     "isle": null,
+     "img": null
+    }
+   ],
+   "end": {
+    "name": "Vol pour Chiang Mai",
+    "when": "17",
+    "leg": {
+     "date": "2027-01-17",
+     "how": "vol AirAsia, escale à Bangkok",
+     "leave": "10 h 15",
+     "arrive": "15 h 20",
+     "length": "5 h 05",
+     "price": "dès 3 889 ฿ par personne",
+     "bags": {
+      "state": "En soute, en plus",
+      "text": "Acheter un seul billet jusqu'à Chiang Mai, avec la valise. L'autre départ vu est à 18 h 40. Horaires relevés sur d'autres jours : à vérifier pour le 17."
+     },
+     "from": "Trang",
+     "to": "Chiang Mai",
+     "link": "https://www.airasia.com/flights/en/gb/from-trang-tst-to-chiang-mai-cnx/"
+    }
+   },
+   "cost": {
+    "total": "1 150 à 1 290 €",
+    "lines": [
+     {
+      "t": "Les chambres",
+      "v": "487 à 530 €"
+     },
+     {
+      "t": "Les trajets",
+      "v": "241 à 288 €"
+     },
+     {
+      "t": "Les excursions et le scooter",
+      "v": "206 à 258 €",
+      "n": "Koh Hong, mangrove, grotte, Koh Kradan, pêche au calamar, 4 jours de scooter."
+     },
+     {
+      "t": "Le vol, sans valise en soute",
+      "v": "215 €"
+     }
+    ]
+   },
+   "pour": [
+    "Aucune zone signalée par France Diplomatie.",
+    "Le dernier bateau dure moins d'une heure : presque aucun risque de rater l'avion.",
+    "Quatre nuits à Koh Mook, donc un vrai jour de repos."
+   ],
+   "contre": [
+    "Pas l'eau turquoise de Koh Lipe. La plus belle plage sera Koh Kradan.",
+    "Koh Libong ressemble un peu à Koh Yao Noi.",
+    "Le vol passe par Bangkok."
+   ],
+   "opts": [
+    {
+     "name": "Ajouter Koh Rok",
+     "cost": "110 à 144 €",
+     "text": "Le samedi 9, depuis Koh Lanta. C'est la meilleure eau du parcours quand on ne va pas à Koh Lipe."
+    },
+    {
+     "name": "Finir à Krabi",
+     "cost": "selon le van",
+     "text": "Van de Trang à Krabi le 16 : compter un prix à demander sur place. Le vol est direct, et moins cher d'environ 36 € à deux."
+    },
+    {
+     "name": "Koh Bulon Leh à la place de Koh Libong",
+     "cost": "27 à 62 €\nla nuit",
+     "text": "Bien plus belle plage. Seulement si l'assurance accepte par écrit, car on entre dans la province de Satun."
+    }
+   ],
+   "legs": 5
+  },
+  {
+   "id": "lent",
+   "tab": "Plus lent",
+   "name": "Plus lent, par Phang Nga",
+   "say": "Une grotte à traverser pour commencer, puis trois îles seulement. Koh Lanta saute, et vous restez cinq nuits à Koh Mook.",
+   "bar": [
+    [
+     "ville",
+     1
+    ],
+    [
+     "yao",
+     3
+    ],
+    [
+     "mook",
+     5
+    ],
+    [
+     "lipe",
+     3
+    ],
+    [
+     "ville",
+     1
+    ]
+   ],
+   "route": [
+    "pn",
+    "yn",
+    "mk",
+    "li",
+    "kb"
+   ],
+   "stages": [
+    {
+     "name": "Phang Nga ville",
+     "when": "4 au 5",
+     "nights": 1,
+     "leg": {
+      "date": "2027-01-04",
+      "how": "van",
+      "leave": "7 h 30",
+      "arrive": "10 h",
+      "length": "2 h 30",
+      "price": "environ 280 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Dans le van, puis déposés à l'hôtel avant la grotte. On y va les mains vides : on en ressort mouillé."
+      },
+      "from": "Khao Sok",
+      "to": "Phang Nga",
+      "link": "https://12go.asia/en/travel/khao-sok/phang-nga",
+      "others": [
+       {
+        "how": "Plus tard",
+        "time": "10 h 30, arrivée 13 h",
+        "text": "La grotte ferme à 16 h. Le bus 465, moins cher, s'arrête sans doute à Takua Pa, pas à Phang Nga."
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Lun 4",
+       "text": "On traverse la montagne par la rivière : canoë, radeau de bambou, puis à pied dans l'eau, lampe au front. 1 h à 1 h 30, 500 ฿ par personne. Le soir, une petite ville thaïe au pied des pitons."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Home Phang-Nga Guesthouse",
+       "price": "28 €",
+       "note": "9,2/10 sur 400 avis. Chambre privée, clim. Non remboursable. Dernière chambre.",
+       "url": "https://www.booking.com/hotel/th/home-phang-nga-guesthouse.html?aid=8132308&checkin=2027-01-04&checkout=2027-01-05&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-164d3f0b9417ab17"
+      }
+     ],
+     "isle": null,
+     "img": null
+    },
+    {
+     "name": "Koh Yao Noi",
+     "when": "5 au 8",
+     "nights": 3,
+     "leg": {
+      "date": "2027-01-05",
+      "how": "taxi puis speedboat",
+      "leave": "9 h",
+      "arrive": "9 h 40",
+      "length": "40 min de bateau",
+      "price": "500 à 900 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Taxi de l'hôtel au quai de Tha Dan, 9 km, puis le bateau. Appeler la veille : les heures changent d'un site à l'autre (9 h, 15 h ou 16 h)."
+      },
+      "from": "Phang Nga",
+      "to": "Koh Yao Noi",
+      "link": "https://12go.asia/en/ferry/phang-nga/koh-yao-noi"
+     },
+     "days": [
+      {
+       "at": "Mar 5",
+       "text": "Arrivée dans la matinée, à marée haute : première baignade. Scooter et villages."
+      },
+      {
+       "at": "Mer 6",
+       "text": "Koh Hong tôt le matin, mer haute vers 10 h 15. Le soir, plancton avec un pêcheur."
+      },
+      {
+       "at": "Jeu 7",
+       "text": "Koh Yao Yai en scooter, ou un jour tranquille. C'est le jour où le vent est annoncé le plus fort au large : on reste à terre."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Bang Risskee Home Stay",
+       "price": "45 à 50 €",
+       "note": "Chez l'habitant, salle de bain privée. Pas encore d'avis. Trois nuits.",
+       "url": "https://www.booking.com/hotel/th/bang-risskee-home-stay-phangngaa.html?aid=8132308&checkin=2027-01-05&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-e4b355e11e9010c3"
+      }
+     ],
+     "isle": "koh-yao-noi",
+     "img": "koh-yao-noi"
+    },
+    {
+     "name": "Koh Mook",
+     "when": "8 au 13",
+     "nights": 5,
+     "leg": {
+      "date": "2027-01-08",
+      "how": "speedboat direct",
+      "leave": "9 h 20",
+      "arrive": "13 h 10",
+      "length": "3 h 50",
+      "price": "1 900 à 2 200 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Une seule fois à bord, aucun changement. Le quai de Koh Mook est au village, le logement est de l'autre côté : side-car."
+      },
+      "from": "Koh Yao Noi",
+      "to": "Koh Mook",
+      "link": "https://12go.asia/en/travel/koh-yao-noi/koh-muk",
+      "others": [
+       {
+        "how": "Plus rapide",
+        "time": "8 h 10, arrivée 11 h 20"
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Ven 8",
+       "text": "Arrivée à 13 h 10. Charlie Beach jusqu'au coucher du soleil."
+      },
+      {
+       "at": "Sam 9",
+       "text": "La grotte d'Émeraude vers 8 h. Avec le 10, c'est le matin où la marée est la meilleure."
+      },
+      {
+       "at": "Dim 10",
+       "text": "Koh Kradan en longtail. Ou la grotte, si la mer était mauvaise la veille."
+      },
+      {
+       "at": "Lun 11",
+       "text": "Le village, puis la plage de Sabai par la jungle."
+      },
+      {
+       "at": "Mar 12",
+       "text": "Rien de prévu. Le luxe de cet itinéraire."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Mook Mellow Hill",
+       "price": "208 €",
+       "note": "9,5/10, chalet avec ventilateur, près de Charlie Beach et de la grotte. Cinq nuits, annulable jusqu'au 4 janvier.",
+       "url": "https://www.booking.com/hotel/th/mook-mellow-hill-bungalows.html?aid=8132308&checkin=2027-01-08&checkout=2027-01-13&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-46e426fed36d115d"
+      }
+     ],
+     "isle": "koh-mook",
+     "img": "emerald-cave"
+    },
+    {
+     "name": "Koh Lipe",
+     "when": "13 au 16",
+     "nights": 3,
+     "leg": {
+      "date": "2027-01-13",
+      "how": "speedboat direct",
+      "leave": "11 h 20",
+      "arrive": "13 h 30",
+      "length": "2 h 10",
+      "price": "1 400 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Sur le bateau. Affaires de valeur et passeports dans une pochette étanche, sur vous."
+      },
+      "from": "Koh Mook",
+      "to": "Koh Lipe",
+      "link": "https://12go.asia/en/travel/koh-muk/koh-lipe",
+      "others": [
+       {
+        "how": "Autres départs",
+        "time": "11 h 45, 13 h 20 ou 14 h 45"
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Mer 13",
+       "text": "Arrivée à 13 h 30. Masque et tuba devant Sunrise Beach."
+      },
+      {
+       "at": "Jeu 14",
+       "text": "Les îlots en longtail privé : Koh Hin Ngam, Koh Rawi, Koh Yang."
+      },
+      {
+       "at": "Ven 15",
+       "text": "Koh Adang et sa falaise tôt le matin, puis rien du tout."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Forra Dive Resort Sunrise",
+       "price": "216 à 240 €",
+       "note": "Bungalow privé dans un jardin, ventilateur, 7,4/10. Non remboursable. Dernier disponible.",
+       "url": "https://www.booking.com/hotel/th/forra-dive-resort-sunrise.html?aid=8132308&checkin=2027-01-13&checkout=2027-01-16&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-db4c10a996011ea7"
+      },
+      {
+       "name": "Green View Beach Resort",
+       "price": "233 €",
+       "note": "Chambre privée, ventilateur, 7,7/10. Dernière chambre.",
+       "url": "https://www.booking.com/hotel/th/green-view-beach-resort.html?aid=8132308&checkin=2027-01-13&checkout=2027-01-16&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-a6e9c9c43a3c1ed0"
+      }
+     ],
+     "isle": "koh-lipe",
+     "img": "koh-lipe"
+    },
+    {
+     "name": "Krabi ville",
+     "when": "16 au 17",
+     "nights": 1,
+     "leg": {
+      "date": "2027-01-16",
+      "how": "speedboat",
+      "leave": "9 h",
+      "arrive": "14 h 30",
+      "length": "5 h 30",
+      "price": "environ 2 400 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Une seule fois sur le bateau, puis jusqu'à l'hôtel. Prendre un billet par la mer, jamais par Pak Bara."
+      },
+      "from": "Koh Lipe",
+      "to": "Krabi",
+      "link": "https://12go.asia/en/travel/koh-lipe/krabi",
+      "others": [
+       {
+        "how": "Un peu plus tard",
+        "time": "10 h 30, arrivée 15 h 35",
+        "text": "Le premier laisse plus de marge s'il y a un retard."
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Sam 16",
+       "text": "Arrivée à 14 h 30. Marché de nuit."
+      },
+      {
+       "at": "Dim 17",
+       "text": "Si le vol est l'après-midi : Koh Klang le matin, à 5 minutes de barque. Les sacs restent à l'hôtel."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Sweet Dreams Hometel",
+       "price": "25 €",
+       "note": "Krabi ville, 8,1/10 sur 725 avis, clim. Annulable jusqu'au 16 janvier.",
+       "url": "https://www.booking.com/hotel/th/sweet-dreams-hometel.html?aid=8132308&checkin=2027-01-16&checkout=2027-01-17&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-8904921f14feaee4"
+      }
+     ],
+     "isle": "koh-klang",
+     "img": "railay"
+    }
+   ],
+   "end": {
+    "name": "Vol pour Chiang Mai",
+    "when": "17",
+    "leg": {
+     "date": "2027-01-17",
+     "how": "vol direct AirAsia",
+     "leave": "À choisir",
+     "arrive": "2 h après",
+     "length": "environ 2 h",
+     "price": "dès 3 231 ฿ par personne",
+     "bags": {
+      "state": "En soute, en plus",
+      "text": "Le prix affiché est sans valise en soute. L'ajouter dès la réservation. Horaires contradictoires selon les sites : se fier à AirAsia."
+     },
+     "from": "Krabi",
+     "to": "Chiang Mai",
+     "link": "https://www.airasia.com/flights/en/gb/from-krabi-kbv-to-chiang-mai-cnx/"
+    }
+   },
+   "cost": {
+    "total": "1 280 à 1 400 €",
+    "lines": [
+     {
+      "t": "Les chambres",
+      "v": "522 à 551 €"
+     },
+     {
+      "t": "Les trajets",
+      "v": "358 à 397 €"
+     },
+     {
+      "t": "Les excursions et le scooter",
+      "v": "218 à 271 €",
+      "n": "Phung Chang, Koh Hong, Koh Yao Yai, grotte, Koh Kradan, îlots de Koh Lipe, un jour de scooter."
+     },
+     {
+      "t": "Le vol, sans valise en soute",
+      "v": "179 €"
+     }
+    ]
+   },
+   "pour": [
+    "Cinq nuits au même endroit : on défait vraiment la valise.",
+    "Aucun bateau le 7, le jour du plus fort vent annoncé.",
+    "La meilleure marée pour la grotte d'Émeraude.",
+    "À Koh Yao Noi, une seule chambre pour tout le séjour."
+   ],
+   "contre": [
+    "Pas de Koh Lanta : ni vieille ville, ni mangrove.",
+    "Le bateau vers Koh Mook dure presque 4 heures.",
+    "Comme dans le premier, le bateau du 16 est juste avant l'avion.",
+    "Koh Lipe est en vigilance renforcée. France Diplomatie demande d'y aller par la mer depuis Koh Lanta ou Krabi. Ici on embarque à Koh Mook : demander à l'assurance si elle couvre avant de payer."
+   ],
+   "opts": [
+    {
+     "name": "Couper les cinq nuits",
+     "cost": "environ 26 €\nla nuit",
+     "text": "Koh Mook du 8 au 11, Koh Libong du 11 au 13. Mais le bateau de Koh Libong à Koh Lipe est à confirmer."
+    },
+    {
+     "name": "Dormir dans la mangrove",
+     "cost": "25 €",
+     "text": "Le 4, à Ban Sam Chong plutôt qu'à Phang Nga ville. Un village de pêcheurs, sans transport public : deux taxis en plus."
+    }
+   ],
+   "legs": 5
+  },
+  {
+   "id": "tout",
+   "tab": "Tout voir",
+   "name": "Le plus de choses",
+   "say": "Cinq îles en douze nuits. Pour ceux qui préfèrent bouger que se reposer.",
+   "bar": [
+    [
+     "yao",
+     3
+    ],
+    [
+     "lanta",
+     2
+    ],
+    [
+     "mook",
+     3
+    ],
+    [
+     "libong",
+     2
+    ],
+    [
+     "lipe",
+     2
+    ],
+    [
+     "ville",
+     1
+    ]
+   ],
+   "route": [
+    "yn",
+    "la",
+    "mk",
+    "lb",
+    "li",
+    "kb"
+   ],
+   "stages": [
+    {
+     "name": "Koh Yao Noi",
+     "when": "4 au 7",
+     "nights": 3,
+     "leg": {
+      "date": "2027-01-04",
+      "how": "van puis speedboat",
+      "leave": "8 h 45",
+      "arrive": "14 h",
+      "length": "5 h 15",
+      "price": "1 170 à 1 500 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Dans le coffre du van, puis sur le bateau. À l'arrivée, le taxi partagé du quai les dépose au logement avec vous."
+      },
+      "from": "Khao Sok",
+      "to": "Koh Yao Noi",
+      "link": "https://12go.asia/en/travel/khao-sok/koh-yao-noi",
+      "others": [
+       {
+        "how": "Plus tôt",
+        "time": "6 h 45, arrivée 12 h",
+        "text": "Le meilleur si vous voulez l'après-midi entier."
+       },
+       {
+        "how": "Le dernier",
+        "time": "12 h 45, arrivée 18 h",
+        "text": "Pour une matinée de plus à Khao Sok. À éviter s'il y a du vent."
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Lun 4",
+       "text": "Arrivée à 14 h, à marée basse : on marche sur le banc de sable de Tha Khao jusqu'à l'îlot. Scooter pris en arrivant."
+      },
+      {
+       "at": "Mar 5",
+       "text": "Koh Hong tôt le matin. La mer est haute vers 9 h 40, c'est le bon moment pour le lagon. Les sacs attendent au deuxième logement."
+      },
+      {
+       "at": "Mer 6",
+       "text": "Les calaos à 7 h, baignade vers 10 h à marée haute, puis rizières et villages en scooter. Le soir, plancton avec un pêcheur si la mer est calme."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Ja Mia's Bungalow, le 4",
+       "price": "33 €",
+       "note": "Plage de Pasai, clim, salle de bain. Pas encore de note, non remboursable. Dernière chambre.",
+       "url": "https://www.booking.com/hotel/th/ja-mias-bungalow-at-pasai-beach.html?aid=8132308&checkin=2027-01-04&checkout=2027-01-05&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-9b33344badbb33f8"
+      },
+      {
+       "name": "Koh Yao Noi Beach Resort, du 5 au 7",
+       "price": "94 €",
+       "note": "À 350 mètres du premier. Bungalow avec jardin, clim. Non remboursable.",
+       "url": "https://www.booking.com/hotel/th/koh-yao-beach-resort.html?aid=8132308&checkin=2027-01-05&checkout=2027-01-07&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-405c11e5716d7944"
+      },
+      {
+       "name": "Ou Cozy House, du 4 au 7",
+       "price": "127 €",
+       "note": "Le même prix sans changer de chambre : un appartement de 50 m² au village. Pas encore d'avis, non remboursable, dernier disponible.",
+       "url": "https://www.booking.com/hotel/th/cozy-house-in-the-heart-of-the-city.html?aid=8132308&checkin=2027-01-04&checkout=2027-01-07&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-4c80eed24b50e6d4"
+      },
+      {
+       "name": "Ou Baan I Ta Lay, le 4",
+       "price": "54 €",
+       "note": "9,1/10 sur 210 avis, si vous préférez une adresse notée pour la première nuit.",
+       "url": "https://www.booking.com/hotel/th/baan-i-ta-lay-koh-yao-noi.html?aid=8132308&checkin=2027-01-04&checkout=2027-01-05&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-516197a2e9d5836a"
+      }
+     ],
+     "isle": "koh-yao-noi",
+     "img": "koh-yao-noi",
+     "room": "127 €"
+    },
+    {
+     "name": "Koh Lanta",
+     "when": "7 au 9",
+     "nights": 2,
+     "leg": {
+      "date": "2027-01-07",
+      "how": "speedboat direct",
+      "leave": "9 h 20",
+      "arrive": "11 h 30",
+      "length": "2 h 10",
+      "price": "1 300 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Sur le bateau. À Koh Lanta, on débarque à Saladan, au nord, à une vingtaine de kilomètres de la vieille ville : demander au logement de venir vous chercher, avec le prix."
+      },
+      "from": "Koh Yao Noi",
+      "to": "Koh Lanta",
+      "link": "https://12go.asia/en/travel/koh-yao-noi/koh-lanta",
+      "others": [
+       {
+        "how": "Si la mer est mauvaise",
+        "time": "Bateau de 20 min jusqu’à Ao Thalane, puis van",
+        "price": "200 à 300 ฿ le bateau",
+        "text": "Beaucoup moins de mer. Le van de Krabi à Koh Lanta coûte 270 à 290 ฿, le taxi entre les deux est à négocier."
+       },
+       {
+        "how": "Autres départs",
+        "time": "8 h 10, 10 h 30 ou 12 h 10"
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "at",
+       "text": "text"
+      },
+      {
+       "at": "at",
+       "text": "text"
+      }
+     ],
+     "stays": [
+      {
+       "name": "Malee Sirin Old Town",
+       "price": "81 à 99 €",
+       "note": "Vieille ville, 9,3/10, clim et balcon. 99 € annulable jusqu'au 4 janvier.",
+       "url": "https://www.booking.com/hotel/th/malee-sirin-old-town.html?aid=8132308&checkin=2027-01-07&checkout=2027-01-09&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-d707ea88b892a8ee"
+      }
+     ],
+     "isle": "koh-lanta",
+     "img": "lanta-old-town"
+    },
+    {
+     "name": "Koh Mook",
+     "when": "9 au 12",
+     "nights": 3,
+     "leg": {
+      "date": "2027-01-09",
+      "how": "speedboat",
+      "leave": "10 h 30",
+      "arrive": "11 h 20",
+      "length": "50 min, souvent plus",
+      "price": "900 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "On charge tout au quai de Saladan. Au quai de Koh Mook, side-car jusqu'au logement."
+      },
+      "from": "Koh Lanta",
+      "to": "Koh Mook",
+      "link": "https://12go.asia/en/travel/koh-lanta/koh-muk",
+      "others": [
+       {
+        "how": "Le ferry lent",
+        "time": "10 h, arrivée 11 h 45",
+        "price": "700 ฿",
+        "text": "Moins cher, et il tape moins sur les vagues."
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Sam 9",
+       "text": "Arrivée à 11 h 20. Plage de Sivalai et village."
+      },
+      {
+       "at": "Dim 10",
+       "text": "La grotte d'Émeraude vers 8 h, à la meilleure marée."
+      },
+      {
+       "at": "Lun 11",
+       "text": "Koh Kradan en longtail."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Mook Mellow Hill",
+       "price": "125 €",
+       "note": "9,5/10, chalet avec ventilateur, près de la grotte. Annulable jusqu'au 5 janvier.",
+       "url": "https://www.booking.com/hotel/th/mook-mellow-hill-bungalows.html?aid=8132308&checkin=2027-01-09&checkout=2027-01-12&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-943c27b228ed5f92"
+      }
+     ],
+     "isle": "koh-mook",
+     "img": "emerald-cave"
+    },
+    {
+     "name": "Koh Libong",
+     "when": "12 au 14",
+     "nights": 2,
+     "leg": {
+      "date": "2027-01-12",
+      "how": "speedboat Tigerline",
+      "leave": "11 h 45",
+      "arrive": "12 h 30",
+      "length": "45 min, parfois 1 h 30",
+      "price": "au moins 920 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Sur le bateau. Sur l'île, side-car ou pick-up du logement : le prévenir de votre heure d'arrivée."
+      },
+      "from": "Koh Mook",
+      "to": "Koh Libong",
+      "link": "https://12go.asia/en/travel/koh-muk/koh-libong",
+      "others": [
+       {
+        "how": "Van et bateau",
+        "time": "9 h, arrivée 12 h 20",
+        "price": "750 ฿",
+        "text": "Par le continent, si Tigerline ne passe pas ce jour-là."
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Mar 12",
+       "text": "Arrivée vers midi et demi. Le tour de l'île en scooter, puis le coucher du soleil côté ouest."
+      },
+      {
+       "at": "Mer 13",
+       "text": "Pêche au calamar avec un habitant, départ vers 6 h. À marée haute, la falaise d'où l'on guette les dugongs."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Libong de Loft",
+       "price": "52 à 55 €",
+       "note": "9,1/10, clim, petit-déjeuner compris, côté village. La version à 55 € est annulable.",
+       "url": "https://www.booking.com/hotel/th/libong-de-loft-libnged-l-fth-tambl-ekaaalibng.html?aid=8132308&checkin=2027-01-12&checkout=2027-01-14&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-39869fc30c3ee6ca"
+      }
+     ],
+     "isle": "koh-libong",
+     "img": "koh-libong"
+    },
+    {
+     "name": "Koh Lipe",
+     "when": "14 au 16",
+     "nights": 2,
+     "leg": {
+      "date": "2027-01-14",
+      "how": "speedboat Tigerline",
+      "leave": "12 h 30",
+      "arrive": "14 h",
+      "length": "1 h 30",
+      "price": "dès 1 950 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Sur le bateau. À confirmer avant de payer le reste : un autre site annonce 9 h 30, arrivée à 13 h 30."
+      },
+      "from": "Koh Libong",
+      "to": "Koh Lipe",
+      "link": "https://12go.asia/en/travel/koh-libong/koh-lipe"
+     },
+     "days": [
+      {
+       "at": "Jeu 14",
+       "text": "Arrivée à 14 h. Masque et tuba devant Sunrise Beach."
+      },
+      {
+       "at": "Ven 15",
+       "text": "Les îlots en longtail privé : Koh Hin Ngam, Koh Rawi, Koh Yang."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Forra Dive Resort Sunrise",
+       "price": "144 à 160 €",
+       "note": "Bungalow privé dans un jardin, ventilateur, 7,4/10. Non remboursable. Dernier disponible.",
+       "url": "https://www.booking.com/hotel/th/forra-dive-resort-sunrise.html?aid=8132308&checkin=2027-01-14&checkout=2027-01-16&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-a120acac17ad8c6f"
+      }
+     ],
+     "isle": "koh-lipe",
+     "img": "koh-lipe"
+    },
+    {
+     "name": "Krabi ville",
+     "when": "16 au 17",
+     "nights": 1,
+     "leg": {
+      "date": "2027-01-16",
+      "how": "speedboat",
+      "leave": "9 h",
+      "arrive": "14 h 30",
+      "length": "5 h 30",
+      "price": "environ 2 400 ฿ par personne",
+      "bags": {
+       "state": "Avec vous",
+       "text": "Une seule fois sur le bateau, puis jusqu'à l'hôtel. Prendre un billet par la mer, jamais par Pak Bara."
+      },
+      "from": "Koh Lipe",
+      "to": "Krabi",
+      "link": "https://12go.asia/en/travel/koh-lipe/krabi",
+      "others": [
+       {
+        "how": "Un peu plus tard",
+        "time": "10 h 30, arrivée 15 h 35",
+        "text": "Le premier laisse plus de marge s'il y a un retard."
+       }
+      ]
+     },
+     "days": [
+      {
+       "at": "Sam 16",
+       "text": "Arrivée à 14 h 30. Marché de nuit."
+      },
+      {
+       "at": "Dim 17",
+       "text": "Si le vol est l'après-midi : Koh Klang le matin, à 5 minutes de barque. Les sacs restent à l'hôtel."
+      }
+     ],
+     "stays": [
+      {
+       "name": "Sweet Dreams Hometel",
+       "price": "25 €",
+       "note": "Krabi ville, 8,1/10 sur 725 avis, clim. Annulable jusqu'au 16 janvier.",
+       "url": "https://www.booking.com/hotel/th/sweet-dreams-hometel.html?aid=8132308&checkin=2027-01-16&checkout=2027-01-17&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-8904921f14feaee4"
+      }
+     ],
+     "isle": "koh-klang",
+     "img": "railay"
+    }
+   ],
+   "end": {
+    "name": "Vol pour Chiang Mai",
+    "when": "17",
+    "leg": {
+     "date": "2027-01-17",
+     "how": "vol direct AirAsia",
+     "leave": "À choisir",
+     "arrive": "2 h après",
+     "length": "environ 2 h",
+     "price": "dès 3 231 ฿ par personne",
+     "bags": {
+      "state": "En soute, en plus",
+      "text": "Le prix affiché est sans valise en soute. L'ajouter dès la réservation. Horaires contradictoires selon les sites : se fier à AirAsia."
+     },
+     "from": "Krabi",
+     "to": "Chiang Mai",
+     "link": "https://www.airasia.com/flights/en/gb/from-krabi-kbv-to-chiang-mai-cnx/"
+    }
+   },
+   "cost": {
+    "total": "1 450 à 1 570 €",
+    "lines": [
+     {
+      "t": "Les chambres",
+      "v": "554 à 591 €"
+     },
+     {
+      "t": "Les trajets",
+      "v": "457 à 496 €"
+     },
+     {
+      "t": "Les excursions et le scooter",
+      "v": "260 à 309 €",
+      "n": "Koh Hong, mangrove, grotte, Koh Kradan, calamar, îlots de Koh Lipe, 3 jours de scooter."
+     },
+     {
+      "t": "Le vol, sans valise en soute",
+      "v": "179 €"
+     }
+    ]
+   },
+   "pour": [
+    "Les cinq îles retenues, sans choisir.",
+    "Grotte le 10, mangrove le vendredi 8 : les bons jours aussi."
+   ],
+   "contre": [
+    "On refait le sac tous les deux jours à partir du 7.",
+    "Le bateau de Koh Libong à Koh Lipe a deux horaires qui se contredisent. S'il ne circule pas, tout se décale.",
+    "Aucun jour de secours contre le mauvais temps.",
+    "Koh Lipe est en vigilance renforcée. France Diplomatie demande d'y aller par la mer depuis Koh Lanta ou Krabi. Ici on embarque à Koh Mook : demander à l'assurance si elle couvre avant de payer."
+   ],
+   "opts": [
+    {
+     "name": "Enlever Koh Lanta",
+     "cost": "à recalculer",
+     "text": "Bateau direct de Koh Yao Noi à Koh Mook le 7, et deux nuits de plus à répartir. On retombe presque sur l'itinéraire plus lent."
+    }
+   ],
+   "legs": 6
+  }
+ ],
+ "foot": "Prix pour deux, sans les repas ni les petits taxis sur place. 1 € vaut environ 36 ฿. Horaires relevés en ligne le 2 janvier : à confirmer la veille de chaque bateau. Tracés approximatifs.",
+ "spots": {
+  "pn": [
+   "Phang Nga",
+   98.53,
+   8.44,
+   24,
+   2,
+   "start"
+  ],
+  "yn": [
+   "Koh Yao Noi",
+   98.61,
+   8.12,
+   -2,
+   -34,
+   "middle"
+  ],
+  "la": [
+   "Koh Lanta",
+   99.06,
+   7.56,
+   -28,
+   2,
+   "end"
+  ],
+  "mk": [
+   "Koh Mook",
+   99.3,
+   7.372,
+   28,
+   -4,
+   "start"
+  ],
+  "lb": [
+   "Koh Libong",
+   99.39,
+   7.245,
+   28,
+   4,
+   "start"
+  ],
+  "li": [
+   "Koh Lipe",
+   99.303,
+   6.488,
+   28,
+   4,
+   "start"
+  ],
+  "kb": [
+   "Krabi",
+   98.915,
+   8.075,
+   28,
+   0,
+   "start"
+  ],
+  "tr": [
+   "Trang",
+   99.606,
+   7.556,
+   0,
+   -34,
+   "middle"
+  ]
+ },
+ "ways": {
+  ">yn": [
+   [
+    98.6,
+    8.5
+   ],
+   [
+    98.62,
+    8.3
+   ]
+  ],
+  ">pn": [
+   [
+    98.53,
+    8.5
+   ]
+  ],
+  "pn-yn": [
+   [
+    98.55,
+    8.33
+   ],
+   [
+    98.64,
+    8.22
+   ]
+  ],
+  "yn-la": [
+   [
+    98.72,
+    7.99
+   ],
+   [
+    98.89,
+    7.84
+   ],
+   [
+    98.99,
+    7.68
+   ]
+  ],
+  "yn-mk": [
+   [
+    98.72,
+    7.99
+   ],
+   [
+    98.89,
+    7.84
+   ],
+   [
+    98.95,
+    7.6
+   ],
+   [
+    99.0,
+    7.45
+   ],
+   [
+    99.15,
+    7.4
+   ]
+  ],
+  "la-mk": [
+   [
+    98.99,
+    7.47
+   ],
+   [
+    99.13,
+    7.41
+   ]
+  ],
+  "mk-li": [
+   [
+    99.28,
+    7.25
+   ],
+   [
+    99.3,
+    6.9
+   ]
+  ],
+  "mk-lb": [
+   [
+    99.32,
+    7.29
+   ]
+  ],
+  "lb-tr": [
+   [
+    99.42,
+    7.33
+   ],
+   [
+    99.5,
+    7.45
+   ]
+  ],
+  "lb-li": [
+   [
+    99.31,
+    7.15
+   ],
+   [
+    99.3,
+    6.9
+   ]
+  ],
+  "li-kb": [
+   [
+    99.16,
+    6.9
+   ],
+   [
+    98.93,
+    7.4
+   ],
+   [
+    98.86,
+    7.75
+   ],
+   [
+    98.88,
+    7.95
+   ]
+  ]
+ }
+}

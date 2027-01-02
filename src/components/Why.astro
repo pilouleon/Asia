@@ -1,0 +1,25 @@
+---
+/** Ce qu'est l'île, puis pourquoi on la garde ou pas. */
+interface Props { x: any }
+const { x } = Astro.props;
+const w = x.why;
+---
+<h5 class="mt-5 text-lg font-semibold">L'île</h5>
+{x.isle.map((t: string) => <p class="mt-1.5">{t}</p>)}
+{x.facts?.length > 0 && (
+  <dl class="mt-3 divide-y divide-base-300 border-y border-base-300 text-base">
+    {x.facts.map(([t, v]: string[]) => <div class="flex justify-between gap-4 py-1.5"><dt class="text-muted">{t}</dt><dd class="text-right">{v}</dd></div>)}
+  </dl>
+)}
+<h5 class="mt-6 text-lg font-semibold">Pourquoi ce choix</h5>
+<p class="mt-1.5">{w.choix}</p>
+{w.pour && (
+  <div class="isl-why mt-3 text-base">
+    <p class="label text-sm text-muted">Pour</p>
+    <ul>{w.pour.map((t: string) => <li class="is-pour">{t}</li>)}</ul>
+    <p class="label mt-3 text-sm text-muted">Contre</p>
+    <ul>{w.contre.map((t: string) => <li class="is-contre">{t}</li>)}</ul>
+  </div>
+)}
+{w.vs && <p class="mt-3 text-base"><strong class="font-semibold">Face aux autres.</strong> {w.vs}</p>}
+{w.doute && <p class="mt-3 text-base"><strong class="font-semibold">Pas vérifié.</strong> {w.doute}</p>}

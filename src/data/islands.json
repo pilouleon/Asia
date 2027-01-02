@@ -1,6 +1,6 @@
 {
  "title": "Les îles du Sud : où dormir, où juste passer",
- "lead": "Quatre îles où dormir, toutes reliées entre elles par bateau. Le reste se fait en excursion depuis ces quatre-là. Aucune date ici : on choisit d'abord les îles.",
+ "lead": "Quatre îles où dormir, toutes reliées entre elles par bateau. Le reste se fait en excursion depuis ces quatre-là. Ouvrez une fiche : on y explique ce qu'est l'île, puis pourquoi on la garde ou pas, avec ce qui pèse contre elle.",
  "answers": [
   {
    "q": "Koh Yao Noi",
@@ -146,7 +146,7 @@
      "text": "À marée basse, un banc de sable relie la plage de Tha Khao à l'îlot. Repartir avant que l'eau remonte."
     }
    ],
-   "bad": "À marée basse, la mer se retire sur environ 200 mètres de vase et de rochers. On nage autour de la marée haute. Presque rien le soir, peu d'alcool, peu de distributeurs : prendre du liquide.",
+   "bad": "Du 4 au 7 janvier, ces trois chambres sont complètes : celles qui restent sont dans les itinéraires du 4 au 17. À marée basse, la mer se retire sur environ 200 mètres de vase et de rochers. On nage autour de la marée haute. Presque rien le soir, peu d'alcool, peu de distributeurs : prendre du liquide.",
    "go": "De Khao Sok, van puis bateau, environ 5 h. Dernier départ vers 12 h 45. De Krabi, bateau de 20 min depuis Ao Thalane. Vers Koh Lanta, speedboat direct en 2 h.",
    "stays": [
     {
@@ -180,8 +180,56 @@
     {
      "name": "Topologica",
      "url": "https://topologica.co/local-guides/thailand/koh-yao-islands-muslim-fishing-villages-guide"
+    },
+    {
+     "name": "Wikivoyage",
+     "url": "https://en.wikivoyage.org/wiki/Ko_Yao"
+    },
+    {
+     "name": "Bangkok Post",
+     "url": "https://www.bangkokpost.com/life/social-and-lifestyle/1604482/going-green"
+    },
+    {
+     "name": "UICN",
+     "url": "https://iucn.org/sites/default/files/content/documents/2018/ky_cbt_guidebook_final_262017final5.pdf"
+    },
+    {
+     "name": "Yao Noi ou Yao Yai",
+     "url": "https://explorertom.com/en/koh-yao-noi-or-koh-yao-yai/"
     }
-   ]
+   ],
+   "isle": [
+    "Koh Yao Noi veut dire « la petite île longue ». Elle est au milieu de la baie de Phang Nga, entre Phuket et Krabi, avec sa grande sœur Koh Yao Yai juste au sud. Les familles sont venues de la région de Trang et de Satun aux 17e et 18e siècles, et leur dialecte garde des mots malais.",
+    "Son histoire explique son calme. Les pêcheurs se sont unis contre les chalutiers qui vidaient la baie, puis ont monté dans les années 1990 un club de tourisme chez l'habitant. Le village a gardé la main : pas de grande station, pas de rue de bars."
+   ],
+   "facts": [
+    [
+     "Habitants",
+     "environ 3 500"
+    ],
+    [
+     "On y vit de",
+     "pêche, hévéas, un peu de riz"
+    ],
+    [
+     "Musulmans",
+     "9 habitants sur 10"
+    ]
+   ],
+   "why": {
+    "pour": [
+     "C'est l'île habitée la plus facile à rejoindre depuis Khao Sok : van puis bateau, sans passer par une ville.",
+     "Les villages, les rizières et les calaos sont là tous les jours. Ce n'est pas une attraction montée pour les visiteurs.",
+     "Koh Hong est juste en face. On y va sans partir d'Ao Nang, d'où viennent les speedboats."
+    ],
+    "contre": [
+     "Quatre sources disent la même chose : à marée basse, la mer découvre 200 mètres de vase et de rochers.",
+     "Très peu de chambres à petit prix près de la plage."
+    ],
+    "vs": "Koh Yao Yai a de meilleures plages, mais tout y est éloigné et rien n'ouvre le soir. Koh Libong est encore plus authentique, mais sans rien d'aussi beau que Koh Hong à côté.",
+    "choix": "On pouvait y aller à la journée pour environ 1 500 ฿ à deux. Mais le dernier bateau part vers 17 h : on manquerait le matin et le soir, qui sont justement ce qu'on vient chercher. Donc on y dort.",
+    "doute": "Le prix de la nuit chez les pêcheurs vient d'une seule source. Le tarif d'un bateau privé vers les lagons n'a pas été trouvé."
+   }
   },
   {
    "id": "koh-lanta",
@@ -260,8 +308,57 @@
     {
      "name": "Visit Thailand Today",
      "url": "https://www.visitthailandtoday.com/guides/things-to-do-in-koh-lanta"
+    },
+    {
+     "name": "The Nation",
+     "url": "https://www.nationthailand.com/life/30255953"
+    },
+    {
+     "name": "Ocean Magazine",
+     "url": "https://oceanmagazine.com.au/patch-of-heaven"
+    },
+    {
+     "name": "La vieille ville",
+     "url": "https://www.visitthailandtoday.com/guides/lanta-old-town-guide"
+    },
+    {
+     "name": "La mangrove",
+     "url": "https://www.thaiholidayguide.com/attraction/thung-yee-peng-mangrove-forest/"
     }
-   ]
+   ],
+   "isle": [
+    "Les Urak Lawoi, un peuple de marins, sont les plus anciens habitants connus. Leur village est devenu un port : les bateaux chinois et arabes y faisaient escale entre Phuket, Penang et Singapour. Des marchands chinois s'y sont installés à la fin du 19e siècle et ont bâti les maisons en bois sur pilotis qu'on voit encore.",
+    "Avec les voitures et le ferry, le port a déménagé au nord, à Saladan. La vieille ville s'est endormie, et c'est ce qui l'a sauvée. Aujourd'hui, l'est est habité par des Chinois, des musulmans et des Urak Lawoi. L'ouest, c'est les plages et les hôtels."
+   ],
+   "facts": [
+    [
+     "Longueur",
+     "plus de 30 km"
+    ],
+    [
+     "Premiers habitants",
+     "les Urak Lawoi"
+    ],
+    [
+     "Maisons de la vieille ville",
+     "plus de 100 ans"
+    ]
+   ],
+   "why": {
+    "pour": [
+     "Trois cultures sur quelques kilomètres, et une vraie vieille ville où dormir pour 21 à 41 €.",
+     "La mangrove à la rame au lever du soleil, avec les gens du village.",
+     "Le carrefour des bateaux : Koh Yao Noi, Koh Mook, Koh Lipe et Krabi en direct."
+    ],
+    "contre": [
+     "Les plages sont agréables, pas paradisiaques. Celles de Koh Mook et Koh Kradan sont plus belles.",
+     "Le nord est très touristique.",
+     "Sans scooter, on ne voit rien."
+    ],
+    "vs": "Koh Jum ressemble à Koh Lanta avant le tourisme, mais sans la vieille ville, sans la mangrove et avec moins de bateaux. Si vous cherchez surtout le silence, c'est elle qu'il faut prendre à la place.",
+    "choix": "Vous vouliez y dormir, et la côte est le mérite. Mais les excursions les plus vendues depuis Lanta (grotte d'Émeraude, Koh Kradan) se font mieux et moins cher depuis Koh Mook. D'où 2 ou 3 nuits, pas 5.",
+    "doute": "Aucun récit récent et détaillé d'une nuit dans la vieille ville. L'appel à la prière y réveille tôt."
+   }
   },
   {
    "id": "koh-mook",
@@ -345,8 +442,54 @@
     {
      "name": "Thai Holiday Guide",
      "url": "https://www.thaiholidayguide.com/attraction/ko-muk-and-tham-morakot/"
+    },
+    {
+     "name": "Thai Island Quest",
+     "url": "https://thaiislandquest.substack.com/p/ko-mook-the-island-that-turned-me"
+    },
+    {
+     "name": "Bangkok Post",
+     "url": "https://bangkokpost.com/life/social-and-lifestyle/1555962/island-of-unspoilt-charm"
+    },
+    {
+     "name": "North Abroad",
+     "url": "https://northabroad.com/koh-mook-travel-guide/"
     }
-   ]
+   ],
+   "isle": [
+    "« Muk » veut dire perle. C'est un village musulman de pêcheurs, avec son école et son dispensaire. La plupart des maisons sont sur pilotis, et la mer passe dessous à marée haute. À l'ouest, des falaises de calcaire tombent dans l'eau. C'est là que s'ouvre la grotte.",
+    "Le tourisme est arrivé dans les années 1990, avec quelques familles qui louaient des cabanes, et il est resté à cette échelle. David Luekens, qui écrit sur les îles thaïes depuis 2011, dit que c'est celle qui lui reste la plus chère, d'abord pour ses habitants."
+   ],
+   "facts": [
+    [
+     "Taille",
+     "environ 8 km²"
+    ],
+    [
+     "On y vit de",
+     "pêche, hévéas, cocotiers"
+    ],
+    [
+     "Supérettes 7-Eleven",
+     "aucune"
+    ]
+   ],
+   "why": {
+    "pour": [
+     "La seule île de la zone qui a tout à la fois : un vrai village, deux belles plages et une aventure.",
+     "On dort à côté de la grotte, donc on peut y être avant les tours. Impossible depuis Koh Lanta.",
+     "Koh Kradan à 30 minutes, sans payer 167 € la nuit.",
+     "Chambres privées entre 25 et 45 €."
+    ],
+    "contre": [
+     "Des déchets, et du plastique brûlé le soir, racontés par un voyageur en décembre 2026.",
+     "Une partie du village est pauvre, et le contraste avec les visiteurs se voit.",
+     "Le quai est plein de monde à midi."
+    ],
+    "vs": "Koh Ngai est jolie mais n'a que des hôtels. Koh Kradan a le plus beau sable mais pas de village. Koh Libong a le village mais pas la plage.",
+    "choix": "C'est l'étape dont on est le plus sûr. On lui donne 3 nuits et pas 2 : la grotte dépend de la mer, et il faut un matin de secours.",
+    "doute": "Aucune source ne dit si l'entrée de la grotte est permise avant 8 h 30. Et un prix de bateau vers Kradan ne précise pas s'il compte le retour."
+   }
   },
   {
    "id": "koh-lipe",
@@ -412,8 +555,58 @@
     {
      "name": "France Diplomatie",
      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/thailande/conseils-aux-voyageurs-securite"
+    },
+    {
+     "name": "Histoire des Urak Lawoi",
+     "url": "https://thaiislandquest.substack.com/p/the-urak-lawoi-people-of-the-butang"
+    },
+    {
+     "name": "Bangkok Post",
+     "url": "https://www.bangkokpost.com/opinion/opinion/2461802/koh-lipe-villagers-suffer-paradise-lost"
+    },
+    {
+     "name": "Nomadic Matt",
+     "url": "https://www.nomadicmatt.com/travel-blogs/dont-visit-ko-lipe/"
+    },
+    {
+     "name": "Khaosod, la crise de l’eau",
+     "url": "https://www.khaosodenglish.com/news/2026/02/24/ko-lipe-water-crisis-prompts-ombudsman-led-review/"
     }
-   ]
+   ],
+   "isle": [
+    "Le nom vient de l'urak lawoi « nipih », plat. Vers 1910, le gouverneur de Satun y fait venir de Koh Lanta des familles urak lawoi menées par Toh Kiri. Ce n'était pas qu'un cadeau : avec des habitants sur place, le Siam pouvait dire aux Britanniques que l'archipel était à lui.",
+    "En 1974, tout l'archipel devient parc national, sans leur avis. Dans les années 1980, on les force à quitter les autres îles pour Lipe. Puis les hôtels arrivent, et les litiges sur la terre durent encore. Derrière les boutiques, c'est toujours chez eux."
+   ],
+   "facts": [
+    [
+     "Taille",
+     "environ 3 km²"
+    ],
+    [
+     "Urak Lawoi",
+     "environ 900"
+    ],
+    [
+     "Visiteurs",
+     "150 000 à 200 000 par an"
+    ]
+   ],
+   "why": {
+    "pour": [
+     "L'eau est parmi les plus belles du pays, toutes les sources le disent.",
+     "Autour, des îles vides : Koh Adang à dix minutes, puis Koh Rawi et les galets noirs de Koh Hin Ngam.",
+     "Le parcours est logique : c'est le bout de la ligne de bateau."
+    ],
+    "contre": [
+     "Nomadic Matt, revenu en février 2026 après 19 ans, décrit du béton, des chantiers et du corail qui meurt. Son article conseille de ne pas y aller.",
+     "10 à 11 tonnes de déchets par jour, et les puits du village s'assèchent.",
+     "Chambres deux fois plus chères qu'à Koh Lanta.",
+     "Il faut 6 h de bateau pour revenir à Krabi."
+    ],
+    "vs": "Pour une plage de carte postale, Koh Kradan suffit. Pour une île simple avec la même mer, Koh Bulon Leh serait mieux, mais sa zone pose problème.",
+    "choix": "Vous vouliez la garder, et la mer la justifie. On y dort parce que la journée est impossible : le premier bateau arrive à 13 h 30, et le dernier repart à 12 h. Mais c'est l'île la plus facile à enlever, d'où une proposition sans elle.",
+    "doute": "Est-ce que l'assurance couvre ? France Diplomatie met Lipe en vigilance renforcée et demande d'y aller par la mer, de Koh Lanta ou de Krabi."
+   }
   }
  ],
  "maybe_title": "Une nuit ou deux, si on a le temps",
@@ -473,7 +666,53 @@
      "price": "26 € la nuit",
      "note": "9,1/10, 28 avis. Côté village, petit-déjeuner compris."
     }
-   ]
+   ],
+   "src": [
+    {
+     "name": "Mongabay",
+     "url": "https://news.mongabay.com/2026/05/thai-island-community-rallies-to-protect-beloved-dugongs-revive-declining-seagrass/"
+    },
+    {
+     "name": "The Lost Passport",
+     "url": "https://www.thelostpassport.com/koh-libong-thailand/"
+    },
+    {
+     "name": "Khaosod",
+     "url": "https://www.khaosodenglish.com/life/2026/12/15/cyanobacteria-found-among-trang-seagrass-raises-concerns-for-dugongs/"
+    }
+   ],
+   "isle": [
+    "La plus grande île de la province de Trang, et l'une des moins visitées. Huit villages musulmans de pêcheurs, des hévéas, des mangroves, et autour de l'île de grands herbiers marins. C'est ce que mangent les dugongs, de gros mammifères marins très doux.",
+    "Les habitants les protègent eux-mêmes, avec des volontaires. Mais l'herbier a beaucoup reculé : 194 dugongs comptés dans la région en 2023, au moins 72 en 2026."
+   ],
+   "facts": [
+    [
+     "Taille",
+     "33 à 35 km²"
+    ],
+    [
+     "Habitants",
+     "3 000 à 3 500"
+    ],
+    [
+     "Villages",
+     "huit"
+    ]
+   ],
+   "why": {
+    "pour": [
+     "La plus vivante des îles faciles d'accès.",
+     "25 € la nuit, petit-déjeuner compris, chez des gens de l'île.",
+     "Sur la ligne de bateau, entre Koh Mook et Koh Lipe."
+    ],
+    "contre": [
+     "Plages moyennes, avec du plastique et des cailloux.",
+     "Un pêcheur dit voir rarement des dugongs : il ne faut pas venir que pour eux."
+    ],
+    "vs": "Elle joue le même rôle que Koh Yao Noi, qui a en plus les rizières, les calaos et Koh Hong.",
+    "choix": "On l'a mise en option parce que Koh Yao Noi est déjà dans le voyage. Si vous enlevez Koh Lipe, c'est elle qui prend la place.",
+    "doute": "Deux horaires différents pour le bateau vers Koh Lipe : 9 h 30 ou 12 h 30. À confirmer avant de payer."
+   }
   },
   {
    "id": "koh-bulon",
@@ -520,7 +759,51 @@
      "price": "62 € la nuit",
      "note": "8,5/10, 136 avis. Bungalow vue mer, ventilateur."
     }
-   ]
+   ],
+   "src": [
+    {
+     "name": "The Happy Jetlagger",
+     "url": "https://thehappyjetlagger.com/en/koh-bulone/"
+    },
+    {
+     "name": "Places of Juma",
+     "url": "https://www.placesofjuma.com/koh-bulon-lae/"
+    },
+    {
+     "name": "France Diplomatie",
+     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/thailande/conseils-aux-voyageurs-securite"
+    }
+   ],
+   "isle": [
+    "Une petite île qu'on traverse à pied. Sa grande plage porte le nom de l'école du village, School Beach. Un hameau de pêcheurs, et quelques bungalows tenus par des familles. Des habitués réservent d'une année sur l'autre."
+   ],
+   "facts": [
+    [
+     "Routes",
+     "aucune"
+    ],
+    [
+     "Électricité",
+     "souvent de 18 h au matin"
+    ],
+    [
+     "Distributeur",
+     "aucun"
+    ]
+   ],
+   "why": {
+    "pour": [
+     "Une vraie belle plage et un vrai village, les deux à la fois.",
+     "Le bateau entre Koh Mook et Koh Lipe s'y arrête."
+    ],
+    "contre": [
+     "La province de Satun est déconseillée, et l'exception officielle ne nomme que Koh Lipe et Tarutao.",
+     "Presque rien à faire, et très peu de chambres."
+    ],
+    "vs": "Plus belle que Koh Libong pour la plage. Mais Koh Mook offre déjà le village et la plage, avec la grotte en plus.",
+    "choix": "Ce qui la met en option, c'est l'assurance, pas l'île. Si l'assureur dit oui par écrit, elle passe devant Koh Libong.",
+    "doute": "La position exacte de France Diplomatie : Koh Bulon n'est citée nulle part."
+   }
   },
   {
    "id": "koh-jum",
@@ -576,7 +859,52 @@
      "price": "46 € la nuit",
      "note": "8,9/10, 251 avis. Grand bungalow, clim."
     }
-   ]
+   ],
+   "src": [
+    {
+     "name": "Visit Thailand Today",
+     "url": "https://www.visitthailandtoday.com/guides/koh-jum-guide"
+    },
+    {
+     "name": "North Abroad",
+     "url": "https://northabroad.com/koh-jum-travel-guide/"
+    },
+    {
+     "name": "Wikivoyage",
+     "url": "https://en.wikivoyage.org/wiki/Ko_Jum"
+    }
+   ],
+   "isle": [
+    "Le sud de l'île s'appelle Koh Jum et le nord Koh Pu, et chaque village tient à son nom. Tout vient de quinze familles arrivées de l'île voisine dans les années 1930 : elles ont apporté le nom avec elles. On y vit de la pêche et des hévéas. Une vingtaine de petits hébergements se partagent la côte ouest."
+   ],
+   "facts": [
+    [
+     "Habitants",
+     "environ 1 500"
+    ],
+    [
+     "Villages",
+     "trois"
+    ],
+    [
+     "Deux noms",
+     "Jum au sud, Pu au nord"
+    ]
+   ],
+   "why": {
+    "pour": [
+     "De longues plages presque vides et des bars en bois flotté.",
+     "Deux guides de décembre 2026 en disent du bien."
+    ],
+    "contre": [
+     "À marée basse, rochers et oursins.",
+     "Eau moins claire qu'à Koh Kradan ou Koh Lipe.",
+     "Une seule nuit ne sert à rien : on la passe en bateau."
+    ],
+    "vs": "La tranquillité d'un côté, la vieille ville et la mangrove de Koh Lanta de l'autre.",
+    "choix": "Elle fait double emploi avec Koh Lanta, et vous vouliez dormir à Lanta.",
+    "doute": "Un distributeur, ou aucun : les sources se contredisent."
+   }
   },
   {
    "id": "koh-adang",
@@ -612,11 +940,55 @@
     }
    ],
    "bad": "Un seul petit restaurant, pas de distributeur, des singes qui volent la nourriture. À éviter si le vent se lève.",
-   "go": "Longtail depuis Koh Lipe, 100 ฿ par personne et par trajet. Fixer l'heure du retour avant de partir."
+   "go": "Longtail depuis Koh Lipe, 100 ฿ par personne et par trajet. Fixer l'heure du retour avant de partir.",
+   "src": [
+    {
+     "name": "Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Ko_Adang"
+    },
+    {
+     "name": "Koh Lipe Island",
+     "url": "https://www.kohlipeisland.org/koh-adang/"
+    },
+    {
+     "name": "Thai National Parks",
+     "url": "https://www.thainationalparks.com/tarutao-national-marine-park"
+    }
+   ],
+   "isle": [
+    "Une montagne couverte de jungle, dans le parc national, en face de Koh Lipe. Les Urak Lawoi y vivaient avant d'être déplacés à Lipe dans les années 1980. Les pirates de Tarutao auraient guetté les navires depuis la falaise de Chado."
+   ],
+   "facts": [
+    [
+     "Taille",
+     "6 km sur 5"
+    ],
+    [
+     "Point haut",
+     "690 m"
+    ],
+    [
+     "Hôtels",
+     "aucun ouvert"
+    ]
+   ],
+   "why": {
+    "pour": [
+     "Le contraire de Koh Lipe, à dix minutes.",
+     "La nuit la moins chère de tout le voyage : 11 à 20 € la tente."
+    ],
+    "contre": [
+     "Aucun confort, et un restaurant qui ferme l'après-midi.",
+     "Sous une tente, le vent compte double."
+    ],
+    "vs": "La montée à la falaise se fait aussi à la journée depuis Koh Lipe.",
+    "choix": "Une belle aventure, mais elle demande de la météo. On garde la falaise en excursion et la tente en option.",
+    "doute": "Les côtes nord et est étaient fermées jusqu'au 31 décembre 2026. La réouverture n'est pas confirmée : demander à Koh Lipe."
+   }
   }
  ],
  "day_title": "En excursion, sans y dormir",
- "day_lead": "Prix pour deux. L'île de départ compte : c'est elle qui permet d'arriver avant la foule.",
+ "day_lead": "Prix pour deux. L'île de départ compte : c'est elle qui permet d'arriver avant la foule. Touchez une île pour comprendre le choix.",
  "day": [
   {
    "id": "koh-kradan",
@@ -625,7 +997,35 @@
    "lon": 99.2556,
    "from": "Depuis Koh Mook, 30 à 50 min",
    "cost": "28 à 39 €\n1 000 à 1 400 ฿",
-   "text": "La plus belle plage de la zone. Aucun village, et 167 € la nuit sur Booking à la mi-janvier. Le récif devant la plage est fermé : on nage entre le sable et les bouées."
+   "text": "La plus belle plage de la zone. Aucun village, et 167 € la nuit sur Booking à la mi-janvier. Le récif devant la plage est fermé : on nage entre le sable et les bouées.",
+   "src": [
+    {
+     "name": "North Abroad",
+     "url": "https://northabroad.com/koh-kradan-travel-guide/"
+    },
+    {
+     "name": "Thai Holiday Guide",
+     "url": "https://www.thaiholidayguide.com/visit/koh-kradan/"
+    },
+    {
+     "name": "Visit Thailand Today",
+     "url": "https://www.visitthailandtoday.com/guides/koh-kradan-guide"
+    }
+   ],
+   "isle": [
+    "Une bande de sable de 2 km face aux falaises, dans un parc national. Ni village, ni route : quelques hôtels, et la jungle derrière. Un classement de 2023 en a fait la plus belle plage du monde, ce que des voyageurs contestent."
+   ],
+   "facts": [],
+   "why": {
+    "pour": [
+     "Le plus beau sable et la plus belle eau des îles de Trang."
+    ],
+    "contre": [
+     "Le récif devant la plage est fermé depuis mai 2024 : 70 % du corail avait blanchi.",
+     "Tous les bateaux arrivent à la même heure."
+    ],
+    "choix": "Y dormir coûte 167 € la nuit à nos dates, pour une île sans habitants. Depuis Koh Mook, on a la même plage pour le prix du bateau."
+   }
   },
   {
    "id": "koh-hong",
@@ -634,7 +1034,33 @@
    "lon": 98.677,
    "from": "Depuis Koh Yao Noi, tôt le matin",
    "cost": "55 à 83 €\n2 000 à 3 000 ฿",
-   "text": "Lagon fermé, sable blanc et belvédère. Prix estimé en groupe, avec le parc. En milieu de matinée, les speedboats d'Ao Nang arrivent."
+   "text": "Lagon fermé, sable blanc et belvédère. Prix estimé en groupe, avec le parc. En milieu de matinée, les speedboats d'Ao Nang arrivent.",
+   "src": [
+    {
+     "name": "Explorer Tom",
+     "url": "https://explorertom.com/en/koh-yao-noi-thailand/"
+    },
+    {
+     "name": "Visit Thailand Today",
+     "url": "https://www.visitthailandtoday.com/guides/things-to-do-in-krabi"
+    }
+   ],
+   "isle": [
+    "« Hong » veut dire chambre : au milieu de l'île, les falaises ferment un lagon où l'on entre en bateau à marée haute. Devant, deux plages de sable blanc. Personne n'y habite, c'est un parc national."
+   ],
+   "facts": [],
+   "why": {
+    "pour": [
+     "La seule vraie plage de paradis près de Koh Yao Noi.",
+     "Le lagon et le belvédère font une vraie sortie, pas juste une baignade."
+    ],
+    "contre": [
+     "En milieu de matinée, les speedboats d'Ao Nang arrivent ensemble.",
+     "300 ฿ de parc par personne."
+    ],
+    "choix": "On y va de Koh Yao Noi, tôt. Les 5 et 6 janvier, la mer est haute vers 9 h 40 et 10 h 15 : c'est le bon moment pour le lagon.",
+    "doute": "Le prix de groupe connu (650 ฿ par personne) date de 2024."
+   }
   },
   {
    "id": "koh-rok",
@@ -643,7 +1069,32 @@
    "lon": 99.066,
    "from": "Depuis Koh Lanta, à la journée",
    "cost": "110 à 144 €\n4 000 à 5 200 ฿",
-   "text": "L'eau la plus claire au large de Koh Lanta. Demander si le parc est compris. Si on va aussi à Koh Lipe, on peut s'en passer."
+   "text": "L'eau la plus claire au large de Koh Lanta. Demander si le parc est compris. Si on va aussi à Koh Lipe, on peut s'en passer.",
+   "src": [
+    {
+     "name": "Thai National Parks",
+     "url": "https://www.thainationalparks.com/mu-ko-lanta-national-park"
+    },
+    {
+     "name": "Visit Thailand Today",
+     "url": "https://www.visitthailandtoday.com/guides/things-to-do-in-koh-lanta"
+    }
+   ],
+   "isle": [
+    "Deux îles jumelles et inhabitées en pleine mer, séparées par un chenal turquoise, et cinq rochers un peu plus loin, Koh Haa. On y vient pour mettre la tête sous l'eau."
+   ],
+   "facts": [],
+   "why": {
+    "pour": [
+     "L'eau la plus claire qu'on puisse atteindre depuis Koh Lanta."
+    ],
+    "contre": [
+     "La sortie la plus chère de la liste, dans un bateau plein.",
+     "Annulée dès que la mer est formée."
+    ],
+    "choix": "Les îlots de Koh Lipe montrent la même chose pour moitié moins. On ne la conseille que dans l'itinéraire sans Koh Lipe.",
+    "doute": "L'entrée du parc : 200 ou 400 ฿ selon la source."
+   }
   },
   {
    "id": "rawi",
@@ -652,7 +1103,32 @@
    "lon": 99.24,
    "from": "Depuis Koh Lipe, en longtail",
    "cost": "61 €\n2 200 ฿",
-   "text": "La plage blanche sans hôtel et la plage de galets noirs. Il est interdit d'emporter une pierre."
+   "text": "La plage blanche sans hôtel et la plage de galets noirs. Il est interdit d'emporter une pierre.",
+   "src": [
+    {
+     "name": "Koh Rawi",
+     "url": "https://www.thaiholidayguide.com/attraction/ko-rawi/"
+    },
+    {
+     "name": "Koh Hin Ngam",
+     "url": "https://www.thaiholidayguide.com/attraction/ko-hin-ngam/"
+    }
+   ],
+   "isle": [
+    "Koh Rawi est une grande île de jungle sans hôtel, avec une plage blanche. Koh Hin Ngam est un tas de galets noirs et lisses, polis par les vagues. Une légende promet le malheur à qui en emporte un, et le parc l'interdit."
+   ],
+   "facts": [],
+   "why": {
+    "pour": [
+     "C'est la vraie raison d'aller jusqu'à Koh Lipe."
+    ],
+    "contre": [
+     "Corail abîmé par endroits.",
+     "Beaucoup de bateaux aux mêmes heures."
+    ],
+    "choix": "En longtail privé plutôt qu'en groupe : on choisit l'ordre des arrêts, et on paie directement un capitaine de l'île.",
+    "doute": "Prix lus chez des revendeurs. À demander sur la plage."
+   }
   },
   {
    "id": "phanak",
@@ -661,7 +1137,32 @@
    "lon": 98.49,
    "from": "Depuis Koh Yao Noi, en kayak",
    "cost": "44 à 66 €\n1 600 à 2 400 ฿",
-   "text": "On passe sous la roche par un tunnel et on ressort dans un lagon à ciel ouvert. Vérifier que Koh Phanak est au programme, et pas seulement James Bond."
+   "text": "On passe sous la roche par un tunnel et on ressort dans un lagon à ciel ouvert. Vérifier que Koh Phanak est au programme, et pas seulement James Bond.",
+   "src": [
+    {
+     "name": "La baie de Phang Nga",
+     "url": "https://www.visitthailandtoday.com/guides/phang-nga-bay-guide"
+    },
+    {
+     "name": "Topologica",
+     "url": "https://topologica.co/local-guides/thailand/koh-yao-islands-muslim-fishing-villages-guide"
+    }
+   ],
+   "isle": [
+    "La baie de Phang Nga compte des dizaines de pitons creux. Dans certains, l'eau a percé un tunnel : on s'y glisse couché dans un kayak, et on ressort au fond d'un puits de jungle. Koh Phanak est le plus connu pour cela."
+   ],
+   "facts": [],
+   "why": {
+    "pour": [
+     "L'une des expériences les plus étranges du voyage, et sur la route."
+    ],
+    "contre": [
+     "Les tours y ajoutent l'îlot de James Bond, bondé de 10 h à 14 h.",
+     "L'eau de la baie est verte et trouble."
+    ],
+    "choix": "À faire si vous avez une journée de plus à Koh Yao Noi. Sinon, la grotte de Koh Mook donne une émotion proche.",
+    "doute": "Aucun tarif trouvé pour un bateau privé depuis Koh Yao Noi."
+   }
   },
   {
    "id": "koh-yao-yai",
@@ -670,7 +1171,31 @@
    "lon": 98.585,
    "from": "Depuis Koh Yao Noi, 10 à 15 min",
    "cost": "18 à 23 €\n650 à 850 ฿",
-   "text": "La grande sœur, encore plus vide. Plage de Loh Pared et banc de sable de Laem Haad. Bateaux et scooter compris."
+   "text": "La grande sœur, encore plus vide. Plage de Loh Pared et banc de sable de Laem Haad. Bateaux et scooter compris.",
+   "src": [
+    {
+     "name": "Yao Noi ou Yao Yai",
+     "url": "https://explorertom.com/en/koh-yao-noi-or-koh-yao-yai/"
+    },
+    {
+     "name": "Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Ko_Yao_Yai"
+    }
+   ],
+   "isle": [
+    "La « grande île longue », bien plus grande que Koh Yao Noi et moins équipée. Une légende dit que deux serpents de mer, en se battant, ont coupé l'île en deux. Hévéas, villages musulmans et longues routes vides."
+   ],
+   "facts": [],
+   "why": {
+    "pour": [
+     "De meilleures plages que Koh Yao Noi, presque sans personne."
+    ],
+    "contre": [
+     "Tout est loin, et presque rien n'ouvre le soir.",
+     "Les petits prix sur Booking sont des lits en dortoir."
+    ],
+    "choix": "Une belle journée en scooter. Y dormir vous isolerait des villages et des bateaux. Évitez le bain des éléphants proposé sur l'île."
+   }
   },
   {
    "id": "railay",
@@ -679,7 +1204,26 @@
    "lon": 98.838,
    "from": "Depuis Ao Nang, 15 min",
    "cost": "11 €\n400 ฿",
-   "text": "Superbe et très fréquenté. Premier bateau vers 8 h, puis à pied jusqu'à Phra Nang."
+   "text": "Superbe et très fréquenté. Premier bateau vers 8 h, puis à pied jusqu'à Phra Nang.",
+   "src": [
+    {
+     "name": "Visit Thailand Today",
+     "url": "https://www.visitthailandtoday.com/guides/things-to-do-in-ao-nang"
+    }
+   ],
+   "isle": [
+    "Une presqu'île coupée du continent par des falaises : on n'y arrive qu'en bateau. À l'ouest, une plage superbe. À l'est, de la vase et des mangroves. Au bout, la grotte de Phra Nang, où les pêcheurs déposent des offrandes."
+   ],
+   "facts": [],
+   "why": {
+    "pour": [
+     "Décor exceptionnel pour 400 ฿ à deux."
+    ],
+    "contre": [
+     "Très fréquenté, et des prix de station balnéaire."
+    ],
+    "choix": "C'est ce que Krabi a de mieux, mais une matinée suffit. Cela ne justifie pas des nuits à Ao Nang."
+   }
   },
   {
    "id": "koh-klang",
@@ -688,7 +1232,32 @@
    "lon": 98.9,
    "from": "Depuis Krabi ville, une demi-journée",
    "cost": "10 à 11 €\n350 à 400 ฿",
-   "text": "L'île des rizières, à 5 minutes de la ville : side-car, riz et batik. Pas de plage."
+   "text": "L'île des rizières, à 5 minutes de la ville : side-car, riz et batik. Pas de plage.",
+   "src": [
+    {
+     "name": "The Blond Travels",
+     "url": "https://www.theblondtravels.com/koh-klang-krabis-little-secret/"
+    },
+    {
+     "name": "Thailandee",
+     "url": "https://www.thailandee.com/en/visit-thailand/ban-koh-klang-community-krabi-537"
+    }
+   ],
+   "isle": [
+    "Une île de mangroves et de rizières juste en face de Krabi ville, avec trois villages musulmans. On y cultive le riz Sangyod, rouge, et on y peint du batik."
+   ],
+   "facts": [],
+   "why": {
+    "pour": [
+     "Presque gratuit, et aucun tour organisé nécessaire."
+    ],
+    "contre": [
+     "Pas de plage, peu d'anglais, chaleur à midi.",
+     "Les rizières sont sans doute déjà moissonnées en janvier."
+    ],
+    "choix": "Le meilleur usage d'une demi-journée à Krabi ville, avant un avion.",
+    "doute": "Les prix publiés datent de 2017 à 2020. Prévoir plus."
+   }
   },
   {
    "id": "koh-por",
@@ -697,7 +1266,27 @@
    "lon": 99.13,
    "from": "Depuis la vieille ville de Koh Lanta",
    "cost": "À négocier",
-   "text": "Un village de pêcheurs à quelques minutes du quai. Demander un longtail sur place avant de payer un tour."
+   "text": "Un village de pêcheurs à quelques minutes du quai. Demander un longtail sur place avant de payer un tour.",
+   "src": [
+    {
+     "name": "Bangkok Post",
+     "url": "https://www.bangkokpost.com/travel/2018319/orange-skiesand-verdant-dreams"
+    }
+   ],
+   "isle": [
+    "Un îlot de pêcheurs que l'on voit depuis les pontons de la vieille ville de Koh Lanta."
+   ],
+   "facts": [],
+   "why": {
+    "pour": [
+     "À quelques minutes, et aucun tour n'y va en masse."
+    ],
+    "contre": [
+     "Pas de plage signalée, aucun prix publié."
+    ],
+    "choix": "Seulement par curiosité, si vous dormez dans la vieille ville.",
+    "doute": "L'île la moins documentée de la liste : un article ancien du Bangkok Post, et c'est à peu près tout."
+   }
   },
   {
    "id": "koh-ngai",
@@ -706,50 +1295,224 @@
    "lon": 99.205,
    "from": "Depuis Koh Mook ou Koh Lanta",
    "cost": "18 à 19 €\n650 à 700 ฿",
-   "text": "Joli sable et récif près du bord, mais seulement des resorts. Koh Kradan est plus belle."
+   "text": "Joli sable et récif près du bord, mais seulement des resorts. Koh Kradan est plus belle.",
+   "src": [
+    {
+     "name": "North Abroad",
+     "url": "https://northabroad.com/koh-ngai-travel-guide/"
+    }
+   ],
+   "isle": [
+    "Une île d'hôtels, sans village et sans route, entre Koh Lanta et Koh Mook. Sable doux, et du corail près du bord."
+   ],
+   "facts": [],
+   "why": {
+    "pour": [
+     "Calme et jolie, bonne pour le masque et le tuba."
+    ],
+    "contre": [
+     "Aucune vie locale.",
+     "65 à 150 € la nuit. Le « camping » vu à 63 € les deux nuits est une tente."
+    ],
+    "choix": "Vous cherchez de l'authentique : rien ici. Koh Kradan est plus belle pour le même trajet."
+   }
   }
  ],
  "no_title": "On passe",
+ "no_lead": "Étudiées aussi, puis écartées. Touchez une île pour savoir ce qu'elle est et pourquoi.",
  "no": [
   {
    "name": "Koh Phi Phi",
-   "text": "Décor sublime, mais foule, musique jusque tard et chambres autour de 100 €. À Maya Bay, la baignade est interdite."
+   "text": "Décor sublime, mais foule, musique jusque tard et chambres autour de 100 €. À Maya Bay, la baignade est interdite.",
+   "src": [
+    {
+     "name": "Global Gallivanting",
+     "url": "https://www.global-gallivanting.com/?p=33974"
+    },
+    {
+     "name": "Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Ko_Phi_Phi_Le"
+    }
+   ],
+   "isle": [
+    "Deux îles de calcaire devenues mondialement connues en 2000 avec le film La Plage. Maya Bay a dû fermer près de quatre ans, jusqu'en 2022, pour que le corail se remette des visiteurs."
+   ],
+   "facts": [],
+   "why": {
+    "choix": "Ce n'est pas loin de la route, et le décor est superbe. Mais c'est l'inverse de ce que vous demandez : foule, fête, et une nuit y coûte autant que deux à Koh Mook."
+   }
   },
   {
    "name": "Koh Panyi et James Bond",
-   "text": "Le village sur pilotis sert de cantine aux tours entre 10 h et 14 h. Ban Bang Phat, accessible par la route, est plus vrai."
+   "text": "Le village sur pilotis sert de cantine aux tours entre 10 h et 14 h. Ban Bang Phat, accessible par la route, est plus vrai.",
+   "src": [
+    {
+     "name": "Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Ko_Panyi"
+    },
+    {
+     "name": "Ban Bang Phat",
+     "url": "https://www.thaiholidayguide.com/attraction/ban-bang-phat/"
+    }
+   ],
+   "isle": [
+    "Koh Panyi : environ 1 600 personnes sur pilotis, autour d'une mosquée et d'un rocher. Le village date des années 1880, fondé par deux familles de marins. L'îlot de James Bond est un piton filmé en 1974."
+   ],
+   "facts": [],
+   "why": {
+    "choix": "Le village est vrai, mais pas aux heures où on vous y emmène. Y dormir coûte environ 42 € plus le bateau. Ban Bang Phat, environ 80 familles sur pilotis, se visite par la route et sans billet."
+   }
   },
   {
    "name": "Les Similan et Khao Lak",
-   "text": "Le plus gros trafic d'excursions de la zone, et une côte de resorts."
+   "text": "Le plus gros trafic d'excursions de la zone, et une côte de resorts.",
+   "src": [
+    {
+     "name": "Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Similan_Islands"
+    }
+   ],
+   "isle": [
+    "Onze îles de granit, connues pour la plongée. Le parc en limite l'accès à 3 850 personnes par jour depuis 2018, et on ne peut plus y dormir."
+   ],
+   "facts": [],
+   "why": {
+    "choix": "Belle eau, mais des milliers de gens à la journée. Koh Lipe ou Koh Rok donnent la même chose sans changer de côte."
+   }
   },
   {
    "name": "Koh Phra Thong",
-   "text": "La plus insolite : savane dorée et 9 km de plage vide. Mais elle est à l'opposé de la route, sans bateau public : environ 120 à 140 € de plus à deux et deux jours de transport. Pour une autre fois."
+   "text": "La plus insolite : savane dorée et 9 km de plage vide. Mais elle est à l'opposé de la route, sans bateau public : environ 120 à 140 € de plus à deux et deux jours de transport. Pour une autre fois.",
+   "src": [
+    {
+     "name": "Thai Holiday Guide",
+     "url": "https://www.thaiholidayguide.com/attraction/ko-phra-thong/"
+    },
+    {
+     "name": "Wikivoyage",
+     "url": "https://en.wikivoyage.org/wiki/Ko_Phra_Thong"
+    }
+   ],
+   "isle": [
+    "Une île plate, moins de 300 habitants, et une savane d'herbes dorées où l'on croise des cerfs. À l'ouest, 9 km de sable presque vide."
+   ],
+   "facts": [],
+   "why": {
+    "choix": "Celle qu'on a le plus regretté d'enlever. Si vous aviez trois jours de plus, ce serait la première à ajouter. Le longtail se paie au bateau (1 400 à 1 800 ฿ par trajet, prix anciens), donc cher à deux."
+   }
   },
   {
    "name": "Les îles Surin",
-   "text": "Très belle eau, mais il faut un jour et demi depuis Khao Sok et 165 à 210 € à deux. L'arrêt express au village moken est à éviter."
+   "text": "Très belle eau, mais il faut un jour et demi depuis Khao Sok et 165 à 210 € à deux. L'arrêt express au village moken est à éviter.",
+   "src": [
+    {
+     "name": "Thai National Parks",
+     "url": "https://www.thainationalparks.com/mu-ko-surin-national-park"
+    },
+    {
+     "name": "Travelling Troubadour",
+     "url": "https://travellingtroubadour.substack.com/p/a-living-zoo-on-the-surin-islands"
+    }
+   ],
+   "isle": [
+    "Cinq îles à 55 km de la côte, tout près de la Birmanie. Deux campings, et un village moken, un autre peuple de la mer."
+   ],
+   "facts": [],
+   "why": {
+    "choix": "Sans doute la plus belle eau de toute la zone. Mais il faut dormir la veille sur la côte, et il y a 450 à 800 visiteurs par jour en pleine saison. L'arrêt de quelques minutes chez les Moken ressemble à un zoo, selon un récit de mars 2026."
+   }
   },
   {
    "name": "Samet Nangshe",
-   "text": "Belle vue, devenue une machine à photos. Koh Yao Noi donne sur la même baie."
+   "text": "Belle vue, devenue une machine à photos. Koh Yao Noi donne sur la même baie.",
+   "src": [],
+   "isle": [
+    "Un belvédère au-dessus de la baie de Phang Nga, célèbre pour son lever de soleil."
+   ],
+   "facts": [],
+   "why": {
+    "choix": "Une photo, pas un endroit. Les chambres avec la vue montent à environ 340 € la nuit."
+   }
   },
   {
    "name": "Koh Sukorn et Koh Sriboya",
-   "text": "Très authentiques, mais sans belle plage et mal reliées."
+   "text": "Très authentiques, mais sans belle plage et mal reliées.",
+   "src": [
+    {
+     "name": "Thailandee, Koh Sukorn",
+     "url": "https://www.thailandee.com/en/cities/koh-sukorn"
+    },
+    {
+     "name": "Happy Jetlagger, Koh Sriboya",
+     "url": "https://thehappyjetlagger.com/en/?p=162104"
+    }
+   ],
+   "isle": [
+    "Koh Sukorn : environ 2 500 habitants, des buffles, des pastèques, et quatre voitures. Koh Sriboya : des hévéas et presque aucun visiteur."
+   ],
+   "facts": [],
+   "why": {
+    "choix": "Les plus authentiques de la liste, sur le papier. Mais le sable est foncé ou absent, et il faut repasser par le continent à chaque fois. Koh Libong donne la même chose sur la ligne de bateau."
+   }
   },
   {
    "name": "Koh Phayam",
-   "text": "Belle île tranquille, mais à l'opposé de la route."
+   "text": "Belle île tranquille, mais à l'opposé de la route.",
+   "src": [
+    {
+     "name": "Wikipédia",
+     "url": "https://en.wikipedia.org/wiki/Ko_Phayam"
+    }
+   ],
+   "isle": [
+    "Une île de cocotiers et d'anacardiers, près de la Birmanie, longtemps décrite comme la Thaïlande des années 1970."
+   ],
+   "facts": [],
+   "why": {
+    "choix": "Elle est au nord, vers Ranong. Vous descendez vers le sud : ce serait un long détour."
+   }
   },
   {
    "name": "Tarutao et le géoparc de Satun",
-   "text": "Magnifique, mais l'accès se fait par Pak Bara, en zone déconseillée."
+   "text": "Magnifique, mais l'accès se fait par Pak Bara, en zone déconseillée.",
+   "src": [
+    {
+     "name": "Thai Holiday Guide",
+     "url": "https://www.thaiholidayguide.com/attraction/ko-tarutao/"
+    },
+    {
+     "name": "The Nation",
+     "url": "https://www.nationthailand.com/news/general/40073360"
+    },
+    {
+     "name": "France Diplomatie",
+     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/thailande/conseils-aux-voyageurs-securite"
+    }
+   ],
+   "isle": [
+    "Tarutao était un bagne à partir de 1938. Pendant la guerre, coupés de tout, gardiens et prisonniers se sont faits pirates. Le géoparc, sur la côte, a une grotte de 4 km qu'on parcourt en kayak."
+   ],
+   "facts": [],
+   "why": {
+    "choix": "L'histoire la plus folle de la région. Mais la porte d'entrée est Pak Bara, en zone orange, et des bombes ont explosé dans la province en novembre 2026. L'assurance pourrait ne pas suivre."
+   }
   },
   {
    "name": "Koh Lao Liang",
-   "text": "Le camp et l'escalade qui faisaient sa réputation ont fermé. Beaucoup de blogs ne sont pas à jour."
+   "text": "Le camp et l'escalade qui faisaient sa réputation ont fermé. Beaucoup de blogs ne sont pas à jour.",
+   "src": [
+    {
+     "name": "Thai Holiday Guide",
+     "url": "https://www.thaiholidayguide.com/visit/koh-lao-liang/"
+    }
+   ],
+   "isle": [
+    "Deux falaises face à face au large de Koh Libong, avec une plage entre les deux. Un camp de tentes et des voies d'escalade l'avaient rendue célèbre."
+   ],
+   "facts": [],
+   "why": {
+    "choix": "Il n'y a plus rien pour y rester, ni bateau régulier pour y aller."
+   }
   }
  ],
  "odd_title": "L'insolite, en passant",

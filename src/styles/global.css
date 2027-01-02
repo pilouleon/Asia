@@ -362,3 +362,22 @@ dialog.viewer::backdrop { background: rgb(16 22 20 / 0.92); }
 .isl-met dd { display: flex; gap: 3px; }
 .isl-met i { width: 0.55rem; height: 0.55rem; border-radius: 99px; background: var(--color-base-300); }
 .isl-met i.on { background: var(--color-ink); }
+
+/* Pourquoi une île : le pour et le contre */
+.isl-why li { position: relative; padding-left: 1.4rem; margin-top: 0.3rem; }
+.isl-why li::before { position: absolute; left: 0; font-weight: 700; }
+.isl-why .is-pour::before { content: "+"; }
+.isl-why .is-contre::before { content: "−"; color: var(--color-laterite); }
+
+/* Itinéraires : une barre par proposition, la largeur suit les nuits */
+.pl-bar { display: flex; gap: 2px; height: 1.9rem; }
+.pl-bar i { flex-basis: 0; display: grid; place-items: center; font: 600 0.95rem var(--font-label); border-radius: 2px; }
+.pl-bar-key i { display: inline-block; width: 0.9rem; height: 0.9rem; margin-right: 0.35rem; vertical-align: -0.1rem; border-radius: 2px; }
+.pl-bar .is-yao, .pl-bar-key .is-yao { background: var(--color-route); }
+.pl-bar .is-lanta, .pl-bar-key .is-lanta { background: var(--color-laterite); color: #fff; }
+.pl-bar .is-mook, .pl-bar-key .is-mook { background: var(--color-info); color: #fff; }
+.pl-bar .is-lipe, .pl-bar-key .is-lipe { background: var(--color-ink); color: #fff; }
+.pl-bar .is-libong, .pl-bar-key .is-libong { background: #a9c0ca; }
+.pl-bar .is-ville, .pl-bar-key .is-ville { background: var(--color-base-300); }
+.pl-way { fill: none; stroke: var(--color-ink); stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; stroke-dasharray: 1 9; }
+.pl-from { font: 500 19px var(--font-label); fill: var(--color-ink); paint-order: stroke; stroke: #f1efe8; stroke-width: 4px; }
