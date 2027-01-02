@@ -146,7 +146,7 @@
      "text": "À marée basse, un banc de sable relie la plage de Tha Khao à l'îlot. Repartir avant que l'eau remonte."
     }
    ],
-   "bad": "Du 4 au 7 janvier, ces trois chambres sont complètes : celles qui restent sont dans les itinéraires du 4 au 17. À marée basse, la mer se retire sur environ 200 mètres de vase et de rochers. On nage autour de la marée haute. Presque rien le soir, peu d'alcool, peu de distributeurs : prendre du liquide.",
+   "bad": "Du 4 au 7 janvier, ces trois chambres sont complètes : celles qui restent sont dans les itinéraires du 4 au 17. À marée basse, la mer peut se retirer de plusieurs centaines de mètres et laisser vase et rochers. On nage autour de la marée haute. Presque rien le soir, peu d'alcool, peu de distributeurs : prendre du liquide.",
    "go": "De Khao Sok, van puis bateau, environ 5 h. Dernier départ vers 12 h 45. De Krabi, bateau de 20 min depuis Ao Thalane. Vers Koh Lanta, speedboat direct en 2 h.",
    "stays": [
     {
@@ -186,12 +186,12 @@
      "url": "https://en.wikivoyage.org/wiki/Ko_Yao"
     },
     {
-     "name": "Bangkok Post",
-     "url": "https://www.bangkokpost.com/life/social-and-lifestyle/1604482/going-green"
+     "name": "New Internationalist",
+     "url": "https://newint.org/features/2008/03/01/thailand"
     },
     {
-     "name": "UICN",
-     "url": "https://iucn.org/sites/default/files/content/documents/2018/ky_cbt_guidebook_final_262017final5.pdf"
+     "name": "Le club des habitants",
+     "url": "https://www.inkl.com/news/laid-back-sustainable-and-local"
     },
     {
      "name": "Yao Noi ou Yao Yai",
@@ -213,7 +213,7 @@
     ],
     [
      "Musulmans",
-     "9 habitants sur 10"
+     "9 sur 10 sur les deux îles"
     ]
    ],
    "why": {
@@ -223,7 +223,7 @@
      "Koh Hong est juste en face. On y va sans partir d'Ao Nang, d'où viennent les speedboats."
     ],
     "contre": [
-     "Quatre sources disent la même chose : à marée basse, la mer découvre 200 mètres de vase et de rochers.",
+     "À marée basse, la mer peut se retirer de plusieurs centaines de mètres et laisser vase et rochers.",
      "Très peu de chambres à petit prix près de la plage."
     ],
     "vs": "Koh Yao Yai a de meilleures plages, mais tout y est éloigné et rien n'ouvre le soir. Koh Libong est encore plus authentique, mais sans rien d'aussi beau que Koh Hong à côté.",
@@ -327,7 +327,7 @@
     }
    ],
    "isle": [
-    "Les Urak Lawoi, un peuple de marins, sont les plus anciens habitants connus. Leur village est devenu un port : les bateaux chinois et arabes y faisaient escale entre Phuket, Penang et Singapour. Des marchands chinois s'y sont installés à la fin du 19e siècle et ont bâti les maisons en bois sur pilotis qu'on voit encore.",
+    "Les Urak Lawoi, un peuple de marins, sont les plus anciens habitants connus. Leur village est devenu un port : les bateaux chinois et arabes y faisaient escale entre Phuket, Penang et Singapour. Des marchands chinois s'y sont installés au 19e siècle et ont bâti les maisons en bois sur pilotis qu'on voit encore.",
     "Avec les voitures et le ferry, le port a déménagé au nord, à Saladan. La vieille ville s'est endormie, et c'est ce qui l'a sauvée. Aujourd'hui, l'est est habité par des Chinois, des musulmans et des Urak Lawoi. L'ouest, c'est les plages et les hôtels."
    ],
    "facts": [
@@ -340,7 +340,7 @@
      "les Urak Lawoi"
     ],
     [
-     "Maisons de la vieille ville",
+     "L'ancien bureau du district",
      "plus de 100 ans"
     ]
    ],
@@ -448,17 +448,13 @@
      "url": "https://thaiislandquest.substack.com/p/ko-mook-the-island-that-turned-me"
     },
     {
-     "name": "Bangkok Post",
-     "url": "https://bangkokpost.com/life/social-and-lifestyle/1555962/island-of-unspoilt-charm"
-    },
-    {
      "name": "North Abroad",
      "url": "https://northabroad.com/koh-mook-travel-guide/"
     }
    ],
    "isle": [
     "« Muk » veut dire perle. C'est un village musulman de pêcheurs, avec son école et son dispensaire. La plupart des maisons sont sur pilotis, et la mer passe dessous à marée haute. À l'ouest, des falaises de calcaire tombent dans l'eau. C'est là que s'ouvre la grotte.",
-    "Le tourisme est arrivé dans les années 1990, avec quelques familles qui louaient des cabanes, et il est resté à cette échelle. David Luekens, qui écrit sur les îles thaïes depuis 2011, dit que c'est celle qui lui reste la plus chère, d'abord pour ses habitants."
+    "Le tourisme est arrivé dans les années 1990, avec quelques familles qui louaient des cabanes, et il est resté à cette échelle. David Luekens, auteur d'un guide des îles thaïes, y revient depuis 2011. Il dit que c'est celle qui lui reste la plus chère, d'abord pour ses habitants."
    ],
    "facts": [
     [
@@ -478,7 +474,7 @@
     "pour": [
      "La seule île de la zone qui a tout à la fois : un vrai village, deux belles plages et une aventure.",
      "On dort à côté de la grotte, donc on peut y être avant les tours. Impossible depuis Koh Lanta.",
-     "Koh Kradan à 30 minutes, sans payer 167 € la nuit.",
+     "Koh Kradan à 30 minutes, sans payer 167 € la nuit sur Booking.",
      "Chambres privées entre 25 et 45 €."
     ],
     "contre": [
@@ -561,6 +557,10 @@
      "url": "https://thaiislandquest.substack.com/p/the-urak-lawoi-people-of-the-butang"
     },
     {
+     "name": "The Thaiger",
+     "url": "https://thethaiger.com/thai-life/phuket-history-journey-aceh-lipe"
+    },
+    {
      "name": "Bangkok Post",
      "url": "https://www.bangkokpost.com/opinion/opinion/2461802/koh-lipe-villagers-suffer-paradise-lost"
     },
@@ -575,7 +575,7 @@
    ],
    "isle": [
     "Le nom vient de l'urak lawoi « nipih », plat. Vers 1910, le gouverneur de Satun y fait venir de Koh Lanta des familles urak lawoi menées par Toh Kiri. Ce n'était pas qu'un cadeau : avec des habitants sur place, le Siam pouvait dire aux Britanniques que l'archipel était à lui.",
-    "En 1974, tout l'archipel devient parc national, sans leur avis. Dans les années 1980, on les force à quitter les autres îles pour Lipe. Puis les hôtels arrivent, et les litiges sur la terre durent encore. Derrière les boutiques, c'est toujours chez eux."
+    "En 1974, tout l'archipel devient parc national, sans leur avis. Dans les années 1980, on force presque toutes les familles à quitter les autres îles pour Lipe. Puis les hôtels arrivent, et les litiges sur la terre durent encore. Derrière les boutiques, c'est toujours chez eux."
    ],
    "facts": [
     [
@@ -584,7 +584,7 @@
     ],
     [
      "Urak Lawoi",
-     "environ 900"
+     "500 à 900 selon les sources"
     ],
     [
      "Visiteurs",
@@ -604,7 +604,7 @@
      "Il faut 6 h de bateau pour revenir à Krabi."
     ],
     "vs": "Pour une plage de carte postale, Koh Kradan suffit. Pour une île simple avec la même mer, Koh Bulon Leh serait mieux, mais sa zone pose problème.",
-    "choix": "Vous vouliez la garder, et la mer la justifie. On y dort parce que la journée est impossible : le premier bateau arrive à 13 h 30, et le dernier repart à 12 h. Mais c'est l'île la plus facile à enlever, d'où une proposition sans elle.",
+    "choix": "Vous vouliez la garder, et la mer la justifie. On y dort parce que la journée est impossible : depuis Koh Mook, le premier bateau arrive à 13 h 30, et le dernier repart à 12 h. Mais c'est l'île la plus facile à enlever, d'où une proposition sans elle.",
     "doute": "Est-ce que l'assurance couvre ? France Diplomatie met Lipe en vigilance renforcée et demande d'y aller par la mer, de Koh Lanta ou de Krabi."
    }
   }
@@ -648,11 +648,11 @@
     {
      "name": "Le tour de l'île en scooter",
      "cost": "6 €\n200 ฿",
-     "text": "Huit villages, des hévéas et presque aucun visiteur."
+     "text": "Des villages, des hévéas et presque aucun visiteur."
     }
    ],
    "bad": "Du plastique et des cailloux sur les plages, pas de distributeur. Elle ressemble à Koh Yao Noi : si on y a déjà dormi, Koh Libong devient facultative.",
-   "go": "De Koh Mook, speedboat Tigerline à 11 h 45, prix à vérifier, ou van et bateau dès 750 ฿ par personne en 3 h 20. Vers Koh Lipe, Tigerline à 9 h 30, arrivée à 13 h 30, 1 799 ฿ par personne.",
+   "go": "De Koh Mook, speedboat Tigerline à 11 h 45, 920 à 1 350 ฿ par personne, ou van et bateau dès 750 ฿ par personne en 3 h 20. Vers Koh Lipe, Tigerline à 9 h 30 (4 h, 1 799 ฿) ou 12 h 30 (1 h 30, dès 1 950 ฿).",
    "stays": [
     {
      "name": "Fisherman Homestay",
@@ -678,11 +678,11 @@
     },
     {
      "name": "Khaosod",
-     "url": "https://www.khaosodenglish.com/life/2026/12/15/cyanobacteria-found-among-trang-seagrass-raises-concerns-for-dugongs/"
+     "url": "https://www.khaosodenglish.com/life/2026/04/22/drone-captures-rare-mating-dugongs-off-trang-coast/"
     }
    ],
    "isle": [
-    "La plus grande île de la province de Trang, et l'une des moins visitées. Huit villages musulmans de pêcheurs, des hévéas, des mangroves, et autour de l'île de grands herbiers marins. C'est ce que mangent les dugongs, de gros mammifères marins très doux.",
+    "La plus grande île de la province de Trang, et l'une des moins visitées. Des villages musulmans de pêcheurs, des hévéas, des mangroves, et autour de l'île de grands herbiers marins. C'est ce que mangent les dugongs, de gros mammifères marins très doux.",
     "Les habitants les protègent eux-mêmes, avec des volontaires. Mais l'herbier a beaucoup reculé : 194 dugongs comptés dans la région en 2023, au moins 72 en 2026."
    ],
    "facts": [
@@ -693,10 +693,6 @@
     [
      "Habitants",
      "3 000 à 3 500"
-    ],
-    [
-     "Villages",
-     "huit"
     ]
    ],
    "why": {
@@ -711,7 +707,7 @@
     ],
     "vs": "Elle joue le même rôle que Koh Yao Noi, qui a en plus les rizières, les calaos et Koh Hong.",
     "choix": "On l'a mise en option parce que Koh Yao Noi est déjà dans le voyage. Si vous enlevez Koh Lipe, c'est elle qui prend la place.",
-    "doute": "Deux horaires différents pour le bateau vers Koh Lipe : 9 h 30 ou 12 h 30. À confirmer avant de payer."
+    "doute": "Le bateau vers Koh Lipe part à 9 h 30 ou à 12 h 30, avec une seule compagnie. On n'a pas pu confirmer qu'il circule chaque jour."
    }
   },
   {
@@ -956,7 +952,7 @@
     }
    ],
    "isle": [
-    "Une montagne couverte de jungle, dans le parc national, en face de Koh Lipe. Les Urak Lawoi y vivaient avant d'être déplacés à Lipe dans les années 1980. Les pirates de Tarutao auraient guetté les navires depuis la falaise de Chado."
+    "Une montagne couverte de jungle, dans le parc national, en face de Koh Lipe. Les Urak Lawoi y vivaient. Presque tous ont été déplacés à Lipe dans les années 1980 ; deux petits villages sont restés. Les pirates de Tarutao auraient guetté les navires depuis la falaise de Chado."
    ],
    "facts": [
     [
@@ -1024,7 +1020,7 @@
      "Le récif devant la plage est fermé depuis mai 2024 : 70 % du corail avait blanchi.",
      "Tous les bateaux arrivent à la même heure."
     ],
-    "choix": "Y dormir coûte 167 € la nuit à nos dates, pour une île sans habitants. Depuis Koh Mook, on a la même plage pour le prix du bateau."
+    "choix": "Y dormir coûte 167 € la nuit sur Booking à nos dates, pour une île sans habitants. Depuis Koh Mook, on a la même plage pour le prix du bateau."
    }
   },
   {
@@ -1244,7 +1240,7 @@
     }
    ],
    "isle": [
-    "Une île de mangroves et de rizières juste en face de Krabi ville, avec trois villages musulmans. On y cultive le riz Sangyod, rouge, et on y peint du batik."
+    "Une île de mangroves et de rizières juste en face de Krabi ville. Un village musulman où l'on cultive du riz et où l'on peint du batik."
    ],
    "facts": [],
    "why": {
@@ -1360,7 +1356,7 @@
    ],
    "facts": [],
    "why": {
-    "choix": "Le village est vrai, mais pas aux heures où on vous y emmène. Y dormir coûte environ 42 € plus le bateau. Ban Bang Phat, environ 80 familles sur pilotis, se visite par la route et sans billet."
+    "choix": "Le village est vrai, mais pas aux heures où on vous y emmène. Y dormir coûte environ 42 € plus le bateau. Ban Bang Phat, un autre village sur pilotis, se visite par la route et sans billet."
    }
   },
   {
@@ -1419,7 +1415,7 @@
    ],
    "facts": [],
    "why": {
-    "choix": "Sans doute la plus belle eau de toute la zone. Mais il faut dormir la veille sur la côte, et il y a 450 à 800 visiteurs par jour en pleine saison. L'arrêt de quelques minutes chez les Moken ressemble à un zoo, selon un récit de mars 2026."
+    "choix": "Sans doute la plus belle eau de toute la zone. Mais il faut dormir la veille sur la côte, et il y a 450 à 800 visiteurs par jour en pleine saison. L'arrêt chez les Moken ressemble à un zoo, selon un récit de mars 2026."
    }
   },
   {
@@ -1438,6 +1434,10 @@
    "name": "Koh Sukorn et Koh Sriboya",
    "text": "Très authentiques, mais sans belle plage et mal reliées.",
    "src": [
+    {
+     "name": "Bangkok Post, Koh Sukorn",
+     "url": "https://bangkokpost.com/life/social-and-lifestyle/1555962/island-of-unspoilt-charm"
+    },
     {
      "name": "Thailandee, Koh Sukorn",
      "url": "https://www.thailandee.com/en/cities/koh-sukorn"
@@ -1490,7 +1490,7 @@
     }
    ],
    "isle": [
-    "Tarutao était un bagne à partir de 1938. Pendant la guerre, coupés de tout, gardiens et prisonniers se sont faits pirates. Le géoparc, sur la côte, a une grotte de 4 km qu'on parcourt en kayak."
+    "Tarutao était un bagne à la fin des années 1930. Pendant la guerre, coupés de tout, gardiens et prisonniers se sont faits pirates. Le géoparc, sur la côte, a une longue grotte qu'on parcourt en kayak."
    ],
    "facts": [],
    "why": {
@@ -1602,7 +1602,7 @@
    "name": "De Koh Lipe à Krabi",
    "cost": "66 €\n2 400 ฿",
    "times": "9 h, 10 h 30 ou 12 h 30",
-   "dur": "6 h",
+   "dur": "5 h 30\nà 6 h 30",
    "note": "Vers Phuket : environ 2 500 ฿, 5 h à 5 h 30."
   }
  ],

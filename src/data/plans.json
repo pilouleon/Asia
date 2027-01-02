@@ -37,7 +37,7 @@
    "text": "Koh Yao Noi du 4 au 7 est presque complète : il reste une chambre dans la plupart des adresses. C'est la seule urgence. Ensuite Koh Mook, puis Koh Lipe."
   }
  ],
- "same": "Les deux premières étapes sont les mêmes dans trois itinéraires sur quatre. Vous pouvez réserver Koh Yao Noi et décider de la suite sur place.",
+ "same": "Trois itinéraires sur quatre commencent par Koh Yao Noi puis Koh Lanta. Vous pouvez réserver Koh Yao Noi et décider de la suite sur place.",
  "plans": [
   {
    "id": "quatre",
@@ -335,7 +335,7 @@
       "how": "speedboat",
       "leave": "9 h",
       "arrive": "14 h 30",
-      "length": "5 h 30",
+      "length": "5 h 30, parfois 6 h 30",
       "price": "environ 2 400 ฿ par personne",
       "bags": {
        "state": "Avec vous",
@@ -355,7 +355,7 @@
      "days": [
       {
        "at": "Sam 16",
-       "text": "Arrivée à 14 h 30. Marché de nuit."
+       "text": "Arrivée entre 14 h 30 et 15 h 30. Marché de nuit."
       },
       {
        "at": "Dim 17",
@@ -422,6 +422,7 @@
    ],
    "contre": [
     "Si le bateau du 16 est annulé, l'avion du 17 est perdu.",
+    "Le bateau du 7 tombe le jour du vent le plus fort annoncé (rafales de 60 km/h à Koh Lipe, sans doute moins ici). Secours : bateau de 20 min jusqu'à Ao Thalane, puis van.",
     "Koh Lipe est en vigilance renforcée. France Diplomatie demande d'y aller par la mer depuis Koh Lanta ou Krabi. Ici on embarque à Koh Mook : demander à l'assurance si elle couvre avant de payer."
    ],
    "opts": [
@@ -651,16 +652,16 @@
      },
      "days": [
       {
-       "at": "at",
-       "text": "text"
+       "at": "Dim 10",
+       "text": "Arrivée à 11 h 20. Baignade à la pointe de Sivalai, puis les ruelles sur pilotis au coucher du soleil."
       },
       {
-       "at": "at",
-       "text": "text"
+       "at": "Lun 11",
+       "text": "La grotte d'Émeraude vers 8 h, avant les tours. L'après-midi à Charlie Beach."
       },
       {
-       "at": "at",
-       "text": "text"
+       "at": "Mar 12",
+       "text": "Koh Kradan en longtail le matin, plage de Sabai l'après-midi. C'est aussi le matin de secours pour la grotte."
       },
       {
        "at": "Mer 13",
@@ -687,8 +688,8 @@
       "how": "speedboat Tigerline",
       "leave": "11 h 45",
       "arrive": "12 h 30",
-      "length": "45 min, parfois 1 h 30",
-      "price": "au moins 920 ฿ par personne",
+      "length": "45 min",
+      "price": "environ 1 350 ฿ par personne",
       "bags": {
        "state": "Avec vous",
        "text": "Sur le bateau. Sur l'île, side-car ou pick-up du logement : le prévenir de votre heure d'arrivée."
@@ -697,6 +698,11 @@
       "to": "Koh Libong",
       "link": "https://12go.asia/en/travel/koh-muk/koh-libong",
       "others": [
+       {
+        "how": "Tigerline, le moins cher",
+        "time": "11 h 45, arrivée 13 h 15",
+        "price": "920 ฿"
+       },
        {
         "how": "Van et bateau",
         "time": "9 h, arrivée 12 h 20",
@@ -736,14 +742,21 @@
       "leave": "10 h",
       "arrive": "11 h 50",
       "length": "1 h 50",
-      "price": "450 à 600 ฿ par personne",
+      "price": "environ 700 ฿ par personne",
       "bags": {
        "state": "Avec vous",
        "text": "Sur le longtail puis dans le van, jusqu'au centre. Déposer les sacs à l'hôtel en arrivant."
       },
       "from": "Koh Libong",
       "to": "Trang",
-      "link": "https://12go.asia/en/travel/koh-libong/trang"
+      "link": "https://12go.asia/en/travel/koh-libong/trang",
+      "others": [
+       {
+        "how": "Moins cher",
+        "time": "9 h 15, arrivée 11 h 30, ou 10 h 45, arrivée 13 h",
+        "price": "600 ฿"
+       }
+      ]
      },
      "days": [
       {
@@ -793,7 +806,7 @@
     }
    },
    "cost": {
-    "total": "1 150 à 1 290 €",
+    "total": "1 160 à 1 320 €",
     "lines": [
      {
       "t": "Les chambres",
@@ -801,7 +814,7 @@
      },
      {
       "t": "Les trajets",
-      "v": "241 à 288 €"
+      "v": "251 à 318 €"
      },
      {
       "t": "Les excursions et le scooter",
@@ -822,7 +835,8 @@
    "contre": [
     "Pas l'eau turquoise de Koh Lipe. La plus belle plage sera Koh Kradan.",
     "Koh Libong ressemble un peu à Koh Yao Noi.",
-    "Le vol passe par Bangkok."
+    "Le vol passe par Bangkok.",
+    "Le bateau du 7 tombe le jour du vent le plus fort annoncé (rafales de 60 km/h à Koh Lipe, sans doute moins ici). Secours : bateau de 20 min jusqu'à Ao Thalane, puis van."
    ],
    "opts": [
     {
@@ -927,14 +941,14 @@
      "nights": 3,
      "leg": {
       "date": "2027-01-05",
-      "how": "taxi puis speedboat",
-      "leave": "9 h",
-      "arrive": "9 h 40",
-      "length": "40 min de bateau",
-      "price": "500 à 900 ฿ par personne",
+      "how": "taxi puis bateau, à confirmer",
+      "leave": "13 h",
+      "arrive": "14 h 30",
+      "length": "1 h 30 de bateau",
+      "price": "300 ฿ par personne en longtail, jusqu’à 900 ฿ en speedboat",
       "bags": {
        "state": "Avec vous",
-       "text": "Taxi de l'hôtel au quai de Tha Dan, 9 km, puis le bateau. Appeler la veille : les heures changent d'un site à l'autre (9 h, 15 h ou 16 h)."
+       "text": "Taxi de l'hôtel au quai de Tha Dan, 9 km, puis le bateau. Le départ de 13 h est le seul horaire que nous ayons pu lire. Demander l'heure à l'hôtel de Phang Nga le 4, en arrivant."
       },
       "from": "Phang Nga",
       "to": "Koh Yao Noi",
@@ -943,7 +957,7 @@
      "days": [
       {
        "at": "Mar 5",
-       "text": "Arrivée dans la matinée, à marée haute : première baignade. Scooter et villages."
+       "text": "Arrivée vers 14 h 30, à marée basse : le village à pied, puis les calaos vers 17 h."
       },
       {
        "at": "Mer 6",
@@ -951,7 +965,7 @@
       },
       {
        "at": "Jeu 7",
-       "text": "Koh Yao Yai en scooter, ou un jour tranquille. C'est le jour où le vent est annoncé le plus fort au large : on reste à terre."
+       "text": "Baignade vers 10 h 45 à marée haute, puis le tour de l'île en scooter. Le vent est annoncé fort au large : on reste à terre."
       }
      ],
      "stays": [
@@ -1088,7 +1102,7 @@
       "how": "speedboat",
       "leave": "9 h",
       "arrive": "14 h 30",
-      "length": "5 h 30",
+      "length": "5 h 30, parfois 6 h 30",
       "price": "environ 2 400 ฿ par personne",
       "bags": {
        "state": "Avec vous",
@@ -1108,7 +1122,7 @@
      "days": [
       {
        "at": "Sam 16",
-       "text": "Arrivée à 14 h 30. Marché de nuit."
+       "text": "Arrivée entre 14 h 30 et 15 h 30. Marché de nuit."
       },
       {
        "at": "Dim 17",
@@ -1147,7 +1161,7 @@
     }
    },
    "cost": {
-    "total": "1 280 à 1 400 €",
+    "total": "1 250 à 1 370 €",
     "lines": [
      {
       "t": "Les chambres",
@@ -1155,12 +1169,12 @@
      },
      {
       "t": "Les trajets",
-      "v": "358 à 397 €"
+      "v": "347 à 397 €"
      },
      {
       "t": "Les excursions et le scooter",
-      "v": "218 à 271 €",
-      "n": "Phung Chang, Koh Hong, Koh Yao Yai, grotte, Koh Kradan, îlots de Koh Lipe, un jour de scooter."
+      "v": "200 à 247 €",
+      "n": "Phung Chang, Koh Hong, grotte, Koh Kradan, îlots de Koh Lipe, un jour de scooter."
      },
      {
       "t": "Le vol, sans valise en soute",
@@ -1170,21 +1184,27 @@
    },
    "pour": [
     "Cinq nuits au même endroit : on défait vraiment la valise.",
-    "Aucun bateau le 7, le jour du plus fort vent annoncé.",
+    "Aucun bateau à prendre le 7, le jour du plus fort vent annoncé.",
     "La meilleure marée pour la grotte d'Émeraude.",
     "À Koh Yao Noi, une seule chambre pour tout le séjour."
    ],
    "contre": [
     "Pas de Koh Lanta : ni vieille ville, ni mangrove.",
+    "L'heure du bateau de Phang Nga à Koh Yao Noi n'est pas confirmée.",
     "Le bateau vers Koh Mook dure presque 4 heures.",
     "Comme dans le premier, le bateau du 16 est juste avant l'avion.",
     "Koh Lipe est en vigilance renforcée. France Diplomatie demande d'y aller par la mer depuis Koh Lanta ou Krabi. Ici on embarque à Koh Mook : demander à l'assurance si elle couvre avant de payer."
    ],
    "opts": [
     {
+     "name": "Ajouter Koh Yao Yai",
+     "cost": "18 à 23 €",
+     "text": "Le 7, à 10 minutes en longtail, avec un scooter sur place. Seulement si la mer est calme."
+    },
+    {
      "name": "Couper les cinq nuits",
      "cost": "environ 26 €\nla nuit",
-     "text": "Koh Mook du 8 au 11, Koh Libong du 11 au 13. Mais le bateau de Koh Libong à Koh Lipe est à confirmer."
+     "text": "Koh Mook du 8 au 11, Koh Libong du 11 au 13. Une seule compagnie va ensuite de Koh Libong à Koh Lipe : confirmer la veille."
     },
     {
      "name": "Dormir dans la mangrove",
@@ -1342,12 +1362,12 @@
      },
      "days": [
       {
-       "at": "at",
-       "text": "text"
+       "at": "Jeu 7",
+       "text": "Arrivée à 11 h 30. La vieille ville en fin de journée, quand les visiteurs sont partis."
       },
       {
-       "at": "at",
-       "text": "text"
+       "at": "Ven 8",
+       "text": "La mangrove à la rame, de 5 h 30 à 8 h. Seul matin possible : elle est fermée le week-end. L'après-midi, le village de Sang Kha U."
       }
      ],
      "stays": [
@@ -1422,8 +1442,8 @@
       "how": "speedboat Tigerline",
       "leave": "11 h 45",
       "arrive": "12 h 30",
-      "length": "45 min, parfois 1 h 30",
-      "price": "au moins 920 ฿ par personne",
+      "length": "45 min",
+      "price": "environ 1 350 ฿ par personne",
       "bags": {
        "state": "Avec vous",
        "text": "Sur le bateau. Sur l'île, side-car ou pick-up du logement : le prévenir de votre heure d'arrivée."
@@ -1432,6 +1452,11 @@
       "to": "Koh Libong",
       "link": "https://12go.asia/en/travel/koh-muk/koh-libong",
       "others": [
+       {
+        "how": "Tigerline, le moins cher",
+        "time": "11 h 45, arrivée 13 h 15",
+        "price": "920 ฿"
+       },
        {
         "how": "Van et bateau",
         "time": "9 h, arrivée 12 h 20",
@@ -1474,11 +1499,18 @@
       "price": "dès 1 950 ฿ par personne",
       "bags": {
        "state": "Avec vous",
-       "text": "Sur le bateau. À confirmer avant de payer le reste : un autre site annonce 9 h 30, arrivée à 13 h 30."
+       "text": "Sur le bateau. Une seule compagnie, et un voyageur signale 3 h de retard : confirmer la veille."
       },
       "from": "Koh Libong",
       "to": "Koh Lipe",
-      "link": "https://12go.asia/en/travel/koh-libong/koh-lipe"
+      "link": "https://12go.asia/en/travel/koh-libong/koh-lipe",
+      "others": [
+       {
+        "how": "Plus tôt, plus lent",
+        "time": "9 h 30, arrivée 13 h 30",
+        "price": "1 799 ฿"
+       }
+      ]
      },
      "days": [
       {
@@ -1510,7 +1542,7 @@
       "how": "speedboat",
       "leave": "9 h",
       "arrive": "14 h 30",
-      "length": "5 h 30",
+      "length": "5 h 30, parfois 6 h 30",
       "price": "environ 2 400 ฿ par personne",
       "bags": {
        "state": "Avec vous",
@@ -1530,7 +1562,7 @@
      "days": [
       {
        "at": "Sam 16",
-       "text": "Arrivée à 14 h 30. Marché de nuit."
+       "text": "Arrivée entre 14 h 30 et 15 h 30. Marché de nuit."
       },
       {
        "at": "Dim 17",
@@ -1569,7 +1601,7 @@
     }
    },
    "cost": {
-    "total": "1 450 à 1 570 €",
+    "total": "1 450 à 1 600 €",
     "lines": [
      {
       "t": "Les chambres",
@@ -1577,7 +1609,7 @@
      },
      {
       "t": "Les trajets",
-      "v": "457 à 496 €"
+      "v": "458 à 519 €"
      },
      {
       "t": "Les excursions et le scooter",
@@ -1595,10 +1627,11 @@
     "Grotte le 10, mangrove le vendredi 8 : les bons jours aussi."
    ],
    "contre": [
-    "On refait le sac tous les deux jours à partir du 7.",
-    "Le bateau de Koh Libong à Koh Lipe a deux horaires qui se contredisent. S'il ne circule pas, tout se décale.",
+    "On refait le sac tous les deux ou trois jours à partir du 7.",
+    "Une seule compagnie relie Koh Libong à Koh Lipe. Si elle annule, tout se décale.",
+    "Le bateau du 7 tombe le jour du vent le plus fort annoncé (rafales de 60 km/h à Koh Lipe, sans doute moins ici). Secours : bateau de 20 min jusqu'à Ao Thalane, puis van.",
     "Aucun jour de secours contre le mauvais temps.",
-    "Koh Lipe est en vigilance renforcée. France Diplomatie demande d'y aller par la mer depuis Koh Lanta ou Krabi. Ici on embarque à Koh Mook : demander à l'assurance si elle couvre avant de payer."
+    "Koh Lipe est en vigilance renforcée. France Diplomatie demande d'y aller par la mer depuis Koh Lanta ou Krabi. Ici on embarque à Koh Libong : demander à l'assurance si elle couvre avant de payer."
    ],
    "opts": [
     {
