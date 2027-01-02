@@ -2,6 +2,7 @@
 import Photos from "./Photos.astro";
 import Bases from "./Bases.astro";
 import Swap from "./Swap.astro";
+import Islands from "./Islands.astro";
 import { T, IMG, pick, range, days, eur, sized, srcset, isSoon, SOON } from "../lib/trip";
 interface Props { c: (typeof T.countries)[number]; index: number }
 const { c, index } = Astro.props;
@@ -44,6 +45,7 @@ const soon = isSoon(c.id);
     </div>
   </header>
 
+  {c.code === "TH" && "bases" in c && <Islands />}
   {c.code === "TH" && "bases" in c && <Swap code={c.code} entry={(c as any).airports.entry} exit={(c as any).airports.exit} start={(c as any).bases[0]} />}
 
   <div class="mx-auto max-w-5xl px-5 pt-10 md:grid md:grid-cols-[minmax(0,1fr)_17rem] md:gap-14 md:pt-16">

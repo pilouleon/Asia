@@ -232,7 +232,7 @@ const base = import.meta.env.BASE_URL;
             <details class="collapse collapse-plus rounded-none border-b border-base-300">
               <summary class="collapse-title min-h-14 px-0 pe-10 text-xl font-medium">
                 {v.name}
-                <span class="label block text-sm font-semibold text-muted">{v.length.split(",")[0]}, {v.price.split(" (")[0].toLowerCase()}{v.alert && <span class="text-laterite">. {v.alert}</span>}</span>
+                <span class="label block whitespace-normal text-sm font-semibold text-muted">{v.length.split(",")[0]}, {v.price.split(" (")[0].toLowerCase()}{v.alert && <span class="text-laterite">. {v.alert}</span>}</span>
               </summary>
               <div class="collapse-content px-0 text-base">
                 <p>{v.form}. {v.length}. {v.price}.</p>

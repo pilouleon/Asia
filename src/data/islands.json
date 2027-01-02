@@ -1,0 +1,863 @@
+{
+ "title": "Les îles du Sud : où dormir, où juste passer",
+ "lead": "Quatre îles où dormir, toutes reliées entre elles par bateau. Le reste se fait en excursion depuis ces quatre-là. Aucune date ici : on choisit d'abord les îles.",
+ "answers": [
+  {
+   "q": "Koh Yao Noi",
+   "a": "Oui, et on y dort 2 ou 3 nuits. C'est là qu'on trouve le mieux la vie de village, et c'est la meilleure base pour Koh Hong. En revanche, on n'y nage qu'à marée haute."
+  },
+  {
+   "q": "Koh Lanta",
+   "a": "On y dort, mais 2 ou 3 nuits suffisent. On y va pour la côte est et sa vieille ville. Les plus belles plages sont plus au sud, autour de Koh Mook."
+  },
+  {
+   "q": "Koh Mook et Koh Lipe",
+   "a": "On dort sur les deux. À Koh Mook, la grotte se visite tôt le matin, avant les bateaux. Koh Lipe est trop loin pour une excursion : on arrive après le dernier bateau du retour."
+  },
+  {
+   "q": "Krabi et Ao Nang",
+   "a": "Une étape, pas une base. Koh Hong se fait mieux depuis Koh Yao Noi. Il reste Railay, qu'on voit en une matinée. Une nuit ou deux au maximum, avant un bateau ou un avion."
+  },
+  {
+   "q": "D'autres îles où dormir ?",
+   "a": "Une seule en plus, si on a le temps : Koh Libong, la plus authentique, entre Koh Mook et Koh Lipe par bateau. Koh Bulon Leh a une plus belle plage, mais elle est en zone déconseillée sur le papier."
+  }
+ ],
+ "map_note": "Touchez un numéro pour ouvrir la fiche. Tracé du bateau approximatif.",
+ "towns": [
+  {
+   "name": "Phuket",
+   "lat": 7.89,
+   "lon": 98.37
+  },
+  {
+   "name": "Krabi",
+   "lat": 8.075,
+   "lon": 98.915
+  },
+  {
+   "name": "Trang",
+   "lat": 7.556,
+   "lon": 99.606
+  },
+  {
+   "name": "Pak Bara",
+   "lat": 6.858,
+   "lon": 99.69,
+   "bad": true
+  }
+ ],
+ "line": [
+  [
+   98.63,
+   8.12
+  ],
+  [
+   98.76,
+   7.95
+  ],
+  [
+   98.91,
+   7.82
+  ],
+  [
+   99.01,
+   7.66
+  ],
+  [
+   98.985,
+   7.5
+  ],
+  [
+   99.13,
+   7.42
+  ],
+  [
+   99.27,
+   7.4
+  ],
+  [
+   99.3,
+   7.36
+  ],
+  [
+   99.33,
+   7.15
+  ],
+  [
+   99.53,
+   6.835
+  ],
+  [
+   99.315,
+   6.49
+  ]
+ ],
+ "sleep_title": "On y dort",
+ "sleep_lead": "Du nord au sud, dans le sens du bateau. Prix pour deux.",
+ "sleep": [
+  {
+   "id": "koh-yao-noi",
+   "name": "Koh Yao Noi",
+   "lat": 8.12,
+   "lon": 98.61,
+   "lab": [
+    0,
+    -48,
+    "middle"
+   ],
+   "nights": "2 ou 3 nuits, côté est",
+   "say": "Des villages de pêcheurs musulmans, des rizières, des buffles, et les pitons de la baie de Phang Nga juste en face. On y vient pour la vie de l'île et pour partir en bateau, pas pour rester sur la plage.",
+   "met": {
+    "a": 4,
+    "p": 2,
+    "i": 4,
+    "c": 5
+   },
+   "imgs": [
+    "koh-yao-noi",
+    "koh-yao-kayak",
+    "koh-hong"
+   ],
+   "todo": [
+    {
+     "name": "Dormir chez des pêcheurs",
+     "cost": "44 à 66 €\n1 600 à 2 400 ฿",
+     "text": "La coopérative du village, près du quai de Manoh. Trois repas, et selon la saison les filets à crabes ou la récolte du caoutchouc à 5 h. Prix à deux, donné par une seule source : à confirmer avec eux."
+    },
+    {
+     "name": "Koh Hong en longtail",
+     "cost": "55 à 83 €\n2 000 à 3 000 ฿",
+     "text": "Une plage blanche et un lagon fermé par les falaises, à voir à marée haute. En groupe, avec l'entrée du parc. Estimation : demander le prix sur place."
+    },
+    {
+     "name": "Le tour de l'île en scooter",
+     "cost": "7 à 10 €\n250 à 350 ฿",
+     "text": "Rizières, hameaux sur pilotis côté ouest, mangrove. Les pistes du nord sont abîmées."
+    },
+    {
+     "name": "Les calaos",
+     "cost": "0 €",
+     "text": "De grands calaos vivent au milieu des maisons, derrière Pasai et à Tha Khao. Vers 7 h ou 17 h."
+    },
+    {
+     "name": "Marcher sur la mer jusqu'à Koh Nui",
+     "cost": "0 €",
+     "text": "À marée basse, un banc de sable relie la plage de Tha Khao à l'îlot. Repartir avant que l'eau remonte."
+    }
+   ],
+   "bad": "À marée basse, la mer se retire sur environ 200 mètres de vase et de rochers. On nage autour de la marée haute. Presque rien le soir, peu d'alcool, peu de distributeurs : prendre du liquide.",
+   "go": "De Khao Sok, van puis bateau, environ 5 h. Dernier départ vers 12 h 45. De Krabi, bateau de 20 min depuis Ao Thalane. Vers Koh Lanta, speedboat direct en 2 h.",
+   "stays": [
+    {
+     "name": "Cha Bungalow",
+     "url": "https://www.booking.com/hotel/th/cha-bungalow.html?aid=8132308&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-81b1312e36855769",
+     "price": "19 € la nuit",
+     "note": "Pas encore de note. Chambre privée, ventilateur."
+    },
+    {
+     "name": "Big Hug Home",
+     "url": "https://www.booking.com/hotel/th/big-hug-home.html?aid=8132308&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-b6cd1bd4ae15a79a",
+     "price": "42 € la nuit",
+     "note": "9,2/10, 69 avis. Maisonnette avec coin cuisine, côté ouest."
+    },
+    {
+     "name": "Dana Residence",
+     "url": "https://www.booking.com/hotel/th/dana-residence.html?aid=8132308&checkin=2027-01-06&checkout=2027-01-08&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-ace5cd59ae192d5d",
+     "price": "63 € la nuit",
+     "note": "9,8/10, 76 avis. La mieux notée des trois."
+    }
+   ],
+   "src": [
+    {
+     "name": "Visit Thailand Today",
+     "url": "https://www.visitthailandtoday.com/guides/koh-yao-noi-guide"
+    },
+    {
+     "name": "Explorer Tom",
+     "url": "https://explorertom.com/en/koh-yao-noi-thailand/"
+    },
+    {
+     "name": "Topologica",
+     "url": "https://topologica.co/local-guides/thailand/koh-yao-islands-muslim-fishing-villages-guide"
+    }
+   ]
+  },
+  {
+   "id": "koh-lanta",
+   "name": "Koh Lanta",
+   "lat": 7.56,
+   "lon": 99.06,
+   "lab": [
+    -28,
+    8,
+    "end"
+   ],
+   "nights": "2 ou 3 nuits",
+   "say": "Deux îles en une. À l'est, la vieille ville sur pilotis et le village des Urak Lawoi, le peuple de la mer. Au sud-ouest, les plages les plus calmes : Kantiang et Klong Hin.",
+   "met": {
+    "a": 3,
+    "p": 3,
+    "i": 3,
+    "c": 3
+   },
+   "imgs": [
+    "lanta-old-town",
+    "koh-lanta",
+    "mangrove-lanta",
+    "khao-mai-kaew"
+   ],
+   "todo": [
+    {
+     "name": "La mangrove à la rame, au lever du soleil",
+     "cost": "41 €\n1 500 ฿",
+     "text": "Une barque menée par les gens du village de Tung Yee Peng, avec le petit-déjeuner. 2 600 ฿ avec la navette. Du lundi au vendredi, à réserver la veille au 089 590 9173."
+    },
+    {
+     "name": "Dormir dans la vieille ville",
+     "cost": "21 à 41 €\nla nuit",
+     "text": "Maisons en bois au-dessus de l'eau, et l'ambiance du soir une fois les visiteurs partis. Il n'y a pas de plage."
+    },
+    {
+     "name": "Koh Rok et Koh Haa en speedboat",
+     "cost": "110 à 144 €\n4 000 à 5 200 ฿",
+     "text": "L'eau la plus claire et le meilleur snorkeling autour de Koh Lanta. Une journée entière, avec les autres bateaux."
+    },
+    {
+     "name": "La grotte de Khao Mai Kaew",
+     "cost": "17 €\n600 ฿",
+     "text": "Échelles de bambou et passages à quatre pattes, avec un guide du coin."
+    },
+    {
+     "name": "Le village de Sang Kha U",
+     "cost": "0 €",
+     "text": "Un village urak lawoi, pas une attraction. On mange, on achète, et on demande avant de prendre une photo."
+    }
+   ],
+   "bad": "L'île fait plus de 30 km : scooter indispensable. Le nord (Saladan, Long Beach) est très touristique. Éviter d'aller à la grotte d'Émeraude en tour depuis ici : on y arrive en même temps que tout le monde.",
+   "go": "De Koh Yao Noi, speedboat direct en 2 h. De Krabi, van en 2 h 30 à 3 h. Vers Koh Mook, environ 1 h de speedboat, souvent plus.",
+   "stays": [
+    {
+     "name": "Tonmai Suite II",
+     "url": "https://www.booking.com/hotel/th/tonmai-suite-ii.html?aid=8132308&checkin=2027-01-07&checkout=2027-01-09&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-afba107fa75e76ed",
+     "price": "21 € la nuit",
+     "note": "8,1/10, 146 avis. Vieille ville, ventilateur."
+    },
+    {
+     "name": "Malee Sirin Old Town",
+     "url": "https://www.booking.com/hotel/th/malee-sirin-old-town.html?aid=8132308&checkin=2027-01-07&checkout=2027-01-09&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-f6c32fc242c18ec5",
+     "price": "41 € la nuit",
+     "note": "9,3/10, 175 avis. Vieille ville, clim et balcon."
+    },
+    {
+     "name": "Sea Sun Bungalow",
+     "url": "https://www.booking.com/hotel/th/sea-sun-bungalow.html?aid=8132308&checkin=2027-01-07&checkout=2027-01-09&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-ca3b462b63cdcf48",
+     "price": "61 € la nuit",
+     "note": "9,0/10, 149 avis. Klong Hin, près des plages du sud-ouest."
+    }
+   ],
+   "src": [
+    {
+     "name": "Visit Thailand Today",
+     "url": "https://www.visitthailandtoday.com/guides/things-to-do-in-koh-lanta"
+    }
+   ]
+  },
+  {
+   "id": "koh-mook",
+   "name": "Koh Mook",
+   "lat": 7.372,
+   "lon": 99.3,
+   "lab": [
+    28,
+    -6,
+    "start"
+   ],
+   "nights": "3 nuits",
+   "say": "Le meilleur équilibre de toute la zone : un vrai village de pêcheurs, deux belles plages, des chambres à petit prix, et Koh Kradan à 30 minutes de longtail.",
+   "met": {
+    "a": 4,
+    "p": 4,
+    "i": 5,
+    "c": 4
+   },
+   "imgs": [
+    "koh-mook",
+    "emerald-cave",
+    "koh-kradan",
+    "koh-mook-2"
+   ],
+   "todo": [
+    {
+     "name": "La grotte d'Émeraude avant tout le monde",
+     "cost": "22 à 28 €\n800 à 1 000 ฿",
+     "text": "80 mètres à la nage dans le noir, puis une plage au fond d'un puits de jungle. Y être vers 8 h : les tours arrivent à partir de 9 h. Prix avec un kayak loué à Charlie Beach et l'entrée du parc. Le plus sûr reste un longtail privé, prix à demander : en kayak, c'est 30 minutes de mer ouverte, seulement si elle est plate."
+    },
+    {
+     "name": "Koh Kradan en longtail",
+     "cost": "28 à 39 €\n1 000 à 1 400 ฿",
+     "text": "La plus belle plage du coin, sans payer ses hôtels. Bateau privé, faire préciser que le retour est compris."
+    },
+    {
+     "name": "La plage de Sivalai",
+     "cost": "0 €",
+     "text": "Une langue de sable blanc. Du côté de la pointe, on peut nager même à marée basse."
+    },
+    {
+     "name": "Le village et la plage de Sabai",
+     "cost": "0 €",
+     "text": "Ruelles et maisons sur pilotis en fin de journée. Sabai se rejoint par un sentier de jungle, souvent déserte."
+    }
+   ],
+   "bad": "Des déchets traînent le long des ruelles et derrière certaines plages. Peu d'alcool. Un seul distributeur, souvent en panne : prendre du liquide. À la grotte : gilet et lampe pour chacun, et on n'entre pas s'il y a des vagues. Le matin, la marée est bonne du 8 au 16 janvier, mais trop haute du 4 au 6. Demander la veille à partir de quelle heure l'entrée est permise.",
+   "go": "De Koh Lanta, environ 1 h de speedboat ou 1 h 45 de ferry. De Trang, 1 h. Vers Koh Lipe, speedboat direct en un peu plus de 2 h.",
+   "stays": [
+    {
+     "name": "Mook Metha Bungalow",
+     "url": "https://www.booking.com/hotel/th/mook-mata.html?aid=8132308&checkin=2027-01-10&checkout=2027-01-12&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-1a10f0cbc9cb5112",
+     "price": "24 € la nuit",
+     "note": "Pas encore de note. Petit chalet au village, ventilateur."
+    },
+    {
+     "name": "Kook Bungalow",
+     "url": "https://www.booking.com/hotel/th/kook-bungalow.html?aid=8132308&checkin=2027-01-10&checkout=2027-01-12&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-115206bd33410e2b",
+     "price": "34 € la nuit",
+     "note": "8,9/10, 120 avis. Au village, clim."
+    },
+    {
+     "name": "Mook Mellow Hill",
+     "url": "https://www.booking.com/hotel/th/mook-mellow-hill-bungalows.html?aid=8132308&checkin=2027-01-10&checkout=2027-01-12&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-b0c89c1ae944a6fe",
+     "price": "42 € la nuit",
+     "note": "9,5/10, 51 avis. Côté Charlie Beach, près de la grotte."
+    },
+    {
+     "name": "Mook Ing Lay",
+     "url": "https://www.booking.com/hotel/th/mook-inn-rae.html?aid=8132308&checkin=2027-01-10&checkout=2027-01-12&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-d7e65497a5cf6d53",
+     "price": "42 € la nuit",
+     "note": "9,0/10, 689 avis. Au village."
+    }
+   ],
+   "src": [
+    {
+     "name": "Visit Thailand Today",
+     "url": "https://www.visitthailandtoday.com/guides/koh-mook-guide"
+    },
+    {
+     "name": "Thai Holiday Guide",
+     "url": "https://www.thaiholidayguide.com/attraction/ko-muk-and-tham-morakot/"
+    }
+   ]
+  },
+  {
+   "id": "koh-lipe",
+   "name": "Koh Lipe",
+   "lat": 6.488,
+   "lon": 99.303,
+   "lab": [
+    28,
+    10,
+    "start"
+   ],
+   "nights": "2 ou 3 nuits, pas une de moins",
+   "say": "L'une des plus belles eaux de Thaïlande. Mais l'île est très construite, chère et fréquentée. On y va pour la mer et pour les îles sauvages d'à côté, pas pour l'authentique.",
+   "met": {
+    "a": 1,
+    "p": 4,
+    "i": 2,
+    "c": 2
+   },
+   "imgs": [
+    "koh-lipe",
+    "koh-adang",
+    "lipe-village"
+   ],
+   "todo": [
+    {
+     "name": "Les îlots en longtail privé",
+     "cost": "61 €\n2 200 ฿",
+     "text": "Galets noirs de Koh Hin Ngam, plage vide de Koh Rawi, coraux de Koh Yang. Parc compris. Demander un capitaine urak lawoi sur Sunrise Beach."
+    },
+    {
+     "name": "Koh Adang et sa falaise",
+     "cost": "11 €\n400 ฿",
+     "text": "Dix minutes de longtail, puis trois points de vue au-dessus de Lipe. Montée raide, chaussures fermées."
+    },
+    {
+     "name": "Nager devant Sunrise Beach",
+     "cost": "0 €",
+     "text": "Le récif commence tout près du bord. Plutôt à mi-marée ou à marée haute."
+    }
+   ],
+   "bad": "Y aller par la mer depuis Koh Lanta ou Koh Mook, jamais par Pak Bara. Un billet moins cher, avec départ de l'hôtel entre 6 h et 9 h, passe sans doute par là. Avec du vent, les bateaux peuvent être annulés. Province de Satun : demander à l'assurance si elle couvre.",
+   "go": "De Koh Mook, environ 2 h 10. De Koh Lanta, 3 h. Retour vers Koh Lanta, Krabi ou Phuket en bateau.",
+   "stays": [
+    {
+     "name": "Family Song Koh Lipe",
+     "url": "https://www.booking.com/hotel/th/family-song-bungalow.html?aid=8132308&checkin=2027-01-14&checkout=2027-01-16&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-96f153c26bf08805",
+     "price": "61 € la nuit",
+     "note": "7,5/10, 279 avis. Bungalow privé, ventilateur."
+    },
+    {
+     "name": "Forra Dive Resort Sunrise",
+     "url": "https://www.booking.com/hotel/th/forra-dive-resort-sunrise.html?aid=8132308&checkin=2027-01-14&checkout=2027-01-16&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-4ba7251688505017",
+     "price": "72 € la nuit",
+     "note": "7,4/10, 591 avis. Bungalow privé, ventilateur, près de Sunrise Beach."
+    }
+   ],
+   "src": [
+    {
+     "name": "Koh Lipe Island",
+     "url": "https://www.kohlipeisland.org/koh-adang/"
+    },
+    {
+     "name": "France Diplomatie",
+     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/thailande/conseils-aux-voyageurs-securite"
+    }
+   ]
+  }
+ ],
+ "maybe_title": "Une nuit ou deux, si on a le temps",
+ "maybe_lead": "Par ordre de préférence. Aucune n'est indispensable, et une seule suffit : elles ressemblent à celles du dessus.",
+ "maybe": [
+  {
+   "id": "koh-libong",
+   "name": "Koh Libong",
+   "lat": 7.245,
+   "lon": 99.39,
+   "lab": [
+    24,
+    6,
+    "start"
+   ],
+   "nights": "1 ou 2 nuits, entre Koh Mook et Koh Lipe",
+   "say": "La plus authentique de toutes : villages de pêcheurs musulmans, chambres chez l'habitant, et des dugongs au large. Les plages sont moyennes.",
+   "met": {
+    "a": 5,
+    "p": 2,
+    "i": 4,
+    "c": 5
+   },
+   "imgs": [
+    "koh-libong",
+    "koh-libong-2"
+   ],
+   "todo": [
+    {
+     "name": "Pêcher le calamar avec un habitant",
+     "cost": "33 €\n1 200 ฿",
+     "text": "Départ vers 6 h. À demander à son logement."
+    },
+    {
+     "name": "Guetter les dugongs depuis la falaise",
+     "cost": "0 €",
+     "text": "À marée haute, par mer lisse. Au moins 72 ont été comptés dans la région en 2026, contre 194 en 2023 : ne pas venir seulement pour eux."
+    },
+    {
+     "name": "Le tour de l'île en scooter",
+     "cost": "6 €\n200 ฿",
+     "text": "Huit villages, des hévéas et presque aucun visiteur."
+    }
+   ],
+   "bad": "Du plastique et des cailloux sur les plages, pas de distributeur. Elle ressemble à Koh Yao Noi : si on y a déjà dormi, Koh Libong devient facultative.",
+   "go": "De Koh Mook, speedboat Tigerline à 11 h 45, prix à vérifier, ou van et bateau dès 750 ฿ par personne en 3 h 20. Vers Koh Lipe, Tigerline à 9 h 30, arrivée à 13 h 30, 1 799 ฿ par personne.",
+   "stays": [
+    {
+     "name": "Fisherman Homestay",
+     "url": "https://www.booking.com/hotel/th/fisherman-homestay-ekaaalibng-chaawpramng-ohmsety.html?aid=8132308&checkin=2027-01-12&checkout=2027-01-14&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-7d47733f628cee8b",
+     "price": "25 € la nuit",
+     "note": "Pas encore de note. Côté plage, petit-déjeuner compris."
+    },
+    {
+     "name": "Libong de Loft",
+     "url": "https://www.booking.com/hotel/th/libong-de-loft-libnged-l-fth-tambl-ekaaalibng.html?aid=8132308&checkin=2027-01-12&checkout=2027-01-14&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-08d6d717979db111",
+     "price": "26 € la nuit",
+     "note": "9,1/10, 28 avis. Côté village, petit-déjeuner compris."
+    }
+   ]
+  },
+  {
+   "id": "koh-bulon",
+   "name": "Koh Bulon Leh",
+   "lat": 6.829,
+   "lon": 99.535,
+   "lab": [
+    -24,
+    6,
+    "end"
+   ],
+   "nights": "2 nuits, entre Koh Mook et Koh Lipe",
+   "say": "Une longue plage de sable fin, un village de pêcheurs, pas de route. C'est l'île calme que Koh Lipe n'est plus, et le bateau entre les deux s'y arrête.",
+   "met": {
+    "a": 4,
+    "p": 4,
+    "i": 2,
+    "c": 5
+   },
+   "todo": [
+    {
+     "name": "School Beach",
+     "cost": "0 €",
+     "text": "Sable fin, eau claire, pente douce."
+    },
+    {
+     "name": "Traverser l'île à pied",
+     "cost": "0 €",
+     "text": "Le village, la baie des pêcheurs (Panka Bay), puis la petite Mango Bay."
+    }
+   ],
+   "bad": "Électricité souvent seulement le soir, ventilateur, pas de distributeur, très peu de chambres. Sur la liste de France Diplomatie, la province de Satun est déconseillée sauf raison impérative. L'exception par la mer nomme Koh Lipe, pas Koh Bulon Leh : appeler l'assurance avant de réserver.",
+   "go": "Speedboat de Koh Mook vers 11 h 20, arrivée vers 12 h 35, 900 à 1 090 ฿ par personne. On finit en longtail, les pieds dans l'eau. Ensuite Koh Lipe en 1 h, 600 à 630 ฿.",
+   "stays": [
+    {
+     "name": "Sofee Homestay",
+     "url": "https://www.booking.com/hotel/th/sofee-homestay-bulone-island-thailand.html?aid=8132308&checkin=2027-01-11&checkout=2027-01-13&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-e90df96b72f234c6",
+     "price": "27 € la nuit",
+     "note": "Pas encore de note. Chambre privée, ventilateur."
+    },
+    {
+     "name": "Pankabay Resort",
+     "url": "https://www.booking.com/hotel/th/pankabay-resort.html?aid=8132308&checkin=2027-01-11&checkout=2027-01-13&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-f23187a92261b979",
+     "price": "62 € la nuit",
+     "note": "8,5/10, 136 avis. Bungalow vue mer, ventilateur."
+    }
+   ]
+  },
+  {
+   "id": "koh-jum",
+   "name": "Koh Jum",
+   "lat": 7.81,
+   "lon": 98.97,
+   "lab": [
+    24,
+    4,
+    "start"
+   ],
+   "nights": "2 nuits, à la place de Koh Lanta",
+   "say": "Koh Lanta avant le tourisme : trois villages, de longues plages presque vides, quelques bars en bois flotté.",
+   "met": {
+    "a": 4,
+    "p": 3,
+    "i": 2,
+    "c": 5
+   },
+   "imgs": [
+    "koh-jum"
+   ],
+   "todo": [
+    {
+     "name": "Coconut Beach",
+     "cost": "0 €",
+     "text": "Une petite crique à cocotiers, où l'on peut nager même à marée basse."
+    },
+    {
+     "name": "Les trois villages en scooter",
+     "cost": "6 à 8 €\n200 à 300 ฿",
+     "text": "La piste du nord-ouest glisse après la pluie."
+    }
+   ],
+   "bad": "Ailleurs qu'à Coconut Beach, rochers et oursins à marée basse. Elle fait double emploi avec Koh Lanta : l'une ou l'autre.",
+   "go": "Le bateau Koh Yao Noi, Koh Lanta s'y arrête. Le moins cher : le longtail des habitants depuis Laem Kruat, 140 ฿ par personne.",
+   "stays": [
+    {
+     "name": "Season Bungalow",
+     "url": "https://www.booking.com/hotel/th/season-bungalow.html?aid=8132308&checkin=2027-01-08&checkout=2027-01-10&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-093c2eba5c6d5ba5",
+     "price": "28 € la nuit",
+     "note": "Pas encore de note. En bord de plage, ventilateur."
+    },
+    {
+     "name": "Jungle Hill Beach Bungalow",
+     "url": "https://www.booking.com/hotel/th/jungle-hill-beach-bungalow.html?aid=8132308&checkin=2027-01-08&checkout=2027-01-10&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-9954fa266638486c",
+     "price": "40 € la nuit",
+     "note": "8,4/10, 697 avis. Petit-déjeuner compris."
+    },
+    {
+     "name": "Nadia Resort Kohjum",
+     "url": "https://www.booking.com/hotel/th/nadia-resort.html?aid=8132308&checkin=2027-01-08&checkout=2027-01-10&no_rooms=1&group_adults=2&selected_currency=EUR&label=mcp_rid-42554f454326cf1d",
+     "price": "46 € la nuit",
+     "note": "8,9/10, 251 avis. Grand bungalow, clim."
+    }
+   ]
+  },
+  {
+   "id": "koh-adang",
+   "name": "Koh Adang",
+   "lat": 6.53,
+   "lon": 99.3,
+   "lab": [
+    24,
+    -4,
+    "start"
+   ],
+   "nights": "1 nuit sous tente, depuis Koh Lipe",
+   "say": "L'île sauvage en face de Koh Lipe. Le soir, la plage du parc se vide et on dort face aux lumières de Lipe.",
+   "met": {
+    "a": 3,
+    "p": 4,
+    "i": 4,
+    "c": 5
+   },
+   "imgs": [
+    "koh-adang"
+   ],
+   "todo": [
+    {
+     "name": "La tente du parc",
+     "cost": "11 à 20 €\n400 à 730 ฿",
+     "text": "Sur place, sans réservation, avec le couchage. Payer en liquide."
+    },
+    {
+     "name": "La falaise de Chado au lever du jour",
+     "cost": "0 €",
+     "text": "45 minutes à 1 heure de montée, avec des cordes par endroits."
+    }
+   ],
+   "bad": "Un seul petit restaurant, pas de distributeur, des singes qui volent la nourriture. À éviter si le vent se lève.",
+   "go": "Longtail depuis Koh Lipe, 100 ฿ par personne et par trajet. Fixer l'heure du retour avant de partir."
+  }
+ ],
+ "day_title": "En excursion, sans y dormir",
+ "day_lead": "Prix pour deux. L'île de départ compte : c'est elle qui permet d'arriver avant la foule.",
+ "day": [
+  {
+   "id": "koh-kradan",
+   "name": "Koh Kradan",
+   "lat": 7.309,
+   "lon": 99.2556,
+   "from": "Depuis Koh Mook, 30 à 50 min",
+   "cost": "28 à 39 €\n1 000 à 1 400 ฿",
+   "text": "La plus belle plage de la zone. Aucun village, et 167 € la nuit sur Booking à la mi-janvier. Le récif devant la plage est fermé : on nage entre le sable et les bouées."
+  },
+  {
+   "id": "koh-hong",
+   "name": "Koh Hong",
+   "lat": 8.078,
+   "lon": 98.677,
+   "from": "Depuis Koh Yao Noi, tôt le matin",
+   "cost": "55 à 83 €\n2 000 à 3 000 ฿",
+   "text": "Lagon fermé, sable blanc et belvédère. Prix estimé en groupe, avec le parc. En milieu de matinée, les speedboats d'Ao Nang arrivent."
+  },
+  {
+   "id": "koh-rok",
+   "name": "Koh Rok et Koh Haa",
+   "lat": 7.217,
+   "lon": 99.066,
+   "from": "Depuis Koh Lanta, à la journée",
+   "cost": "110 à 144 €\n4 000 à 5 200 ฿",
+   "text": "L'eau la plus claire au large de Koh Lanta. Demander si le parc est compris. Si on va aussi à Koh Lipe, on peut s'en passer."
+  },
+  {
+   "id": "rawi",
+   "name": "Koh Rawi et Koh Hin Ngam",
+   "lat": 6.53,
+   "lon": 99.24,
+   "from": "Depuis Koh Lipe, en longtail",
+   "cost": "61 €\n2 200 ฿",
+   "text": "La plage blanche sans hôtel et la plage de galets noirs. Il est interdit d'emporter une pierre."
+  },
+  {
+   "id": "phanak",
+   "name": "Les lagons cachés de la baie de Phang Nga",
+   "lat": 8.19,
+   "lon": 98.49,
+   "from": "Depuis Koh Yao Noi, en kayak",
+   "cost": "44 à 66 €\n1 600 à 2 400 ฿",
+   "text": "On passe sous la roche par un tunnel et on ressort dans un lagon à ciel ouvert. Vérifier que Koh Phanak est au programme, et pas seulement James Bond."
+  },
+  {
+   "id": "koh-yao-yai",
+   "name": "Koh Yao Yai",
+   "lat": 8.01,
+   "lon": 98.585,
+   "from": "Depuis Koh Yao Noi, 10 à 15 min",
+   "cost": "18 à 23 €\n650 à 850 ฿",
+   "text": "La grande sœur, encore plus vide. Plage de Loh Pared et banc de sable de Laem Haad. Bateaux et scooter compris."
+  },
+  {
+   "id": "railay",
+   "name": "Railay",
+   "lat": 8.01,
+   "lon": 98.838,
+   "from": "Depuis Ao Nang, 15 min",
+   "cost": "11 €\n400 ฿",
+   "text": "Superbe et très fréquenté. Premier bateau vers 8 h, puis à pied jusqu'à Phra Nang."
+  },
+  {
+   "id": "koh-klang",
+   "name": "Koh Klang",
+   "lat": 8.033,
+   "lon": 98.9,
+   "from": "Depuis Krabi ville, une demi-journée",
+   "cost": "10 à 11 €\n350 à 400 ฿",
+   "text": "L'île des rizières, à 5 minutes de la ville : side-car, riz et batik. Pas de plage."
+  },
+  {
+   "id": "koh-por",
+   "name": "Koh Por",
+   "lat": 7.535,
+   "lon": 99.13,
+   "from": "Depuis la vieille ville de Koh Lanta",
+   "cost": "À négocier",
+   "text": "Un village de pêcheurs à quelques minutes du quai. Demander un longtail sur place avant de payer un tour."
+  },
+  {
+   "id": "koh-ngai",
+   "name": "Koh Ngai",
+   "lat": 7.4135,
+   "lon": 99.205,
+   "from": "Depuis Koh Mook ou Koh Lanta",
+   "cost": "18 à 19 €\n650 à 700 ฿",
+   "text": "Joli sable et récif près du bord, mais seulement des resorts. Koh Kradan est plus belle."
+  }
+ ],
+ "no_title": "On passe",
+ "no": [
+  {
+   "name": "Koh Phi Phi",
+   "text": "Décor sublime, mais foule, musique jusque tard et chambres autour de 100 €. À Maya Bay, la baignade est interdite."
+  },
+  {
+   "name": "Koh Panyi et James Bond",
+   "text": "Le village sur pilotis sert de cantine aux tours entre 10 h et 14 h. Ban Bang Phat, accessible par la route, est plus vrai."
+  },
+  {
+   "name": "Les Similan et Khao Lak",
+   "text": "Le plus gros trafic d'excursions de la zone, et une côte de resorts."
+  },
+  {
+   "name": "Koh Phra Thong",
+   "text": "La plus insolite : savane dorée et 9 km de plage vide. Mais elle est à l'opposé de la route, sans bateau public : environ 120 à 140 € de plus à deux et deux jours de transport. Pour une autre fois."
+  },
+  {
+   "name": "Les îles Surin",
+   "text": "Très belle eau, mais il faut un jour et demi depuis Khao Sok et 165 à 210 € à deux. L'arrêt express au village moken est à éviter."
+  },
+  {
+   "name": "Samet Nangshe",
+   "text": "Belle vue, devenue une machine à photos. Koh Yao Noi donne sur la même baie."
+  },
+  {
+   "name": "Koh Sukorn et Koh Sriboya",
+   "text": "Très authentiques, mais sans belle plage et mal reliées."
+  },
+  {
+   "name": "Koh Phayam",
+   "text": "Belle île tranquille, mais à l'opposé de la route."
+  },
+  {
+   "name": "Tarutao et le géoparc de Satun",
+   "text": "Magnifique, mais l'accès se fait par Pak Bara, en zone déconseillée."
+  },
+  {
+   "name": "Koh Lao Liang",
+   "text": "Le camp et l'escalade qui faisaient sa réputation ont fermé. Beaucoup de blogs ne sont pas à jour."
+  }
+ ],
+ "odd_title": "L'insolite, en passant",
+ "odd_lead": "Ce qui sort vraiment de l'ordinaire, et qui se fait sur la route.",
+ "odd": [
+  {
+   "name": "Traverser une montagne par la rivière",
+   "cost": "28 €\n1 000 ฿",
+   "where": "Phang Nga ville, entre Khao Sok et Koh Yao Noi",
+   "text": "Grotte de Phung Chang : canoë, radeau de bambou couché sous le plafond, puis marche dans l'eau à la lampe frontale.",
+   "how": "Tous les jours de 8 h 30 à 16 h, avec guide. Le quai pour Koh Yao Noi est à 9 km : bateau à partir de 900 ฿ par personne."
+  },
+  {
+   "name": "La grotte d'Émeraude à 8 h",
+   "cost": "22 à 28 €\n800 à 1 000 ฿",
+   "where": "Koh Mook",
+   "text": "La même que dans les tours, mais presque vide.",
+   "how": "Longtail privé tôt, ou kayak si la mer est plate. Le kayak reste dehors : le tunnel se fait à la nage, avec gilet et lampe."
+  },
+  {
+   "name": "Le plancton qui brille",
+   "cost": "Prix à demander",
+   "where": "Koh Yao Noi, avec un pêcheur",
+   "text": "L'eau s'allume quand on bouge la main. Il faut une nuit sans lune : jusqu'au 11 janvier dès 19 h 15, du 12 au 14 après le coucher de la lune. Ensuite, trop de lumière. Jamais garanti.",
+   "how": "Éviter les tours de Krabi, mal notés."
+  },
+  {
+   "name": "Une nuit chez l'habitant dans la mangrove",
+   "cost": "25 €\nla nuit",
+   "where": "Ban Sam Chong, entre Khao Sok et Koh Yao Noi",
+   "text": "Un village de pêcheurs au bord de la baie de Phang Nga. La seule chambre trouvée, Cosea Ine, est à 3 km du village et n'a aucun avis.",
+   "how": "Pas de transport public : taxi depuis Phang Nga. En option seulement."
+  },
+  {
+   "name": "Récolter le caoutchouc à 5 h",
+   "cost": "Compris avec\nla nuit",
+   "where": "Koh Yao Noi, chez les pêcheurs",
+   "text": "À la lampe frontale, quand la sève coule encore. Annulé s'il pleut.",
+   "how": "À demander la veille."
+  },
+  {
+   "name": "Pêcher de nuit",
+   "cost": "64 €\n2 300 ฿",
+   "where": "Koh Lanta",
+   "text": "À la ligne, sous une lampe verte, puis on mange la prise. Environ 3 heures.",
+   "how": "Nuit sans lune et mer calme. Vérifier qu'il y a des gilets."
+  }
+ ],
+ "boat_title": "D'une île à l'autre",
+ "boat_lead": "Prix par personne, à l'aller. Horaires relevés en ligne le 2 janvier : à confirmer la veille.",
+ "boat": [
+  {
+   "name": "De Khao Sok à Koh Yao Noi",
+   "cost": "32 à 41 €\n1 170 à 1 500 ฿",
+   "times": "8 h 45, 9 h, 9 h 30 ou 12 h 45",
+   "dur": "5 h",
+   "note": "Van puis speedboat. Demander de quel quai part le bateau."
+  },
+  {
+   "name": "De Koh Yao Noi à Koh Lanta",
+   "cost": "36 €\n1 300 ฿",
+   "times": "8 h 10, 9 h 20, 10 h 30 ou 12 h 10",
+   "dur": "2 h",
+   "note": "Direct. Certains s'arrêtent à Koh Jum."
+  },
+  {
+   "name": "De Koh Lanta à Koh Mook",
+   "cost": "25 €\n900 ฿",
+   "times": "10 h 30, 12 h 30, 13 h 30 ou 15 h",
+   "dur": "1 h",
+   "note": "Souvent 1 h 30 à 2 h selon les avis. Le ferry lent de 10 h met 1 h 45 et coûte 700 ฿."
+  },
+  {
+   "name": "De Koh Mook à Koh Lipe",
+   "cost": "39 €\n1 400 ฿",
+   "times": "11 h 20, 11 h 45, 13 h 20 ou 14 h 45",
+   "dur": "2 h",
+   "note": "Celui de 11 h 20 passe par Koh Bulon Leh."
+  },
+  {
+   "name": "De Koh Lipe à Koh Lanta",
+   "cost": "47 à 50 €\n1 700 à 1 800 ฿",
+   "times": "9 h, 10 h 30, 12 h ou 12 h 30",
+   "dur": "3 h"
+  },
+  {
+   "name": "De Koh Lipe à Krabi",
+   "cost": "66 €\n2 400 ฿",
+   "times": "9 h, 10 h 30 ou 12 h 30",
+   "dur": "6 h",
+   "note": "Vers Phuket : environ 2 500 ฿, 5 h à 5 h 30."
+  }
+ ],
+ "care": [
+  {
+   "t": "Sécurité",
+   "text": "Hat Yai est formellement déconseillé, et la province de Satun avec Pak Bara est déconseillée sauf raison impérative. Koh Lipe fait exception si on vient par la mer, de Koh Lanta ou de Krabi.",
+   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/thailande/conseils-aux-voyageurs-securite",
+   "link": "France Diplomatie"
+  },
+  {
+   "t": "Assurance",
+   "text": "Koh Lipe, Koh Adang et Koh Bulon Leh sont dans la province de Satun. Demander à l'assurance si elle couvre."
+  },
+  {
+   "t": "Mer",
+   "text": "Vent annoncé à Koh Lipe jusqu'à 60 km/h le 7 janvier. Les bateaux peuvent être retardés ou annulés."
+  }
+ ],
+ "foot": "1 € vaut environ 36 ฿. Prix des chambres relevés sur Booking le 2 janvier, pour deux nuits entre le 5 et le 16 janvier : ils changeront selon les dates. Les notes sur 5 sont notre appréciation à partir des sources lues."
+}

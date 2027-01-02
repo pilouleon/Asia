@@ -1,0 +1,184 @@
+---
+/**
+ * Les îles du Sud : une carte avec l'avis pour chacune (y dormir, en excursion, à passer), puis les fiches.
+ * Les données sont dans src/data/islands.json, le littoral dans src/data/maps/iles.json.
+ */
+import D from "../data/islands.json";
+import M from "../data/maps/iles.json";
+import Photos from "./Photos.astro";
+import Stays from "./Stays.astro";
+import { IMG } from "../lib/trip";
+type Kind = "dormir" | "option" | "jour" | "non";
+type Spot = { id: string; name: string; lat: number; lon: number; kind: Kind; lab?: [number, number, string]; n?: number };
+const I = D as any;
+const xy = (lon: number, lat: number): [number, number] => [(lon - M.proj.lon0) * M.proj.c * M.proj.k, (M.proj.lat0 - lat) * M.proj.k];
+const all: Spot[] = [
+  ...I.sleep.map((x: any) => ({ ...x, kind: "dormir" })),
+  ...I.maybe.map((x: any) => ({ ...x, kind: "option" })),
+  ...I.day.map((x: any) => ({ ...x, kind: "jour" })),
+];
+all.forEach((s, i) => (s.n = i + 1));
+const num = (id: string) => all.find((s) => s.id === id)!.n;
+const on = all.filter((s) => s.lat && s.lat < 8.5);
+const real = on.map((s) => xy(s.lon, s.lat));
+const R = { dormir: 20, option: 17, jour: 15, non: 0 };
+const pos = real.map((p) => [...p]);
+/** les pastilles trop serrées s'écartent, un fil les relie à leur vrai point */
+for (let k = 0; k < 250; k++) {
+  for (let i = 0; i < pos.length; i++) for (let j = i + 1; j < pos.length; j++) {
+    let dx = pos[j][0] - pos[i][0], dy = pos[j][1] - pos[i][1], d = Math.hypot(dx, dy);
+    const min = R[on[i].kind] + R[on[j].kind] + 5;
+    if (d >= min) continue;
+    if (d < 0.5) { dx = 1; dy = 0.5; d = 1.1; }
+    const s = (min - d) / 2;
+    pos[i][0] -= (dx / d) * s; pos[i][1] -= (dy / d) * s; pos[j][0] += (dx / d) * s; pos[j][1] += (dy / d) * s;
+  }
+}
+const sea = I.line.map(([lon, lat]: number[]) => xy(lon, lat));
+const MET = [["Authentique", "a"], ["Plage", "p"], ["Insolite", "i"], ["Calme", "c"]];
+---
+<div class="mx-auto max-w-5xl px-5 pt-12 md:pt-16" id="iles-du-sud">
+  <div class="max-w-[38rem]">
+    <h3 class="text-3xl leading-tight font-medium md:text-4xl">{I.title}</h3>
+    <p class="mt-3 text-xl leading-snug">{I.lead}</p>
+    <dl class="mt-6 divide-y divide-base-300 border-y border-base-300">
+      {I.answers.map((x: any) => (
+        <div class="py-3">
+          <dt class="text-xl font-medium">{x.q}</dt>
+          <dd class="mt-0.5">{x.a}</dd>
+        </div>
+      ))}
+    </dl>
+
+    <div class="isl-map mt-8">
+      <svg viewBox={`0 0 ${M.w} ${M.h}`} role="img" aria-label="Carte des îles du Sud avec l'avis pour chacune">
+        <clipPath id="isl-c"><rect width={M.w} height={M.h} /></clipPath>
+        <g clip-path="url(#isl-c)">
+          <rect width={M.w} height={M.h} class="ar-sea" />
+          <path d={M.land} class="ar-land" />
+          <path d={"M" + sea.map((p: number[]) => p.map((v) => v.toFixed(0)).join(",")).join("L")} class="isl-line" />
+          {I.towns.map((t: any) => { const [x, y] = xy(t.lon, t.lat); return <g class:list={["isl-town", t.bad && "is-bad"]}><rect x={x - 5} y={y - 5} width="10" height="10" /><text x={x + 11} y={y + 6}>{t.name}</text></g>; })}
+          {on.map((s, i) => Math.hypot(pos[i][0] - real[i][0], pos[i][1] - real[i][1]) > 9 && (
+            <><path d={`M${real[i].join(",")}L${pos[i].join(",")}`} class="ar-lead" /><circle cx={real[i][0]} cy={real[i][1]} r="3.5" class="ar-pin" /></>
+          ))}
+          {on.map((s, i) => (
+            <a href={`#ile-${s.id}`} class={`isl-dot is-${s.kind}`}>
+              <circle cx={pos[i][0]} cy={pos[i][1]} r={R[s.kind]} />
+              <text x={pos[i][0]} y={pos[i][1] + 1}>{s.n}</text>
+              {s.lab && <text class="isl-name" x={pos[i][0] + s.lab[0]} y={pos[i][1] + s.lab[1]} style={`text-anchor:${s.lab[2]}`}>{s.name}</text>}
+            </a>
+          ))}
+        </g>
+      </svg>
+      <p class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted">
+        <span><i class="isl-key is-dormir"></i>On y dort</span>
+        <span><i class="isl-key is-option"></i>Une nuit ou deux, si on a le temps</span>
+        <span><i class="isl-key is-jour"></i>En excursion</span>
+        <span><i class="isl-key is-line"></i>Ligne de bateau directe</span>
+        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" class="underline">© OpenStreetMap</a>
+      </p>
+      <p class="mt-1 text-sm text-muted">{I.map_note}</p>
+    </div>
+
+    <h4 class="mt-12 text-2xl font-medium">{I.sleep_title}</h4>
+    <p class="mt-2">{I.sleep_lead}</p>
+  </div>
+
+  {([["sleep", true], ["maybe", false]] as const).map(([k, open]) => (
+    <div class="max-w-[38rem]">
+      {k === "maybe" && <><h4 class="mt-12 text-2xl font-medium">{I.maybe_title}</h4><p class="mt-2">{I.maybe_lead}</p></>}
+      <div class="mt-4">
+        {I[k].map((x: any, i: number) => (
+          <details id={`ile-${x.id}`} class="collapse collapse-plus scroll-mt-4 rounded-none border-b border-base-300 first:border-t" open={open && i === 0}>
+            <summary class="collapse-title min-h-14 px-0 pe-10">
+              <span class="flex items-center gap-3">
+                <span class={`isl-num is-${k === "sleep" ? "dormir" : "option"}`}>{num(x.id)}</span>
+                <span><span class="block text-2xl leading-tight font-medium">{x.name}</span><span class="block text-base text-muted">{x.nights}</span></span>
+              </span>
+            </summary>
+            <div class="collapse-content px-0">
+              <p>{x.say}</p>
+              <dl class="isl-met mt-4">
+                {MET.map(([t, m]) => (
+                  <div><dt>{t}</dt><dd aria-label={`${x.met[m]} sur 5`}>{[1, 2, 3, 4, 5].map((v) => <i class:list={[v <= x.met[m] && "on"]}></i>)}</dd></div>
+                ))}
+              </dl>
+              {x.imgs && <Photos imgs={x.imgs.flatMap((q: string) => IMG(q).slice(0, 2)).slice(0, 4)} label={x.name} />}
+              <h5 class="mt-5 text-lg font-semibold">À y faire</h5>
+              <ul class="mt-1 divide-y divide-base-300">
+                {x.todo.map((t: any) => (
+                  <li class="grid grid-cols-[minmax(0,1fr)_auto] gap-x-4 py-2.5 text-base">
+                    <strong class="font-semibold">{t.name}</strong><span class="label text-right whitespace-pre-line tabular-nums">{t.cost}</span>
+                    <span class="col-span-2 text-muted">{t.text}</span>
+                  </li>
+                ))}
+              </ul>
+              <p class="mt-4 rounded-sm bg-route/25 p-3 text-base"><strong class="label text-sm">À savoir.</strong> {x.bad}</p>
+              <p class="mt-4 text-base"><strong class="font-semibold">Y aller.</strong> {x.go}</p>
+              {x.stays && <Stays stays={x.stays} />}
+              {x.src && <p class="mt-3 text-sm text-muted">Sources : {x.src.map((s: any, j: number) => <>{j > 0 && ", "}<a href={s.url} target="_blank" rel="noopener" class="underline">{s.name}</a></>)}</p>}
+            </div>
+          </details>
+        ))}
+      </div>
+    </div>
+  ))}
+
+  <div class="max-w-[38rem]">
+    <h4 class="mt-12 text-2xl font-medium">{I.day_title}</h4>
+    <p class="mt-2">{I.day_lead}</p>
+    <ul class="mt-4 divide-y divide-base-300 border-y border-base-300">
+      {I.day.map((x: any) => (
+        <li id={`ile-${x.id}`} class="grid scroll-mt-4 grid-cols-[2.2rem_minmax(0,1fr)] gap-x-2 py-3 text-base">
+          <span class="isl-num is-jour">{num(x.id)}</span>
+          <div>
+            <p class="flex items-baseline justify-between gap-3"><strong class="text-xl font-medium">{x.name}</strong><span class="label shrink-0 text-right whitespace-pre-line tabular-nums">{x.cost}</span></p>
+            <p class="font-semibold">{x.from}</p>
+            <p class="text-muted">{x.text}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+
+    <h4 class="mt-12 text-2xl font-medium">{I.no_title}</h4>
+    <ul class="mt-3 divide-y divide-base-300 border-y border-base-300 text-base">
+      {I.no.map((x: any) => <li class="py-2.5"><strong class="font-semibold">{x.name}.</strong> <span class="text-muted">{x.text}</span></li>)}
+    </ul>
+
+    <h4 class="mt-12 text-2xl font-medium" id="insolite">{I.odd_title}</h4>
+    <p class="mt-2">{I.odd_lead}</p>
+    <ol class="mt-4 divide-y divide-base-300 border-y border-base-300">
+      {I.odd.map((x: any) => (
+        <li class="py-3 text-base">
+          <p class="flex items-baseline justify-between gap-3"><strong class="text-xl leading-snug font-medium">{x.name}</strong><span class="label shrink-0 text-right whitespace-pre-line tabular-nums">{x.cost}</span></p>
+          <p class="text-laterite">{x.where}</p>
+          <p class="mt-0.5">{x.text}</p>
+          <p class="mt-0.5 text-muted">{x.how}</p>
+        </li>
+      ))}
+    </ol>
+
+    <h4 class="mt-12 text-2xl font-medium" id="bateaux">{I.boat_title}</h4>
+    <p class="mt-2">{I.boat_lead}</p>
+    <ul class="mt-4 divide-y divide-base-300 border-y border-base-300 text-base">
+      {I.boat.map((x: any) => (
+        <li class="grid grid-cols-[minmax(0,1fr)_auto] gap-x-4 py-3">
+          <strong class="text-lg leading-snug font-medium">{x.name}</strong><span class="label text-right whitespace-pre-line tabular-nums">{x.cost}</span>
+          <span>{x.times}</span><span class="text-right text-muted">{x.dur}</span>
+          {x.note && <span class="col-span-2 text-muted">{x.note}</span>}
+        </li>
+      ))}
+    </ul>
+    <div class="mt-5 space-y-3 rounded-sm bg-route/25 p-3 text-base">{I.care.map((x: any) => <p><strong class="label text-sm">{x.t}.</strong> {x.text}{x.url && <> <a href={x.url} target="_blank" rel="noopener" class="underline">{x.link}</a></>}</p>)}</div>
+    <p class="mt-3 text-sm text-muted">{I.foot}</p>
+  </div>
+</div>
+<script>
+  // une pastille de la carte ouvre la fiche de l'île
+  const open = () => {
+    const el = location.hash.startsWith("#ile-") && document.querySelector(location.hash);
+    if (el instanceof HTMLDetailsElement) { el.open = true; el.scrollIntoView(); }
+  };
+  addEventListener("hashchange", open);
+  open();
+</script>

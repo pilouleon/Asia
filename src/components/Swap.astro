@@ -20,10 +20,10 @@ const route = (l: P[]) => [start, ...l.filter((b) => b.name !== "Huay Xai")];
 ---
 <div class="mx-auto max-w-5xl px-5 pt-12 md:pt-16" id="avant-apres">
   <div class="max-w-[38rem]">
-    <div class="mb-10 rounded-sm bg-route/25 p-3 text-base">
-      <p><strong class="label text-sm text-ink">{D.first.title}.</strong> {D.first.text}</p>
-      <p class="mt-2 flex flex-wrap gap-x-5 gap-y-1">{D.first.links.map((l: any) => <a href={l.url} target="_blank" rel="noopener" class="underline">{l.name}</a>)}</p>
-    </div>
+    <p>Plus bas, l'itinéraire d'origine, avec Koh Yao Noi, Koh Lanta, Koh Mook et Koh Lipe. Ses dates ne sont pas encore recalées sur ce choix d'îles.</p>
+    <details class="collapse collapse-plus mt-6 rounded-none border-y border-base-300">
+    <summary class="collapse-title min-h-14 px-0 pe-10 text-xl font-medium">L'ancienne proposition<span class="block text-base font-normal text-muted">Dépassée, et les bateaux y sont comptés environ 30 % trop bas. Gardée pour les cartes autour de chaque logement.</span></summary>
+    <div class="collapse-content px-0">
     <h3 class="text-3xl leading-tight font-medium md:text-4xl">{V.title}</h3>
     <p class="mt-3 text-xl leading-snug">{V.lead}</p>
     <dl class="mt-6 divide-y divide-base-300 border-y border-base-300">
@@ -142,6 +142,7 @@ const route = (l: P[]) => [start, ...l.filter((b) => b.name !== "Huay Xai")];
       ))}
     </div>
 
-    <p class="mt-10 border-t border-base-300 pt-6 text-base text-muted">Plus bas, le détail de l'ancien planning, tel quel. Il sera remplacé une fois la version choisie.</p>
+    </div>
+    </details>
   </div>
 </div>
